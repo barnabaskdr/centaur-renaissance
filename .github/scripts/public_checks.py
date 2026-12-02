@@ -14,7 +14,7 @@ HEAVY = frozenset(
     ".pdf .zip .tgz .tar .gz .fits .fz .sqlite .db .zst .bsp .m4a .mp3 .jpg .jpeg .npz .npy .h5 .parquet".split()
 )
 HOME = re.compile(r"/Users/[A-Za-z]|/home/[a-z][a-z0-9_-]*/")  # leak-ok: home path the pattern itself
-EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*\.[A-Za-z]{2,}\b")
 ALLOWED_EMAIL = re.compile(r"noreply|example\.(?:com|org)|@users\.noreply\.github\.com")
 CALLOUT = re.compile(r"^> \[!(?:note|question)\]", re.MULTILINE)
 
