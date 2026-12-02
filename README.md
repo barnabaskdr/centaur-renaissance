@@ -12,9 +12,6 @@ Each project is a self-contained folder with its own README, and its own `pyproj
 
 ## AI use
 
-> [!note]
-> Approve or rewrite this section before the repository goes public.
-
 I do every project here with LLM coding agents, currently Claude Code on Anthropic's Claude Opus models. The agents search the literature and write and run the code. I choose the questions, read every script before it runs, make the judgement calls and am responsible for every result. Each project's README or protocol names the models it used and says where a model took part in data collection, analysis or writing, and where none did.
 
 ## Licence
