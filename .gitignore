@@ -6,3 +6,7 @@
 **/.ruff_cache/
 **/.pytest_cache/
 **/CLAUDE.local.md
+**/out/
+**/results/
+**/dl/
+**/raw/
