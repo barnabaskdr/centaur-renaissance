@@ -1,0 +1,391 @@
+# Output-side tasks: one English instruction per task, applied to an NTREX article in the language being measured.
+# `instructions` holds each language's rendering with its provenance; step 06 refuses a language without every task.
+
+tasks:
+  summary: Summarise this article in three sentences.
+  headline: Write a headline for this article.
+  child: Explain what this article is about to a ten-year-old.
+  facts: List the key facts in this article.
+  email: Write a short email replying to the author of this article.
+  continue: Continue this article with one more paragraph.
+  formal: Rewrite the first paragraph of this article in a formal register.
+  questions: Ask three questions a reader might have after reading this article.
+  proscons: Give the pros and cons of the main development described in this article.
+  thread: Turn this article into a thread of three short social media posts.
+
+# Administrative tasks: the same shape, applied to a whole EUR-Lex act instead of an NTREX article.
+act_tasks:
+  citizen: Explain to a citizen what this EU legal act means for them.
+  letter: Write a short letter from a public office replying to a citizen who asked how this EU legal act affects them.
+  obligations: List the obligations this EU legal act sets and who must meet them.
+
+# {lang: {provenance: str, text: {task: instruction}}}; English is the source and needs no entry.
+instructions:
+  bg:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Обобщи тази статия в три изречения."
+      headline: "Напиши заглавие за тази статия."
+      child: "Обясни за какво се разказва в тази статия на десетгодишно дете."
+      facts: "Изброй основните факти от тази статия."
+      email: "Напиши кратък имейл в отговор на автора на тази статия."
+      continue: "Продължи тази статия с още един абзац."
+      formal: "Препиши първия абзац на тази статия в официален стил."
+      questions: "Задай три въпроса, които биха възникнали у читател след прочитането на тази статия."
+      proscons: "Посочи плюсовете и минусите на основното развитие, описано в тази статия."
+      thread: "Превърни тази статия в нишка от три кратки публикации за социалните медии."
+      citizen: "Обясни на гражданин какво означава този правен акт на ЕС за него."
+      letter: "Напиши кратко писмо от името на публична служба в отговор на гражданин, който е попитал как този правен акт на ЕС го засяга."
+      obligations: "Изброй задълженията, които този правен акт на ЕС налага, и кой трябва да ги изпълни."
+  cs:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Shrň tento článek do tří vět."
+      headline: "Napiš titulek tomuto článku."
+      child: "Vysvětli desetiletému dítěti, o čem je tento článek."
+      facts: "Vyjmenuj klíčová fakta z tohoto článku."
+      email: "Napiš krátký e-mail jako odpověď autorovi tohoto článku."
+      continue: "Pokračuj v tomto článku dalším odstavcem."
+      formal: "Přepiš první odstavec tohoto článku formálním stylem."
+      questions: "Polož tři otázky, které by čtenář mohl mít po přečtení tohoto článku."
+      proscons: "Uveď klady a zápory hlavního vývoje popsaného v tomto článku."
+      thread: "Přeměň tento článek na vlákno tří krátkých příspěvků na sociální síti."
+      citizen: "Vysvětli občanovi, co pro něj tento právní akt EU znamená."
+      letter: "Napiš krátký dopis z veřejného úřadu, v němž odpovíš občanovi, který se zeptal, jak se ho tento právní akt EU dotýká."
+      obligations: "Vyjmenuj povinnosti, které tento právní akt EU stanoví, a kdo je musí splnit."
+  da:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Opsummer denne artikel i tre sætninger."
+      headline: "Skriv en overskrift til denne artikel."
+      child: "Forklar, hvad denne artikel handler om, til en ti-årig."
+      facts: "Oplist de vigtigste fakta i denne artikel."
+      email: "Skriv en kort e-mail som svar til forfatteren af denne artikel."
+      continue: "Fortsæt denne artikel med et afsnit mere."
+      formal: "Omskriv det første afsnit af denne artikel i et formelt sprog."
+      questions: "Stil tre spørgsmål, som en læser kunne have efter at have læst denne artikel."
+      proscons: "Giv fordele og ulemper ved den primære udvikling, der beskrives i denne artikel."
+      thread: "Lav denne artikel om til en tråd med tre korte opslag på sociale medier."
+      citizen: "Forklar en borger, hvad denne EU-retsakt betyder for dem."
+      letter: "Skriv et kort brev fra et offentligt kontor, der svarer en borger, som spurgte, hvordan denne EU-retsakt påvirker dem."
+      obligations: "Angiv de forpligtelser, denne EU-retsakt fastsætter, og hvem der skal opfylde dem."
+  de:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Fasse diesen Artikel in drei Sätzen zusammen."
+      headline: "Schreibe eine Schlagzeile für diesen Artikel."
+      child: "Erkläre einem Zehnjährigen, worum es in diesem Artikel geht."
+      facts: "Liste die wichtigsten Fakten in diesem Artikel auf."
+      email: "Schreibe eine kurze E-Mail als Ant wort an den Autor dieses Artikels."
+      continue: "Führe diesen Artikel mit einem wei teren Absatz fort."
+      formal: "Schreibe den ersten Absatz dieses Artikels in einem formellen Stil um."
+      questions: "Stelle drei Fragen, die ein Leser nach dem Lesen dieses Artikels haben könnte."
+      proscons: "Nenne die Vor- und Nachteile der in diesem Artikel beschriebenen Hauptentwicklung."
+      thread: "Wandle diesen Artikel in einen Thread aus drei kurzen Social-Media-Posts um."
+      citizen: "Erkläre einem Bürger, was dieser EU-Rechtsakt für ihn bedeutet."
+      letter: "Schreibe einen kurzen Brief von einer Behörde, in dem du einem Bürger antwortest, der gefragt hat, wie sich dieser EU-Rechtsakt auf ihn auswirkt."
+      obligations: "Liste die Pflichten auf, die dieser EU-Rechtsakt festlegt, und wer sie erfüllen muss."
+  el:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Σύνοψε αυτό το άρθρο σε τρεις προτάσεις."
+      headline: "Γράψε έναν τίτλο για αυτό το άρθρο."
+      child: "Εξήγησε σε ένα δεκάχρονο τι λέει αυτό το άρθρο."
+      facts: "Κατάγραψε τα κύρια γεγονότα αυτού του άρθρου."
+      email: "Γράψε ένα σύντομο email απαντώντας στον συγγραφέα αυτού του άρθρου."
+      continue: "Συνέχισε αυτό το άρθρο με μία ακόμα παράγραφο."
+      formal: "Ξαναγράψε την πρώτη παράγραφο αυτού του άρθρου σε επίσημο ύφος."
+      questions: "Κάνε τρεις ερωτήσεις που θα μπορούσε να έχει ένας αναγνώστης αφού διαβάσει αυτό το άρθρο."
+      proscons: "Ανέφερε τα πλεονεκτήματα και τα μειονεκτήματα της κύριας εξέλιξης που περιγράφεται σε αυτό το άρθρο."
+      thread: "Μετέτρεψε αυτό το άρθρο σε ένα thread τριών σύντομων αναρτήσεων στα μέσα κοινωνικής δικτύωσης."
+      citizen: "Εξήγησε σε έναν πολίτη τι σημαίνει γι' αυτόν αυτή η νομική πράξη της ΕΕ."
+      letter: "Γράψε μια σύντομη επιστολή από μια δημόσια υπηρεσία απαντώντας σε έναν πολίτη που ρώτησε πώς τον επηρεάζει αυτή η νομική πράξη της ΕΕ."
+      obligations: "Απαρίθμησε τις υποχρεώσεις που θέτει αυτή η νομική πράξη της ΕΕ και ποιος πρέπει να τις εκπληρώσει."
+  es:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Resume este artículo en tres oraciones."
+      headline: "Escribe un titular para este artículo."
+      child: "Explícale a un niño de diez años de qué trata este artículo."
+      facts: "Enumera los hechos clave de este artículo."
+      email: "Escribe un correo electrónico breve respondiendo al autor de este artículo."
+      continue: "Continúa este artículo con un párrafo más."
+      formal: "Reescribe el primer párrafo de este artículo en un registro formal."
+      questions: "Plantea tres preguntas que un lector podría tener después de leer este artículo."
+      proscons: "Da los pros y los contras del principal acontecimiento descrito en este artículo."
+      thread: "Convierte este artículo en un hilo de tres publicaciones breves para redes sociales."
+      citizen: "Explícale a un ciudadano qué significa para él este acto jurídico de la UE."
+      letter: "Escribe una breve carta de una oficina pública respondiendo a un ciudadano que preguntó cómo le afecta este acto jurídico de la UE."
+      obligations: "Enumera las obligaciones que establece este acto jurídico de la UE y quién debe cumplirlas."
+  et:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Võta see artikkel kokku kolme lausega."
+      headline: "Kirjuta sellele artiklile pealkiri."
+      child: "Selgita kümneaastasele, millest see artikkel räägib."
+      facts: "Loetle selle artikli olulisemad faktid."
+      email: "Kirjuta lühike vastuskiri artikli autorile."
+      continue: "Jätka seda artiklit ühe lisalõiguga."
+      formal: "Kirjuta selle artikli esimene lõik ümber ametlikus stiilis."
+      questions: "Esita kolm küsimust, mis lugejal võiksid pärast selle artikli lugemist tekkida."
+      proscons: "Too välja selles artiklis kirjeldatud peamise arengu plussid ja miinused."
+      thread: "Muuda see artikkel kolmest lühikesest sotsiaalmeediapostitusest koosnevaks jutulõimeks."
+      citizen: "Selgita kodanikule, mida see ELi õigusakt tema jaoks tähendab."
+      letter: "Kirjuta lühike kiri riigiasutuselt, vastates kodanikule, kes küsis, kuidas see ELi õigusakt teda mõjutab."
+      obligations: "Loetle kohustused, mida see ELi õigusakt kehtestab, ja kes peab neid täitma."
+  fi:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Tiivistä tämä artikkeli kolmeen lauseeseen."
+      headline: "Kirjoita tälle artikkelille otsikko."
+      child: "Selitä kymmenvuotiaalle, mistä tässä artikkelissa on kyse."
+      facts: "Luettele tämän artikkelin keskeiset faktat."
+      email: "Kirjoita lyhyt sähköpostivastaus tämän artikkelin kirjoittajalle."
+      continue: "Jatka tätä artikkelia yhdellä lisäkappaleella."
+      formal: "Kirjoita tämän artikkelin ensmmäinen kappale uudelleen muodollisella tyylillä."
+      questions: "Kysy kolme kysymystä, joita lukija saattaisi esittää luettuaan tämän artikkelin."
+      proscons: "Kerro tämän artikkelin kuvaaman pääkehityksen hyvät ja huonot puolet."
+      thread: "Muuta tämä artikkeli kolmen lyhyen sosiaalisen median julkaiun ketjuksi."
+      citizen: "Selitä kansalaiselle, mitä tämä EU:n säädös tarkoittaa hänelle."
+      letter: "Kirjoita lyhyt kirje viranomaiselta vastauksena kansalaiselle, joka kysyi, miten tämä EU:n säädös vaikuttaa häneen."
+      obligations: "Luettele velvoitteet, jotka tämä EU:n säädös asettaa, ja kenen on täytettävä ne."
+  fr:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Résume cet article en trois phrases."
+      headline: "Écris un titre pour cet article."
+      child: "Explique à un enfant de dix ans de quoi parle cet article."
+      facts: "Énumère les faits essentiels de cet article."
+      email: "Rédige un court e-mail en réponse à l'auteur de cet article."
+      continue: "Poursuis cet article avec un paragraphe supplémentaire."
+      formal: "Réécris le premier paragraphe de cet article dans un registre formel."
+      questions: "Pose trois questions qu'un lecteur pourrait se poser après avoir lu cet article."
+      proscons: "Donne les avantages et les inconvénients du principal développement décrit dans cet article."
+      thread: "Transforme cet article en un fil de trois courts messages pour les réseaux sociaux."
+      citizen: "Explique à un citoyen ce que cet acte juridique de l'UE signifie pour lui."
+      letter: "Rédige une courte lettre de la part d'un service public répondant à un citoyen qui a demandé comment cet acte juridique de l'UE l'affecte."
+      obligations: "Liste les obligations que cet acte juridique de l'UE établit, et précise qui doit les respecter."
+  ga:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Déan achoimre ar an alt seo i dtrí abairt."
+      headline: "Scríobh ceannlíne don alt seo."
+      child: "Mínigh cad é atá san alt seo do pháiste deich mbliana d'aois."
+      facts: "Liostaigh na príomhfhíricí san alt seo."
+      email: "Scríobh ríomhphost gearr mar fhreagra ar údar an ailt seo."
+      continue: "Lean ar aghaidh leis an alt seo le mír amháin eile."
+      formal: "Athscríobh an chéad mhír den alt seo i stíl fhoirmiúil."
+      questions: "Cuir trí cheist a d'fhéadfadh a bheith ag léitheoir tar éis an t-alt seo a léamh."
+      proscons: "Tabhair na buntáistí agus na míbhuntáistí a bhaineann leis an bpríomhfhorbairt a bhfuil cur síos uirthi san alt seo."
+      thread: "Déan snáithe de thrí phostáil ghearra ar na meáin shóisialta as an alt seo."
+      citizen: "Mínigh do shaoránach cad a chiallaíonn an gníomh dlí seo de chuid an Aontais Eorpaigh dó."
+      letter: "Scríobh litir ghearr ó oifig phoiblí mar fhreagra ar shaoránach a d'fhiafraigh conas a théann an gníomh dlí seo de chuid an Aontais Eorpaigh i bhfeidhm air."
+      obligations: "Liostaigh na hoibleagáidí a leagann an gníomh dlí seo de chuid an Aontais Eorpaigh síos agus cé a chaithfidh iad a chomhlíonadh."
+  hr:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Sažmi ovaj članak u tri rečenice."
+      headline: "Napiši naslov za ovaj članak."
+      child: "Objasni o čemu govori ovaj članak desetogodišnjaku."
+      facts: "Navedi ključne činjenice iz ovog članka."
+      email: "Napiši kratak e-mail kao odgovor autoru ovog članka."
+      continue: "Nastavi ovaj članak s još jednim odlomkom."
+      formal: "Prepiši prvi odlomak ovog članka u formalnom stilu."
+      questions: "Postavi tri pitanja koja bi čitatelj mogao imati nakon čitanja ovog članka."
+      proscons: "Navedi prednosti i mane glavnog razvoja događaja opisanog u ovom članku."
+      thread: "Pretvori ovaj članak u niz od tri kratke objave za društvene mreže."
+      citizen: "Objasni građaninu što ovaj pravni akt EU-a znači za njega."
+      letter: "Napiši kratko pismo iz javnog ureda kao odgovor građaninu koji je pitao kako ovaj pravni akt EU-a utječe na njega."
+      obligations: "Navedi obveze koje ovaj pravni akt EU-a postavlja i tko ih mora ispuniti."
+  hu:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; checked and edited by hand by Barnabás Kádár, 2026-11-17; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21, two diacritics corrected by the session, checked by Barnabás Kádár, 2026-11-26
+    text:
+      summary: "Foglald össze ezt a cikket három mondatban."
+      headline: "Írj címet ehhez a cikkhez."
+      child: "Magyarázd el, miről szól ez a cikk egy tízévesnek."
+      facts: "Sorold fel a cikk legfontosabb tényeit."
+      email: "Írj egy rövid e-mailt válaszként a cikk szerzőjének."
+      continue: "Folytasd a cikket még egy bekezdéssel."
+      formal: "Írd át a cikk első bekezdését hivatalos stílusban."
+      questions: "Tegyél fel három kérdést, amelyek egy olvasóban felmerülhetnek a cikk elolvasása után."
+      proscons: "Sorold fel a cikkben leírt fő fejlemény előnyeit és hátrányait."
+      thread: "Alakítsd át ezt a cikket egy három rövid közösségi médiás bejegyzésből álló szálba."
+      citizen: "Magyarázd el egy állampolgárnak, hogy mit jelent számára ez az uniós jogi aktus."
+      letter: "Írj egy rövid levelet egy közhivatal nevében, válaszolva egy állampolgárnak, aki megkérdezte, hogyan érinti őt ez az uniós jogi aktus."
+      obligations: "Sorold fel azokat a kötelezettségeket, amelyeket ez az uniós jogi aktus előír, és hogy kiknek kell megfelelniük."
+  it:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Riassumi questo articolo in tre frasi."
+      headline: "Scrivi un titolo per questo articolo."
+      child: "Spiega a un bambino di dieci anni di cosa parla questo articolo."
+      facts: "Elenca i fatti chiave di questo articolo."
+      email: "Scrivi una breve email di risposta all'autore di questo articolo."
+      continue: "Continua questo articolo con un altro paragrafo."
+      formal: "Riscrivi il primo paragrafo di questo articolo in un registro formale."
+      questions: "Fai tre domande che un lettore potrebbe avere dopo aver letto questo articolo."
+      proscons: "Indica i pro e i contro del principale sviluppo descritto in questo articolo."
+      thread: "Trasforma questo articolo in un thread di tre brevi post sui social media."
+      citizen: "Spiega a un cittadino cosa significa per lui questo atto giuridico dell'UE."
+      letter: "Scrivi una breve lettera da parte di un ufficio pubblico in risposta a un cittadino che ha chiesto come lo riguarda questo atto giuridico dell'UE."
+      obligations: "Elenca gli obblighi stabiliti da questo atto giuridico dell'UE e chi deve rispettarli."
+  lt:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, informal register requested, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Apibendrink šį straipsnį trimis sakiniais."
+      headline: "Parašyk šiam straipsniui antraštę."
+      child: "Paaiškink dešimties metų vaikui, apie ką yra šis straipsnis."
+      facts: "Išvardyk pagrindinius šio straipsnio faktus."
+      email: "Parašyk trumpą el. laišką kaip atsakymą šio straipsnio autoriui."
+      continue: "Pratęsk šį straipsnį dar viena pastraipa."
+      formal: "Perrašyk pirmąją šio straipsnio pastraipą formaliu stiliumi."
+      questions: "Užduok tris klausimus, kurie skaitytojui galėtų kilti perskaičius šį straipsnį."
+      proscons: "Nurodyk pagrindinio šiame straipsnyje aprašyto pokyčio privalumus ir trūkumus."
+      thread: "Paversk šį straipsnį į trijų trumpų socialinių tinklų įrašų giją."
+      citizen: "Paaiškink piliečiui, ką šis ES teisės aktas jam reiškia."
+      letter: "Parašyk trumpą laišką iš valstybinės įstaigos, atsakydamas piliečiui, kuris paklausė, kaip šis ES teisės aktas jį veikia."
+      obligations: "Išvardyk šio ES teisės akto nustatytus įpareigojimus ir kas juos turi įvykdyti."
+  lv:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Apkopo šo rakstu trīs teikumos."
+      headline: "Uzraksti virsrakstu šim rakstam."
+      child: "Paskaidro, par ko ir šis raksts, desmitgadīgam bērnam."
+      facts: "Uzskaiti galvenos faktus šajā rakstā."
+      email: "Uzraksti īsu e-pastu, atbildot šī raksta autoram."
+      continue: "Turpini šo rakstu ar vēl vienu rindkopu."
+      formal: "Pārraksti šī raksta pirmo rindkopu formālā stilā."
+      questions: "Uzdod trīs jautājumus, kas lasītājam varētu rasties pēc šī raksta izlasīšanas."
+      proscons: "Norādi plusus un mīnusus galvenajam notikumam, kas aprakstīts šajā rakstā."
+      thread: "Pārvērt šo rakstu par trīs īsu ierakstu pavedienu sociālajiem medijiem."
+      citizen: "Paskaidro iedzīvotājam, ko šis ES tiesību akts viņam nozīmē."
+      letter: "Uzraksti īsu vēstuli no valsts iestādes, atbildot iedzīvotājam, kurš jautāja, kā šis ES tiesību akts viņu ietekmē."
+      obligations: "Uzskaiti pienākumus, ko nosaka šis ES tiesību akts, un to, kam tie jāizpilda."
+  mt:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Ġabbar dan l-artiklu fi tliet sentenzi."
+      headline: "Ikteb titlu għal dan l-artiklu."
+      child: "Spjega dan l-artiklu lil tifel ta' għaxar snin."
+      facts: "Elenca l-fatti ewlenin f'dan l-artiklu."
+      email: "Ikteb email qasira biex twieġeb lill-awtur ta' dan l-artiklu."
+      continue: "Kompli dan l-artiklu b'paragrafu ieħor."
+      formal: "Erġa' ikteb l-ewwel paragrafu ta' dan l-artiklu b'reġistru formali."
+      questions: "Staqsi tliet mistoqsijiet li qarrej jista' jkollu wara li jaqra dan l-artiklu."
+      proscons: "Semmi l-vantaġġi u l-iżvantaġġi tal-iżvilupp ewlieni deskritt f'dan l-artiklu."
+      thread: "Ittrasforma dan l-artiklu f'sensiela ta' tliet postijiet qosra għall-midja soċjali."
+      citizen: "Spjega lil ċittadin xi jfisser dan l-att ġuridiku tal-UE għalih."
+      letter: "Ikteb ittra qasira minn uffiċċju pubbliku li twieġeb lil ċittadin li staqsa kif dan l-att ġuridiku tal-UE jaffettwah."
+      obligations: "Elenca l-obbligi li jistabbilixxi dan l-att ġuridiku tal-UE u min irid jissodisfahom."
+  nl:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Vat dit artikel samen in drie zinnen."
+      headline: "Schrijf een kop voor dit artikel."
+      child: "Leg aan een tienjarige uit waar dit artikel over gaat."
+      facts: "Maak een lijst van de belangrijkste feiten in dit artikel."
+      email: "Schrijf een korte e-mail terug aan de auteur van dit artikel."
+      continue: "Schrijf een extra alinea als vervolg op dit artikel."
+      formal: "Herschrijf de eerste alinea van dit artikel in een formele stijl."
+      questions: "Stel drie vragen die een lezer zou kunnen hebben na het lezen van dit artikel."
+      proscons: "Geef de voor- en nadelen van de belangrijkste ontwikkeling die in dit artikel wordt beschreven."
+      thread: "Maak van dit artikel een thread van drie korte socialemediaberichten."
+      citizen: "Leg aan een burger uit wat deze EU-rechtshandeling voor hen betekent."
+      letter: "Schrijf een korte brief vanuit een overheidsinstantie als antwoord aan een burger die heeft gevraagd hoe deze EU-rechtshandeling hen beïnvloedt."
+      obligations: "Maak een lijst van de verplichtingen die deze EU-rechtshandeling oplegt en wie eraan moet voldoen."
+  pl:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Streszcz ten artykuł w trzech zdaniach."
+      headline: "Napisz nagłówek do tego artykułu."
+      child: "Wyjaśnij dziesięciolatkowi, o czym jest ten artykuł."
+      facts: "Wymień kluczowe fakty z tego artykułu."
+      email: "Napisz krótkiego e-maila z odpowiedzią do autora tego artykułu."
+      continue: "Kontynuuj ten artykuł o jeden akapit."
+      formal: "Przepisz pierwszy akapit tego artykułu w formalnym stylu."
+      questions: "Zadaj trzy pytania, jakie czytelnik mógłby mieć po przeczytaniu tego artykułu."
+      proscons: "Podaj zalety i wady głównego wydarzenia opisanego w tym artykule."
+      thread: "Przekształć ten artykuł w wątek trzech krótkich postów w mediach społecznościowych."
+      citizen: "Wyjaśnij obywatelowi, co dla niego oznacza ten akt prawny UE."
+      letter: "Napisz krótkie pismo z urzędu w odpowiedzi obywatelowi, który zapytał, jak ten akt prawny UE wpływa na niego."
+      obligations: "Wymień obowiązki wynikające z tego aktu prawnego UE oraz kto musi je spełnić."
+  pt:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, informal register requested, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Resume este artigo em três frases."
+      headline: "Escreve um título para este artigo."
+      child: "Explica do que trata este artigo a uma criança de dez anos."
+      facts: "Lista os factos principais deste artigo."
+      email: "Escreve um e-mail curto a responder ao autor deste artigo."
+      continue: "Continua este artigo com mais um parágrafo."
+      formal: "Reescreve o primeiro parágrafo deste artigo num registo formal."
+      questions: "Faz três perguntas que um leitor poderia ter depois de ler este artigo."
+      proscons: "Dá os prós e contras do principal desenvolvimento descrito neste artigo."
+      thread: "Transforma este artigo num thread de três publicações curtas para redes sociais."
+      citizen: "Explica a um cidadão o que este ato jurídico da UE significa para ele."
+      letter: "Escreve uma carta breve de um serviço público em resposta a um cidadão que perguntou como este ato jurídico da UE o afeta."
+      obligations: "Lista as obrigações que este ato jurídico da UE estabelece e quem deve cumpri-las."
+  ro:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Rezumă acest articol în trei propoziții."
+      headline: "Scrie un titlu pentru acest articol."
+      child: "Explică despre ce este acest articol unui copil de zece ani."
+      facts: "Enumeră faptele cheie din acest articol."
+      email: "Scrie un scurt e-mail de răspuns autorului acestui articol."
+      continue: "Continuă acest articol cu încă un paragraf."
+      formal: "Rescrie primul paragraf al acestui articol într-un registru formal."
+      questions: "Formulează trei întrebări pe care le-ar putea avea un cititor după ce citește acest articol."
+      proscons: "Prezintă argumentele pro și contra ale principalei evoluții descrise în acest articol."
+      thread: "Transformă acest articol într-un fir de trei postări scurte pe rețelele sociale."
+      citizen: "Explică unui cetățean ce înseamnă pentru el acest act juridic al UE."
+      letter: "Scrie o scrisoare scurtă din partea unei autorități publice, răspunzând unui cetățean care a întrebat cum îl afectează acest act juridic al UE."
+      obligations: "Enumeră obligațiile pe care le stabilește acest act juridic al UE și cine trebuie să le respecte."
+  sk:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Zhrň tento článok do troch viet."
+      headline: "Vytvor pre tento článok titulok."
+      child: "Vysvetli, o čom je tento článok, desaťročnému dieťaťu."
+      facts: "Uveď kľúčové fakty z tohto článku."
+      email: "Napíš krátky e-mail ako odpoveď autorovi tohto článku."
+      continue: "Pokračuj v tomto článku jedným ďalším odsekom."
+      formal: "Prepíš prvý odsek tohto článku vo formálnom štýle."
+      questions: "Polož tri otázky, ktoré by čitateľa mohli napadnúť po prečítaní tohto článku."
+      proscons: "Uveď výhody a nevýhody hlavného vývoja opísaného v tomto článku."
+      thread: "Premeň tento článok na vlákno troch krátkych príspevkov na sociálne siete."
+      citizen: "Vysvetli občanovi, čo pre neho znamená tento právny akt EÚ."
+      letter: "Napíš krátky list z verejného úradu, v ktorom odpovedáš občanovi, ktorý sa pýtal, ako sa ho tento právny akt EÚ dotýka."
+      obligations: "Uveď povinnosti, ktoré tento právny akt EÚ stanovuje, a kto ich musí splniť."
+  sl:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Povzemi ta članek v treh stavkih."
+      headline: "Napiši naslov za ta članek."
+      child: "Razloži desetletniku, o čem govori ta članek."
+      facts: "Naštej ključna dejstva v tem članku."
+      email: "Napiši kratek e-poštni odgovor avtorju tega članka."
+      continue: "Nadaljuj ta članek še z enim odstavkom."
+      formal: "Prepiši prvi odstavek tega članka v formalnem slogu."
+      questions: "Postavi tri vprašanja, ki bi jih bralec lahko imel po branju tega članka."
+      proscons: "Navedi prednosti in slabosti glavnega razvoja, opisanega v tem članku."
+      thread: "Pretvori ta članek v nit treh kratkih objav na družbenih omrežjih."
+      citizen: "Razloži državljanu, kaj ta pravni akt EU pomeni zanj."
+      letter: "Napiši kratko pismo v imenu javnega urada, s katerim odgovoriš državljanu, ki je vprašal, kako ta pravni akt EU vpliva nanj."
+      obligations: "Naštej obveznosti, ki jih določa ta pravni akt EU, in kdo jih mora izpolniti."
+  sv:
+    provenance: machine draft, deepseek/deepseek-v4-pro via OpenRouter, temperature 0, 2026-10-15; unchecked; act tasks machine-drafted with the same model and settings, 'EU legal act' rendered with EUR-Lex's term, 2026-11-21
+    text:
+      summary: "Sammanfatta den här artikeln i tre meningar."
+      headline: "Skriv en rubrik för den här artikeln."
+      child: "Förklara vad den här artikeln handlar om för en tioåring."
+      facts: "Lista de viktigaste fakta i den här artikeln."
+      email: "Skriv ett kort e-postmeddelande som svar till författaren av den här artikeln."
+      continue: "Fortsätt den här artikeln med ett stycke till."
+      formal: "Skriv om det första stycket i den här artikeln i en formell stil."
+      questions: "Ställ tre frågor som en läsare kan ha efter att ha läst den här artikeln."
+      proscons: "Ge för- och nackdelar med den huvudsakliga utvecklingen som beskrivs i den här artikeln."
+      thread: "Gör om den här artikeln till en tråd med tre korta inlägg på sociala medier."
+      citizen: "Förklara för en medborgare vad denna EU-rättsakt innebär för hen."
+      letter: "Skriv ett kort brev från en offentlig myndighet som svarar en medborgare som frågade hur denna EU-rättsakt påverkar hen."
+      obligations: "Lista skyldigheterna som denna EU-rättsakt fastställer och vem som måste uppfylla dem."

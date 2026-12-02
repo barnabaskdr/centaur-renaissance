@@ -1,0 +1,114 @@
+# Hand-maintained list prices, USD/MTok, keyed like the `params.yaml` models. A priced step stops on a model with no
+# row rather than borrowing a neighbour's price. Every figure carries `priced_on`, and `promotional` flags a rate with a
+# published end date. Open-model rows are OpenRouter's lowest-priced provider on `priced_on`. `context_window` is the
+# advertised input window in tokens on `priced_on`, the denominator of context consumption.
+
+rates:
+  claude-fable-5-2:
+    input: 8.00
+    output: 40.00
+    cache_write: 10.00   # 5-minute TTL
+    cache_read: 0.20
+    batch_multiplier: 0.5
+    context_window: 1000000
+    priced_on: '2026-11-17'
+    promotional: false
+
+  claude-opus-5-5:
+    input: 4.00
+    output: 20.00
+    cache_write: 5.00
+    cache_read: 0.20
+    batch_multiplier: 0.5
+    context_window: 1000000
+    priced_on: '2026-11-17'
+    promotional: false
+
+  claude-sonnet-5-5:
+    input: 2.00
+    output: 10.00
+    cache_write: 2.50
+    cache_read: 0.10
+    batch_multiplier: 0.5
+    context_window: 1000000
+    priced_on: '2026-11-17'
+    promotional: false
+
+  gpt-6.2-astra:
+    input: 8.00          # up to 272k input tokens, and long context doubles cached rates
+    output: 40.00
+    cache_write: 10.00   # 30-minute write (OpenAI lists no 5-minute TTL)
+    cache_read: 0.40
+    batch_multiplier: 0.5
+    context_window: 1050000
+    priced_on: '2026-11-17'
+    promotional: false
+
+  gpt-6.2-sol:
+    input: 2.00          # up to 272k input tokens
+    output: 10.00
+    cache_write: 2.50    # 30-minute write
+    cache_read: 0.10
+    batch_multiplier: 0.5
+    context_window: 1050000
+    priced_on: '2026-11-17'
+    promotional: false
+
+  gemini-4-carbon:
+    input: 2.00          # doubles to 4 / 20, cache read 0.20, on 2026-12-01
+    output: 10.00
+    cache_read: 0.10     # implicit caching only, so no write price
+    batch_multiplier: 0.5
+    context_window: 1048576
+    priced_on: '2026-11-17'
+    promotional: true
+
+  gemini-4-argon:
+    input: 2.00          # doubles to 4 / 20, cache read 0.20, on 2026-12-01
+    output: 10.00
+    cache_read: 0.10
+    batch_multiplier: 0.5
+    context_window: 1048576
+    priced_on: '2026-11-17'
+    promotional: true
+
+  gemini-4-hydrogen:
+    input: 1.50
+    output: 7.50
+    cache_read: 0.075
+    batch_multiplier: 0.5
+    context_window: 1048576
+    priced_on: '2026-11-17'
+    promotional: false
+
+  deepseek-v4-pro-0813:
+    input: 0.5808
+    output: 1.7424
+    batch_multiplier: 1.0  # OpenRouter `:batch` variants refuse chat/completions
+    context_window: 1048576
+    priced_on: '2026-11-17'
+    promotional: false
+
+  qwen3.8-27b:
+    input: 0.175
+    output: 1.05
+    batch_multiplier: 1.0
+    context_window: 1024000
+    priced_on: '2026-11-17'
+    promotional: false
+
+  gpt-oss-120b:
+    input: 0.03          # `provider.sort: price` bills what the provider charges, read from usage.cost
+    output: 0.15
+    batch_multiplier: 1.0
+    context_window: 131072
+    priced_on: '2026-11-17'
+    promotional: false
+
+  mistral-small-2603:
+    input: 0.15
+    output: 0.60
+    batch_multiplier: 1.0
+    context_window: 262144
+    priced_on: '2026-11-17'
+    promotional: false

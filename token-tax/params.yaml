@@ -1,0 +1,110 @@
+# Protocol knobs, machine copy. PROTOCOL.md defines the methods, and the steps read every language, model, source and
+# number from here, so adding a language or model is a config edit and a value is fixed once.
+
+sampling:
+  closed_batch: true        # closed models go through vendor batch APIs at half price, since nothing needs low latency
+  open_provider_sort: price # OpenRouter provider.sort (`:batch` variants refuse chat/completions, 2026-10-15)
+  temperature: 0.7          # open models only, since the closed ones reject or ignore it
+  max_output_tokens: 8000   # answer plus reasoning (the longest measured was 4,577, Qwen3.6-27B in Hungarian)
+  hungarian_repeats: 3      # Hungarian runs repeat for the trace-class proportions, and every other language runs once
+  why: "PROTOCOL.md#shared-rules"
+
+corpus:
+  seed: 20261015            # selection key is sha256(seed|source|unit_id), which the language never enters
+  ntrex_commit: 468c6b69c7f6a75d31d4743d9daba2af566cc18d   # MicrosoftTranslator/NTREX, all 1,997 sentences used
+  dgt_volumes: [DGT-TM-2026/Vol_2026.new_1.zip]
+  dgt_min_celex_year: 2022  # full Irish translation starts after the derogation ended on 2022-01-01
+  dgt_units: 2000           # translation units chosen on the English side, which the other languages take too
+  eurlex_acts: 20           # whole acts fetched from CELLAR in every EU language, chosen from the DGT volume's CELEX list
+  parlamint_url: https://www.clarin.si/repository/xmlui/bitstream/handle/11356/2004/ParlaMint-HU.tgz?sequence=17
+  parlamint_md5: b4a9c0ed2b23d82fb003fcd39b2cbd14
+  parlamint_bytes: 2000000  # UTF-8 budget of whole Hungarian speeches
+  wikipedia_revision: b04c8d1ceb2f5cd4588862100d08de323dccfbaa  # wikimedia/wikipedia, the 2023-11-01 dump, CC BY-SA 3.0
+  wikipedia_shards: [20231101.hu/train-00000-of-00004.parquet, 20231101.hu/train-00001-of-00004.parquet, 20231101.hu/train-00002-of-00004.parquet, 20231101.hu/train-00003-of-00004.parquet]
+  wikipedia_bytes: 2000000  # UTF-8 budget of whole Hungarian articles, ranked over all shards
+  why: "PROTOCOL.md#data"
+
+axis1:
+  gate_tolerance_pp: 5      # tolerance for the adapted-tokeniser replication in PROTOCOL.md
+  ovcharov_shared: {llama-4-maverick: Llama 4 Maverick, gpt-oss-120b: GPT-4o}  # tokenisers both studies count (o200k_harmony is o200k plus special tokens)
+  output_tasks_per_language: 13  # ten over an NTREX article, three administrative tasks over a EUR-Lex act
+  act_max_chars: 10000      # an act task takes a whole act of at most this many English characters, lowest key first
+  english_instruction_languages: [hu, de, fr, es, it, pl, fi, nl, sv, cs, pt, el, da, ro, bg, et, hr, sk, sl, lt, lv, ga, mt]  # also under the English instruction plus "Answer in <language>."; all but hu added 2026-11-30
+  repeat_runs: 2            # whole main run repeated, Hungarian once each, for run-to-run intervals (added 2026-11-30)
+  effort_sweep: {levels: [low, high], languages: [en, hu], models: [claude-sonnet-5-5, gpt-6.2-sol, gemini-4-hydrogen]}
+  budget_usd_caps: {anthropic: 120, other: 60}  # hard stop per pool on worst-case reservations (Anthropic's is paid from API credit)
+  expected_output_tokens: 1500  # dry-run planning figure only, since the stop always reserves the full output limit
+  min_answer_tokens: 20     # completion check (a shorter answer is not counted as a length)
+  spot_check: {draws: 60, seed: 20261126}  # main-run answers, lowest sha256(seed|custom_id|model) first; registered 20, widened 2026-11-27
+  count_chunk_chars: 20000  # closed counters get joined sentences up to this size, minus an empty-message baseline
+  language_drop_order: [mt, ga, lv, lt, sl, sk, hr, et, bg, ro, da, el, pt, cs, sv, nl, fi, pl, it, es, fr, de]
+  rate_limit_rpm: {anthropic: 1000, openai: 500, google: 1000}
+  why: "PROTOCOL.md#metrics and #checks"
+
+# iso3 is EUR-Lex's Accept-Language code, and whitespace_words is false where fertility per word is undefined.
+languages:
+  - {iso: bg, iso3: bul, name: Bulgarian, ntrex_code: bul, dgt_code: BG, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: cs, iso3: ces, name: Czech, ntrex_code: ces, dgt_code: CS, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: da, iso3: dan, name: Danish, ntrex_code: dan, dgt_code: DA, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: de, iso3: deu, name: German, ntrex_code: deu, dgt_code: DE, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: el, iso3: ell, name: Greek, ntrex_code: ell, dgt_code: EL, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: en, iso3: eng, name: English, ntrex_code: eng, dgt_code: EN, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: es, iso3: spa, name: Spanish, ntrex_code: spa, dgt_code: ES, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: et, iso3: est, name: Estonian, ntrex_code: est, dgt_code: ET, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: fi, iso3: fin, name: Finnish, ntrex_code: fin, dgt_code: FI, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: fr, iso3: fra, name: French, ntrex_code: fra, dgt_code: FR, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: ga, iso3: gle, name: Irish, ntrex_code: gle, dgt_code: GA, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: hr, iso3: hrv, name: Croatian, ntrex_code: hrv, dgt_code: HR, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: hu, iso3: hun, name: Hungarian, ntrex_code: hun, dgt_code: HU, eu: true, sources: [ntrex, dgt, eurlex, parlamint, wikipedia], whitespace_words: true, output_tasks: true}
+  - {iso: it, iso3: ita, name: Italian, ntrex_code: ita, dgt_code: IT, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: lt, iso3: lit, name: Lithuanian, ntrex_code: lit, dgt_code: LT, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: lv, iso3: lav, name: Latvian, ntrex_code: lav, dgt_code: LV, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: mt, iso3: mlt, name: Maltese, ntrex_code: mlt, dgt_code: MT, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: nl, iso3: nld, name: Dutch, ntrex_code: nld, dgt_code: NL, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: pl, iso3: pol, name: Polish, ntrex_code: pol, dgt_code: PL, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: pt, iso3: por, name: Portuguese, ntrex_code: por, dgt_code: PT, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: ro, iso3: ron, name: Romanian, ntrex_code: ron, dgt_code: RO, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: sk, iso3: slk, name: Slovak, ntrex_code: slk, dgt_code: SK, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: sl, iso3: slv, name: Slovenian, ntrex_code: slv, dgt_code: SL, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: sv, iso3: swe, name: Swedish, ntrex_code: swe, dgt_code: SV, eu: true, sources: [ntrex, dgt, eurlex], whitespace_words: true, output_tasks: true}
+  - {iso: tr, iso3: tur, name: Turkish, ntrex_code: tur, eu: false, sources: [ntrex], whitespace_words: true, output_tasks: false}
+  - {iso: zh, iso3: zho, name: Chinese, ntrex_code: zho-CN, eu: false, sources: [ntrex], whitespace_words: false, output_tasks: false}
+  - {iso: ko, iso3: kor, name: Korean, ntrex_code: kor, eu: false, sources: [ntrex], whitespace_words: false, output_tasks: false}
+
+# A generation model's `effort` is the reasoning level sent, medium or its default where it lists no medium
+# (2026-11-21). IDs follow PROTOCOL.md#models' rule, resolved 2026-11-17, and a later change is a dated deviation.
+models:
+  # trust_remote_code pins the revision whose remote code already ran in step 02; a newer one is refused until read.
+  claude-fable-5-2: {access: closed, vendor: anthropic, api_id: claude-fable-5-2, route: vendor_batch, generation: true, effort: medium}
+  claude-opus-5-5: {access: closed, vendor: anthropic, api_id: claude-opus-5-5, route: vendor_batch, generation: true, effort: medium}
+  claude-sonnet-5-5: {access: closed, vendor: anthropic, api_id: claude-sonnet-5-5, route: vendor_batch, generation: true, effort: medium}
+  gpt-6.2-astra: {access: closed, vendor: openai, api_id: gpt-6.2-astra, route: vendor_batch, generation: false}
+  gpt-6.2-sol: {access: closed, vendor: openai, api_id: gpt-6.2-sol, route: vendor_batch, generation: true, effort: medium}
+  gemini-4-carbon: {access: closed, vendor: google, api_id: gemini-4-carbon, route: vendor_batch, generation: false}
+  gemini-4-argon: {access: closed, vendor: google, api_id: gemini-4-argon, route: vendor_batch, generation: false}
+  gemini-4-hydrogen: {access: closed, vendor: google, api_id: gemini-4-hydrogen, route: vendor_batch, generation: true, effort: medium}
+  glm-5.3: {access: open, hf_repo: zai-org/GLM-5.3, route: none, generation: false}
+  kimi-k3.1-pro: {access: open, hf_repo: moonshotai/Kimi-K3.1-Pro, trust_remote_code: 80aff651e9b2d2f5b9f70f92a0a7a77054418e16, route: none, generation: false}
+  deepseek-v4-pro-0813: {access: open, hf_repo: deepseek-ai/DeepSeek-V4-Pro-0813, api_id: deepseek/deepseek-v4-pro-0813, route: openrouter, generation: true, effort: high}
+  deepseek-v4.1-flash: {access: open, hf_repo: deepseek-ai/DeepSeek-V4.1-Flash, route: none, generation: false}
+  qwen3.8-27b: {access: open, hf_repo: Qwen/Qwen3.8-27B, api_id: qwen/qwen3.8-27b, route: openrouter, generation: true, effort: medium}
+  gpt-oss-120b: {access: open, hf_repo: openai/gpt-oss-120b, api_id: openai/gpt-oss-120b, route: openrouter, generation: true, effort: medium}
+  llama-4-maverick: {access: open, hf_repo: meta-llama/Llama-4-Maverick-17B-128E-Instruct, route: none, generation: false}
+  gemma-4-12b: {access: open, hf_repo: google/gemma-4-12B-it, route: none, generation: false}
+  mistral-small-2603: {access: open, hf_repo: mistralai/Mistral-Small-4-119B-2603, api_id: mistralai/mistral-small-2603, route: openrouter, generation: true, effort: none}
+  eurollm-22b: {access: open, hf_repo: utter-project/EuroLLM-22B-Instruct-2512, route: none, generation: false}
+  teuken-7b: {access: open, hf_repo: openGPT-X/Teuken-7B-instruct-v0.6, trust_remote_code: eb3cb8fdd396037c7029ee3b2087f54c415086ac, route: none, generation: false}
+  racka-4b: {access: open, hf_repo: elte-nlp/Racka-4B, route: none, generation: false}
+  puli-llumix: {access: open, hf_repo: NYTK/PULI-LlumiX-Llama-3.1, route: none, generation: false}
+  puli-gpt-3sx: {access: open, hf_repo: NYTK/PULI-GPT-3SX, route: none, generation: false}
+  qwen3-4b: {access: open, hf_repo: Qwen/Qwen3-4B, route: none, generation: false, validation_only: true}
+
+# A pre-registration look at hidden reasoning tokens, from clembench's public multilingual request logs. The table
+# is disclosed in PROTOCOL.md#seen-before-registration, and no number here is tuned on it.
+reasoning_side:
+  repo: https://github.com/clembench/clembench-multilingual-runs
+  commit: 524a40177acc2921cb367cece3916506681818eb  # fetched 2026-11-05
+  models: [gpt-5.4-azure, claude-opus-4-8-azure]   # clembench's run names for the two closed models that log reasoning
+  bootstrap_draws: 2000     # episodes resampled within each game for the 95% interval
+  seed: 20261105
+  why: "PROTOCOL.md#metrics"

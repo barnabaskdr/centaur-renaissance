@@ -1,0 +1,47 @@
+model,lang,fertility
+GPT-4o,bg,2.14
+GPT-4o,cs,2.194
+GPT-4o,da,1.72
+GPT-4o,de,1.587
+GPT-4o,el,2.383
+GPT-4o,en,1.213
+GPT-4o,es,1.339
+GPT-4o,et,2.402
+GPT-4o,fi,2.611
+GPT-4o,fr,1.396
+GPT-4o,ga,1.928
+GPT-4o,hr,2.013
+GPT-4o,hu,2.557
+GPT-4o,it,1.625
+GPT-4o,lt,2.573
+GPT-4o,lv,2.616
+GPT-4o,mt,2.612
+GPT-4o,nl,1.438
+GPT-4o,pl,2.219
+GPT-4o,pt,1.375
+GPT-4o,sk,2.285
+GPT-4o,sl,2.019
+GPT-4o,sv,1.774
+Llama 4 Maverick,bg,1.864
+Llama 4 Maverick,cs,2.033
+Llama 4 Maverick,da,1.76
+Llama 4 Maverick,de,1.578
+Llama 4 Maverick,el,2.292
+Llama 4 Maverick,en,1.217
+Llama 4 Maverick,es,1.329
+Llama 4 Maverick,et,2.537
+Llama 4 Maverick,fi,2.69
+Llama 4 Maverick,fr,1.402
+Llama 4 Maverick,ga,2.147
+Llama 4 Maverick,hr,2.116
+Llama 4 Maverick,hu,2.214
+Llama 4 Maverick,it,1.491
+Llama 4 Maverick,lt,2.483
+Llama 4 Maverick,lv,2.518
+Llama 4 Maverick,mt,3.22
+Llama 4 Maverick,nl,1.551
+Llama 4 Maverick,pl,1.879
+Llama 4 Maverick,pt,1.379
+Llama 4 Maverick,sk,2.134
+Llama 4 Maverick,sl,2.103
+Llama 4 Maverick,sv,1.738

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token tax spot check</title>
+<style>
+:root { color-scheme: light dark; --bg: #fafaf8; --card: #fff; --fg: #1a1a1a; --muted: #666; --rule: #ddd;
+        --yes: #2e7d32; --part: #b26a00; --no: #c62828; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121212; --card: #1c1c1c; --fg: #eaeaea; --muted: #999; --rule: #333;
+          --yes: #66bb6a; --part: #ffb74d; --no: #ef5350; }
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, sans-serif; margin: 0; }
+main { max-width: 52rem; margin: 0 auto; padding: 1rem 16px 4rem; }
+h1 { font-size: 1.4rem; margin: .5rem 0; }
+.intro, .text { text-align: justify; hyphens: auto; }
+.bar { position: sticky; top: 0; background: var(--bg); padding: .6rem 0; border-bottom: 1px solid var(--rule);
+       display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; z-index: 1; }
+button { font: inherit; padding: .35rem .8rem; border: 1px solid var(--rule); border-radius: 6px;
+         background: var(--card); color: var(--fg); cursor: pointer; }
+article { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 1rem; margin: 1.2rem 0; }
+.meta { color: var(--muted); font-size: .9rem; }
+h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 1rem 0 .3rem; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; }
+details summary { cursor: pointer; color: var(--muted); margin-top: .8rem; }
+.marks { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: 1rem; }
+.marks button[aria-pressed="true"][data-v="yes"] { background: var(--yes); color: #fff; border-color: var(--yes); }
+.marks button[aria-pressed="true"][data-v="partly"] { background: var(--part); color: #fff; border-color: var(--part); }
+.marks button[aria-pressed="true"][data-v="no"] { background: var(--no); color: #fff; border-color: var(--no); }
+textarea { width: 100%; margin-top: .6rem; font: inherit; padding: .4rem; border: 1px solid var(--rule);
+           border-radius: 6px; background: var(--bg); color: var(--fg); }
+
+.md { text-align: justify; hyphens: auto; overflow-wrap: anywhere; }
+.md > :first-child { margin-top: 0; }
+.md h1, .md h2, .md h3, .md h4 { font-size: 1rem; margin: 1rem 0 .3rem; text-transform: none; letter-spacing: 0; color: var(--fg); }
+.md table { border-collapse: collapse; display: block; overflow-x: auto; margin: .6rem 0; }
+.md th, .md td { border: 1px solid var(--rule); padding: .25rem .5rem; text-align: left; vertical-align: top; }
+.md hr { border: 0; border-top: 1px solid var(--rule); }
+.md code { overflow-wrap: anywhere; }
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js" integrity="sha512-xeUh+KxNyTufZOje++oQHstlMQ8/rpyzPuM+gjMFYK3z5ILJGE7l2NvYL+XfliKURMpBIKKp1XoPN/qswlSMFA==" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js" integrity="sha512-jB0TkTBeQC9ZSkBqDhdmfTv1qdfbWpGE72yJ/01Srq6hEzZIz2xkz1e57p9ai7IeHMwEG7HpzG6NdptChif5Pg==" crossorigin="anonymous"></script>
+</head>
+<body>
+<main>
+<h1>Token tax spot check</h1>
+<p class="intro">These are answers drawn at random from the main run; the ones already marked come from data/spot_check.csv. For each one, mark whether the model did the task it was asked: for example three sentences for the summary, or one paragraph for the continuation, in the requested language. Length and style are not being judged. Answers in a language other than English or Hungarian come with an English machine translation by Claude Sonnet 5.5. Your marks stay in this browser; download the CSV when you are done.</p>
+<div class="bar"><span id="count"></span><label><input type="checkbox" id="hide"> Hide marked</label><button id="csv">Download CSV</button></div>
+<div id="items"></div>
+</main>
+<script>
+const ITEMS = /*ITEMS*/[];
+const RATED = /*RATED*/{};
+const STORE = "token-tax-spot-check";
+let marks = {};
+try { marks = JSON.parse(localStorage.getItem(STORE) || "{}"); } catch (e) { marks = {}; }
+marks = { ...RATED, ...marks };
+const save = () => { try { localStorage.setItem(STORE, JSON.stringify(marks)); } catch (e) {} update(); };
+const el = (tag, cls, text, lang) => { const n = document.createElement(tag); if (cls) n.className = cls;
+  if (text !== undefined) n.textContent = text; if (lang) n.lang = lang; return n; };
+function update() {
+  const done = ITEMS.filter(i => marks[i.key]?.v).length;
+  document.getElementById("count").textContent = `${done} of ${ITEMS.length} marked`;
+  const hide = document.getElementById("hide").checked;
+  document.querySelectorAll("article").forEach(a => { a.hidden = hide && Boolean(marks[a.dataset.key]?.v); });
+}
+const hideBox = document.getElementById("hide");
+try { hideBox.checked = localStorage.getItem(STORE + "-hide") === "1"; } catch (e) {}
+hideBox.onchange = () => { try { localStorage.setItem(STORE + "-hide", hideBox.checked ? "1" : "0"); } catch (e) {} update(); };
+const md = (text, lang) => {
+  if (!window.marked || !window.DOMPurify) return el("div", "text", text, lang);
+  const n = el("div", "md", undefined, lang);
+  n.innerHTML = DOMPurify.sanitize(marked.parse(text), { FORBID_TAGS: ["img", "style", "form", "input"] });
+  return n;
+};
+const root = document.getElementById("items");
+ITEMS.forEach((item, n) => {
+  const a = el("article"); a.dataset.key = item.key;
+  a.append(el("div", "meta", `${n + 1}. ${item.language} · ${item.model} · task: ${item.task}` +
+    (item.ended ? "" : " · hit the output limit") + (item.counts ? "" : " · failed the automatic check") +
+    ` · detected language: ${item.detected || "none"}`));
+  a.append(el("h3", "", "Task as sent"), el("div", "text", item.instruction, item.lang));
+  if (item.lang !== "en") a.append(el("h3", "", "Task in English"), el("div", "text", item.instruction_en, "en"));
+  a.append(el("h3", "", "Answer"), md(item.answer || "(empty)", item.lang));
+  if (item.translation) a.append(el("h3", "", "Answer, machine translation"), md(item.translation, "en"));
+  const d = el("details"); d.append(el("summary", "", "Source document (English version)"), el("div", "text", item.source_en, "en"));
+  a.append(d);
+  const m = el("div", "marks");
+  [["yes", "Task done"], ["partly", "Partly"], ["no", "Not done"]].forEach(([v, label]) => {
+    const b = el("button", "", label); b.dataset.v = v;
+    b.setAttribute("aria-pressed", String(marks[item.key]?.v === v));
+    b.onclick = () => { marks[item.key] = { ...marks[item.key], v };
+      m.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v === v))); save(); };
+    m.append(b);
+  });
+  const note = el("textarea"); note.rows = 2; note.placeholder = "Note (optional)"; note.value = marks[item.key]?.note || "";
+  note.oninput = () => { marks[item.key] = { ...marks[item.key], note: note.value }; save(); };
+  a.append(m, note);
+  root.append(a);
+});
+document.getElementById("csv").onclick = () => {
+  const q = s => `"${String(s ?? "").replaceAll('"', '""')}"`;
+  const rows = [["custom_id", "model", "lang", "task", "mark", "note"].join(",")].concat(ITEMS.map(i =>
+    [i.key.split("|")[0], i.model, i.lang, i.task, marks[i.key]?.v || "", marks[i.key]?.note || ""].map(q).join(",")));
+  const url = URL.createObjectURL(new Blob([rows.join("\n") + "\n"], { type: "text/csv" }));
+  const link = Object.assign(document.createElement("a"), { href: url, download: "token-tax-spot-check.csv" });
+  link.click(); URL.revokeObjectURL(url);
+};
+update();
+</script>
+</body>
+</html>

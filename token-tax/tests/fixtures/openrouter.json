@@ -1,0 +1,53 @@
+{
+ "object": "chat.completion",
+ "created": 1792087151,
+ "model": "openai/gpt-oss-120b",
+ "provider": "Venice",
+ "system_fingerprint": null,
+ "service_tier": null,
+ "choices": [
+  {
+   "index": 0,
+   "logprobs": null,
+   "finish_reason": "stop",
+   "native_finish_reason": "stop",
+   "message": {
+    "role": "assistant",
+    "content": "It's sunny and warm today.",
+    "refusal": null,
+    "reasoning": "The user wants a short sentence about the weather. Must reply with one short sentence. So something like \"It's sunny and warm today.\" That's one sentence. Ensure it's short. Provide exactly one sentence.",
+    "reasoning_details": [
+     {
+      "type": "reasoning.text",
+      "text": "The user wants a short sentence about the weather. Must reply with one short sentence. So something like \"It's sunny and warm today.\" That's one sentence. Ensure it's short. Provide exactly one sentence.",
+      "format": "unknown",
+      "index": 0
+     }
+    ]
+   }
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 76,
+  "completion_tokens": 56,
+  "total_tokens": 132,
+  "cost": 1.068e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 1.068e-05,
+   "upstream_inference_prompt_cost": 2.28e-06,
+   "upstream_inference_completions_cost": 8.4e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}
