@@ -68,19 +68,30 @@ def input_premium(ratios: pl.DataFrame) -> None:
 def output_vs_input() -> None:
     """Figure 2: one point per model and language, the answer's premium against its requests' billed input premium."""
     out = paired(answers=pl.read_parquet(WORK / "06-output-side" / "result.parquet"))
-    fig, axs = plt.subplots(1, 2, figsize=(7.0, 3.5), constrained_layout=True)
+    eu = out.filter(pl.col("lang").is_in(EU)).with_columns(open=pl.col("model").is_in(list(OPEN_MODELS)))
+    values = [*eu["input"].to_list(), *eu["total"].to_list()]
+    lo, hi = min(*values, 1.0) / 1.08, max(values) * 1.08  # one log scale for both panels, no edge marker clipped
+    fig, axs = plt.subplots(1, 2, figsize=(7.0, 3.7), constrained_layout=True)
     for ax, kind, title in zip(axs, ("article", "act"), ("News tasks", "Tasks on short EU acts"), strict=True):
-        both = out.filter(pl.col("kind") == kind, pl.col("lang").is_in(EU)).with_columns(
-            open=pl.col("model").is_in(list(OPEN_MODELS))
+        both = eu.filter(pl.col("kind") == kind)
+        # Shape and fill carry the split as well as colour: grey filled discs against hollow purple triangles.
+        rows = both.filter(~pl.col("open"))
+        ax.scatter(
+            rows["input"], rows["total"], s=12, color=CLOSED, marker="o", alpha=0.6, lw=0, label="Closed models (5)"
         )
-        groups = ((False, CLOSED, "o", "Closed models (5)"), (True, OPEN, "X", "Open-weight models (4)"))
-        for is_open, colour, marker, label in groups:
-            rows = both.filter(pl.col("open") == is_open)
-            ax.scatter(rows["input"], rows["total"], s=13, color=colour, marker=marker, alpha=0.65, lw=0, label=label)
+        rows = both.filter(pl.col("open"))
+        ax.scatter(
+            rows["input"],
+            rows["total"],
+            s=18,
+            facecolor="none",
+            edgecolor=OPEN,
+            marker="^",
+            lw=0.8,
+            label="Open-weight models (4)",
+        )
         hu = both.filter(pl.col("lang") == "hu")
-        ax.scatter(hu["input"], hu["total"], s=22, facecolor="none", edgecolor=INK, lw=0.8, label="Hungarian")
-        values = [*both["input"].to_list(), *both["total"].to_list()]
-        lo, hi = min(*values, 1.0) / 1.08, max(values) * 1.08  # a log-scale margin, so no edge marker is clipped
+        ax.scatter(hu["input"], hu["total"], s=55, facecolor="none", edgecolor=INK, lw=0.9, label="Hungarian")
         ax.plot([lo, hi], [lo, hi], color=INK2, lw=0.8, ls="--", label="Answer grows as much as input")
         ax.set_xlim(lo, hi)
         ax.set_ylim(lo, hi)
