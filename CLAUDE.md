@@ -18,7 +18,7 @@ A project is a folder per bet. A bet that releases several probes holds one subf
 
 Shared helpers live in `kit/`, the `research_kit` package, and a project depends on it as `research_kit = { path = "../../kit" }` (`../kit` when flat). Its modules are byte-identical copies of the upstream ones, so never edit them here. A deposit packs `kit/` beside the project.
 
-Git holds code and small tables only. Data goes to Zenodo, never to git or LFS. The pre-commit hook refuses a file over 5 MB, a project over 20 MB, data and archive formats outside a `fig/` folder, secrets and private facts. Files enter through the export tool, which runs that hook, never by hand.
+Git holds code and small tables only. Data goes to Zenodo, never to git or LFS. The pre-commit hook refuses a file over 5 MB, a project over 20 MB, data and archive formats outside a `fig/` folder, secrets and private facts. Files enter through the export tool, which runs that hook, never by hand. A project's folder appears only on its release day, with its paper and post: the hook refuses a new folder before then, so no code is published ahead of its result.
 
 CI runs on GitHub-hosted runners only. A self-hosted runner never serves this repository, since a fork's pull request would run code on it.
 
