@@ -5,6 +5,8 @@ Research projects I do with LLM agents. The agents do most of the searching, cod
 | Project | Question | Method |
 |---|---|---|
 | [token-tax](token-tax/) | What the same content costs in tokens in each of the 24 EU official languages, at input and output | [PROTOCOL.md](token-tax/PROTOCOL.md) |
+| [boreal-forest-rings](boreal-forest-rings/boreal-forest-ring-map/) | Where Quebec's boreal forest rings sit, what ground lies under them and whether detectors can find them | [README](boreal-forest-rings/boreal-forest-ring-map/README.md) |
+| [exoplanet-collision-afterglows](exoplanet-collision-afterglows/neowise-collisions/) | Whether planetary collisions show as lasting infrared brightenings of Sun-like stars in NEOWISE | [README](exoplanet-collision-afterglows/neowise-collisions/README.md) |
 
 ## Layout
 

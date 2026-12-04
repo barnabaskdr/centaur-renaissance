@@ -1,0 +1,108 @@
+- probe: boreal-forest-ring-map
+  id: 10.1139/b01-022
+  retrieved: 2026-10-20
+  depth: full
+  claim: More than 800 rings in Abitibi and more than 2000 in northern Ontario mapped by GSC; mean Abitibi diameter 310 m (n=641); rings are static depressions in the mineral soil, not spreading mortality
+  role: precedent
+- probe: boreal-forest-ring-map
+  id: 10.4095/210206
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: GSC Open File 3708 (1999), the systematic ring inventory, favours a geological origin; no digital data retrieved
+  role: precedent
+- probe: boreal-forest-ring-map
+  id: 10.1144/geochem2015-360
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Ring-edge redox, pH and carbonate patterns over CH4 and H2S rings match reduced chimneys
+  role: precedent
+- probe: boreal-forest-ring-map
+  id: 10.1190/1.2890287
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Self-potential and redox gradients at the edge of an H2S forest ring
+  role: precedent
+- probe: boreal-forest-ring-map
+  id: 10.1111/1758-2229.12678
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Geobacter and methanotrophs abundant at the edges of the Bean (CH4) and Thorn North (H2S) rings
+  role: precedent
+- probe: boreal-forest-ring-map
+  id: 10.1080/01490451.2023.2286505
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Surface-potential drop at Thorn North ring edge framed by CO2 peaks; exact mechanism still unknown (2023)
+  role: limit
+- probe: boreal-forest-ring-map
+  id: 10.2307/2332142
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Moran's I for spatial autocorrelation of residual ring counts
+  role: method
+- probe: boreal-forest-ring-map
+  id: 10.2307/4615733
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Holm's sequentially rejective correction over the covariate terms
+  role: method
+- probe: boreal-forest-ring-map
+  id: 10.1139/a05-006
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: In the Clay Belt, forested peat accumulates over time as stands paludify, so peat thickness can vary across a stand
+  role: limit
+- probe: boreal-forest-ring-map
+  id: 10.1016/j.scitotenv.2022.158969
+  retrieved: 2026-12-03
+  depth: title
+  claim: Links barren ground depressions to natural H2 seepage and orogenic gold deposits (cited for its subject only)
+  role: alternative
+- probe: boreal-forest-ring-map
+  id: 10.3389/fgeoc.2024.1351631
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: Reviews natural-hydrogen potential in Quebec; no diffusive circles have yet been documented in the province
+  role: context
+- probe: boreal-forest-ring-map
+  id: 10.1029/2025EA004227
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: YOLOv8 classifies sub-circular depressions on Google Maps imagery at 90% accuracy
+  role: method
+- probe: boreal-forest-ring-map
+  id: 10.1130/G53384.1
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: Fairy-circle depressions modelled as forming by compaction once gas inflow from below ceases
+  role: precedent
+- probe: boreal-forest-ring-map
+  id: 10.5281/zenodo.4646138
+  retrieved: 2026-12-03
+  depth: full
+  claim: ASF HyP3, the software that processed the Sentinel-1 interferograms
+  role: method
+- probe: boreal-forest-ring-map
+  id: 10.1002/hyp.11622
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: bog surfaces rise and fall seasonally with the water table (mire breathing)
+  role: context
+- probe: boreal-forest-ring-map
+  id: 10.1016/j.rse.2018.08.034
+  retrieved: 2026-12-03
+  depth: title
+  claim: soil moisture and vegetation affect SAR interferometric phase (subject only)
+  role: context
+- probe: boreal-forest-ring-map
+  id: OGS OFR 6145 ch. 21
+  retrieved: 2026-12-03
+  depth: full
+  claim: 'Hamilton et al. 2004: about 1,600 rings on Landsat over 150,000 km2 of northeastern Ontario, about twice as likely over Phanerozoic as Precambrian rock and at least 6 times on glaciomarine sand; 11 rings (R0-R10) visited, methane higher inside on 7 of 9 laser transects; Bean CH4 d13C -75.8 to -87.4 permil (biogenic); Thorn North an H2S ring with an esker to its east; no coordinates or digital data'
+  role: precedent
+- probe: boreal-forest-ring-map
+  id: OGS OFR 6032 ch. 47
+  retrieved: 2026-12-03
+  depth: full
+  claim: 'Hamilton and Cranston 2000: Bean, Thorn North and Thorn South drilled; carbonate depleted and the clay surface lower at the Bean ring edge, the source of the carbonate-dissolution trough model'
+  role: precedent

@@ -1,0 +1,402 @@
+- probe: neowise-collisions
+  id: "2310.08360"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "ASASSN-21qj: about 1000 days of infrared brightening, then an optical eclipse 2.5 years later"
+  role: precedent
+- probe: neowise-collisions
+  id: "2603.10952"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "Gaia-GIC-1: optical dipper plus infrared transient read as a planetary collision"
+  role: competitor
+- probe: neowise-collisions
+  id: "2508.03964"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "Systematic ZTF dipper search over 63 million FGK stars"
+  role: competitor
+- probe: neowise-collisions
+  id: "2605.19059"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "VarWISE all-sky NEOWISE variability catalogue"
+  role: method
+- probe: neowise-collisions
+  id: "2511.22071"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "unTimely mid-infrared variable catalogue"
+  role: competitor
+- probe: neowise-collisions
+  id: "2303.08795"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "First all-sky mid-infrared transient search in NEOWISE"
+  role: competitor
+- probe: neowise-collisions
+  id: "2210.11856"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "WISE brightening and fade at TYC 4209-1322-1 read as a giant collision"
+  role: precedent
+- probe: neowise-collisions
+  id: "2403.18941"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "Persistent mid-infrared excess in 53 of 4.9 million FGK stars"
+  role: limit
+- probe: neowise-collisions
+  id: "2609.13955"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "NEOWISE variability study of 133 long-lived disks"
+  role: method
+- probe: neowise-collisions
+  id: "2507.03080"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "ASASSN-24fw: deep dimming without an infrared transient"
+  role: limit
+- probe: neowise-collisions
+  id: '2607.06684'
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 'Review of 21 extreme debris disks: stochastic infrared variability from Moon- to Mars-sized collisions; no NEOWISE search or event rate'
+  role: limit
+- probe: neowise-collisions
+  id: '2607.13227'
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: The most massive extreme debris disks need Mars- to Earth-mass impactors; no survey event rate
+  role: method
+- probe: neowise-collisions
+  id: '2603.22462'
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 'CPM 19 infrared source read as a pre-main-sequence UX Ori-type long eclipse: a false-positive class'
+  role: limit
+- probe: neowise-collisions
+  id: '2103.00568'
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 'Moór et al. 2021, a new sample of warm extreme debris disks from AllWISE (title seen in the arXiv listing): the static-excess precursor search'
+  role: precedent
+- probe: neowise-collisions
+  id: 10.1029/2024EO240581
+  retrieved: 2026-10-20
+  depth: full
+  claim: JWST follow-up of ASASSN-21qj (Kenworthy, van Capelleveen, Lock) found a fainter-than-expected signal; presented December 2024
+  role: precedent
+- probe: neowise-collisions
+  id: doi:10.3847/1538-3881/ab339a
+  retrieved: 2026-10-29
+  depth: abstract
+  claim: Kounkel and Covey (2019) find Gaia DR2 clusters and strings within 1 kpc and estimate their ages; SIMBAD lists the bright-search candidate Gaia DR3 5344918888145491200 as a member of their Theia 215
+  role: limit
+- probe: neowise-collisions
+  id: doi:10.3847/1538-3881/ad3108
+  retrieved: 2026-10-29
+  depth: abstract
+  claim: Vach et al. (2024) search a sample of 7,219 young stars (≲200 Myr) with TESS for transiting planets; SIMBAD links the candidate to this paper, which implies it is in that young sample (the table itself was not read)
+  role: limit
+- probe: neowise-collisions
+  id: 10.1038/s41586-023-06573-9
+  retrieved: 2026-11-14
+  depth: abstract
+  claim: "The Nature paper on ASASSN-21qj; OpenAlex finds 2MASS J08152329-3859234 and Gaia DR3 5539970601632026752 only here and in its ApJ precursor, identifying the search's dimming survivor"
+  role: precedent
+- probe: neowise-collisions
+  id: 10.3847/1538-4357/ace629
+  retrieved: 2026-11-14
+  depth: abstract
+  claim: "Sudden extreme obscuration of the Sun-like ASASSN-21qj and its circumstellar dust (ApJ 2023)"
+  role: precedent
+- probe: neowise-collisions
+  id: 10.1117/12.2567224
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "SPHEREx mission paper: the all-sky 0.75-5 µm spectral survey whose DR1 images the note's excess comes from"
+  role: method
+- probe: neowise-collisions
+  id: 10.1051/0004-6361/201629272
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "The Gaia mission paper, cited for Gaia DR3 and DR4 data as DPAC asks"
+  role: method
+- probe: neowise-collisions
+  id: 10.1088/1538-3873/aa80d9
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "ASAS-SN light-curve server paper, which Sky Patrol V3 asks users to cite"
+  role: method
+- probe: neowise-collisions
+  id: 10.1088/0004-637X/792/1/30
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "NEOWISE reactivation mission: the 3.4 and 4.6 µm single exposures the search reads"
+  role: method
+- probe: neowise-collisions
+  id: 10.3847/1538-4365/abd805
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "CatWISE2020 catalogue, used for the neighbour check and the SPHEREx W2 calibration"
+  role: method
+- probe: neowise-collisions
+  id: 10.3847/1538-3881/aca2ab
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "unTimely, the time-domain unWISE coadd catalogue of 2010-2020 used for the dust-temperature refit"
+  role: method
+- probe: neowise-collisions
+  id: 10.1017/pasa.2024.53
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "SkyMapper Southern Survey DR4, the source of the 2016-2017 i-band frames"
+  role: method
+- probe: neowise-collisions
+  id: 10.1088/0004-637X/788/1/48
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "Shappee et al. 2014, the ASAS-SN reference Sky Patrol V3 asks users to cite"
+  role: method
+- probe: neowise-collisions
+  id: 10.1088/1538-3873/aabadf
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "ATLAS survey system paper, cited for the forced photometry"
+  role: method
+- probe: neowise-collisions
+  id: 10.3847/2041-8213/ae3ddc
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "Gaia-GIC-1 (Tzanidakis & Davenport 2026, ApJL): an optical dipper with an infrared transient read as a planetesimal collision; the second dust-crossing case the note cites"
+  role: precedent
+- probe: neowise-collisions
+  id: 10.3847/1538-3881/ae1fd9
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "ASASSN-24fw (Zakamska et al. 2026, AJ): a months-long occultation of a main-sequence star read as a gas-rich disk around a companion; the companion-disk alternative"
+  role: competitor
+- probe: neowise-collisions
+  id: 10.1088/0004-6256/143/3/72
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "J1407 (Mamajek et al. 2012): a long, deep eclipse of a young Sun-like star by a ring system or circumsecondary disk"
+  role: precedent
+- probe: neowise-collisions
+  id: 10.3847/1538-3881/ab1260
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "Su et al. 2019: infrared variability of extreme debris disks read as the outcomes of large impacts"
+  role: precedent
+- probe: neowise-collisions
+  id: 10.1051/0004-6361/202243940
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "Gaia DR3 summary paper (Vallenari et al. 2023), the release paper ESA asks DR3 users to cite"
+  role: method
+- probe: neowise-collisions
+  id: 10.1088/1538-3873/ab936e
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "ATLAS Transient Science Server (Smith et al. 2020), cited with Tonry 2018 for the forced photometry"
+  role: method
+- probe: neowise-collisions
+  id: arXiv:2611.38160
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "WISE Transients Project (De et al. 2026): all-sky WISE difference-imaging alerts 2010-2024, a catalogue with no search for main-sequence brightenings; the nearest work to the note's novelty line"
+  role: competitor
+- probe: neowise-collisions
+  id: 10.3847/1538-4357/ac7c74
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "Astropy Collaboration 2022, cited as software"
+  role: method
+- probe: neowise-collisions
+  id: 10.1038/s41586-020-2649-2
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "NumPy (Harris et al. 2020), cited as software"
+  role: method
+- probe: neowise-collisions
+  id: 10.1109/MCSE.2007.55
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "Matplotlib (Hunter 2007), cited as software"
+  role: method
+- probe: neowise-collisions
+  id: 10.26131/IRSA144
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "NEOWISE-R Single Exposure (L1b) Source Table, IRSA data DOI"
+  role: method
+- probe: neowise-collisions
+  id: 10.26131/IRSA551
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "CatWISE2020 Catalog, IRSA data DOI"
+  role: method
+- probe: neowise-collisions
+  id: 10.26131/IRSA580
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "unWISE Time-Domain (unTimely) Catalog, IRSA data DOI"
+  role: method
+- probe: neowise-collisions
+  id: 10.26131/IRSA678
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "SPHEREx DR1 spectral images, IRSA data DOI; the frozen SPHEREx test read DR1 level-2 images"
+  role: method
+- probe: neowise-collisions
+  id: 10.25914/5M47-S621
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "SkyMapper DR4 release DOI, which SkyMapper's how-to-cite page asks for beside Onken et al. 2024"
+  role: method
+- probe: neowise-collisions
+  id: 10.3847/1538-4357/ae2be2
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "The SPHEREx Satellite Mission (Bock et al. 2026, ApJ 999, 139), the mission paper IRSA's SPHEREx page names as canonical"
+  role: method
+- probe: neowise-collisions
+  id: 10.3847/1538-4365/ae8843
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "The SPHEREx Image and Spectrophotometry Processing Pipeline (Akeson et al. 2026, ApJS 285, 67), the pipeline paper IRSA's SPHEREx page names as canonical"
+  role: method
+- probe: neowise-collisions
+  id: 10.1093/mnras/stad1625
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "Zuckerman et al. 2023, the published form of arXiv 2303.08795: an all-sky NEOWISE image-subtraction search for Galactic novae (49 outbursts), not for main-sequence brightenings"
+  role: competitor
+- probe: neowise-collisions
+  id: 10.1093/mnras/stac2595
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "Moór et al. 2022, the published form of arXiv 2210.11856: TYC 4209-1322-1's 2014-2018 WISE brightening and fade read as a giant collision at about 0.3 au"
+  role: precedent
+- probe: neowise-collisions
+  id: 10.26131/IRSA1
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "AllWISE Source Catalog (IRSA 2019), the neighbour check's catalogue for the 26 stars CatWISE2020 missed"
+  role: method
+- probe: neowise-collisions
+  id: 10.33232/001c.143105
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "ASASSN-24fw: an 8-month, 4.1 mag, nearly achromatic and polarized dimming of an F star, with a proposed 43.8 yr period; lists further long-occultation candidates (our star is not among them, table source read)"
+  role: precedent
+- probe: neowise-collisions
+  id: 10.1093/mnras/staf2251
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "ASASSN-24fw modelled as optically thick rings around a substellar companion; flat-bottomed ~200 d event; persistent pre-event infrared excess"
+  role: precedent
+- probe: neowise-collisions
+  id: 10.3847/1538-4357/aceda7
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "Gaia17bpp: a giant's 4.5 mag, 6.5 yr single dimming; WISE colour changes at minimum used as a diagnostic"
+  role: method
+- probe: neowise-collisions
+  id: 10.1093/mnras/stu2067
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "J1407: no repeat eclipse in 2012-2014 monitoring rules out large regions of companion mass-period space; the template for our repeat limits"
+  role: method
+- probe: neowise-collisions
+  id: 10.48550/arxiv.2606.26026
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "Giant-impact remnants are detectable as a sudden brightening then gradual dimming in optical and near-infrared; Gaia-era surveys can catch them"
+  role: precedent
+- probe: neowise-collisions
+  id: 10.3847/1538-4357/ac4bbb
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "HD 166191: a star-sized impact-produced dust clump transits during an infrared brightening; multiwavelength transit profiles bound its size and mass"
+  role: precedent
+- probe: neowise-collisions
+  id: 10.1088/0004-6256/140/4/1062
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: "DASCH digitises Harvard's photographic plates of 1880-1985, about 0.1 mag photometry, century-long light curves to about 17th magnitude"
+  role: method
+- probe: neowise-collisions
+  id: 10.1086/591785
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: "Gyrochronology calibration P = a (B−V0 − c)^b t^n for F7–K2 dwarfs (0.5 < B−V < 0.9), about 0.2 dex age precision; its Table 10 gives a, b, c, n used by the T8 gyro-age"
+  role: method
+- probe: neowise-collisions
+  id: 10.1117/1.JATIS.1.1.014003
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: "TESS mission paper (Ricker et al. 2015), cited for the full-frame images behind the T8 rotation period"
+  role: method
+- probe: neowise-collisions
+  id: 10.1017/pasa.2020.41
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: "RACS I (McConnell et al. 2020), the ASKAP continuum survey whose catalogues give the T14 radio limits"
+  role: method
+- probe: neowise-collisions
+  id: 10.3847/1538-3881/ad6b90
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: "Contardo & Hogg 2024: a search for mid-infrared excesses among about five million Gaia FGK stars, static rather than time-domain"
+  role: precedent
+- probe: neowise-collisions
+  id: 10.3847/1538-4357/aaae09
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: "BANYAN Σ (Gagné et al. 2018): Bayesian membership in 27 young associations within 150 pc from sky position, proper motion, parallax and RV; run as frozen for T11b"
+  role: method
+- probe: neowise-collisions
+  id: 10.3847/1538-3881/aae47f
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: "ATLAS's first variable-star catalogue (Heinze et al. 2018), which the ATLAS data page asks users of its photometry to cite with Tonry et al. 2018"
+  role: method
+- probe: neowise-collisions
+  id: 10.1051/0004-6361/202662345
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: "Gaia DR4 astrometric companion sensitivity (Hernández et al. 2026), the basis for the dark-companion mass limits at 2, 5 and 10 years"
+  role: limit
+- probe: neowise-collisions
+  id: "10.5281/zenodo.24780128"
+  retrieved: 2026-12-03
+  depth: full
+  claim: "This note's own deposit: code, frozen rules with freeze hashes, and logs; published 2026-12-04"
+  role: method
+- probe: neowise-collisions
+  id: "https://github.com/AlanShortz/oddsky"
+  retrieved: 2026-12-03
+  depth: full
+  claim: "Alan Shortz's public repo, case OS-0014 from 2026-10-27: the same star's 2017 near-total occultation, a lasting infrared colour shift and DASCH plates with no repeat, read as a companion's disk; an RNAAS note (AAS84426) submitted 2026-12-03"
+  role: competitor
+- probe: neowise-collisions
+  id: "https://alanshortz.com/writing/a-star-went-dark-for-three-months/"
+  retrieved: 2026-12-03
+  depth: full
+  claim: "Shortz's blog post on the same star, published 2026-12-03 and reposted at wpnews.pro"
+  role: competitor
+- probe: neowise-collisions
+  id: 10.26131/IRSA1
+  retrieved: 2026-12-04
+  depth: abstract
+  claim: "AllWISE Source Catalog, IRSA data DOI"
+  role: method
+- probe: neowise-collisions
+  id: 10.17909/0cp4-2j79
+  retrieved: 2026-12-04
+  depth: abstract
+  claim: "TESS Calibrated Full Frame Images, MAST data DOI"
+  role: method

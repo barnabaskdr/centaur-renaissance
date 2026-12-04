@@ -1,0 +1,48 @@
+- name: TESScut 21×21 FFI cutout, sector 13 (MAST)
+  url: https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=278.2758693&dec=-36.1203545&y=21&x=21&sector=13
+  file: tesscut/tess-s0013-1-4_278.275869_-36.120354_21x21_astrocut.fits
+  fetched: 2026-12-03
+  size_kb: 11494
+  sha256: 6833e866662acda1d358c301a82b3a8826afea6e567f7242b84b88004ed4a87d
+- name: TESScut 21×21 FFI cutout, sector 66 (MAST)
+  url: https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=278.2758693&dec=-36.1203545&y=21&x=21&sector=66
+  file: tesscut/tess-s0066-1-3_278.275869_-36.120354_21x21_astrocut.fits
+  fetched: 2026-12-03
+  size_kb: 105510
+  sha256: 5b100368c0ae1996909dfb8fed4073cde93b1de1a227a0166d96dfcd74eeb0c2
+- name: TESScut 21×21 FFI cutout, sector 93 (MAST)
+  url: https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=278.2758693&dec=-36.1203545&y=21&x=21&sector=93
+  file: tesscut/tess-s0093-1-3_278.275869_-36.120354_21x21_astrocut.fits
+  fetched: 2026-12-03
+  size_kb: 95903
+  sha256: f0f014826b6eecc2c46820f619d62aaf66efbe0c36bbf0b96ec36b837deb18f9
+- name: TESScut 21×21 FFI cutout, sector 104 (MAST)
+  url: https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=278.2758693&dec=-36.1203545&y=21&x=21&sector=104
+  file: tesscut/tess-s0104-1-3_278.275869_-36.120354_21x21_astrocut.fits
+  fetched: 2026-12-03
+  size_kb: 97464
+  sha256: 35791c8d8b2398c176f490eefba6a84afd6665cdcb8b4fe2de696ac95fd4f696
+- name: BANYAN Σ (Gagné et al. 2018, MIT licence), core.py at commit 6a3ddc6
+  url: https://raw.githubusercontent.com/jgagneastro/banyan_sigma/6a3ddc6719d593fd9e34033218e7af6b29df18d0/src/banyan_sigma/core.py
+  file: banyan_sigma-6a3ddc6/core.py
+  fetched: 2026-12-03
+  size_kb: 64
+  sha256: d1a8e6a29dd2c0251cbf56d37f7a86b21e62968733ac54673936c98cf7d64674
+- name: BANYAN Σ (Gagné et al. 2018, MIT licence), __init__.py at commit 6a3ddc6
+  url: https://raw.githubusercontent.com/jgagneastro/banyan_sigma/6a3ddc6719d593fd9e34033218e7af6b29df18d0/src/banyan_sigma/__init__.py
+  file: banyan_sigma-6a3ddc6/__init__.py
+  fetched: 2026-12-03
+  size_kb: 0
+  sha256: 8d03caff59504f7d8851c7587162e574720aef07d1186595b075832690182271
+- name: BANYAN Σ (Gagné et al. 2018, MIT licence), data/banyan_sigma_parameters.fits at commit 6a3ddc6
+  url: https://raw.githubusercontent.com/jgagneastro/banyan_sigma/6a3ddc6719d593fd9e34033218e7af6b29df18d0/src/banyan_sigma/data/banyan_sigma_parameters.fits
+  file: banyan_sigma-6a3ddc6/data/banyan_sigma_parameters.fits
+  fetched: 2026-12-03
+  size_kb: 8746
+  sha256: eac388a73340e44909c5f211201ed6456e294325263cc899e8ec5de70fc918c3
+- name: BANYAN Σ licence (MIT) at commit 6a3ddc6
+  url: https://raw.githubusercontent.com/jgagneastro/banyan_sigma/6a3ddc6719d593fd9e34033218e7af6b29df18d0/LICENSE
+  file: banyan_sigma-6a3ddc6/LICENSE
+  fetched: 2026-12-03
+  size_kb: 1
+  sha256: eb19abfe892cc8322ba63c398bdd89aa9a52d8915b8c273c5a934cd2e8075738
