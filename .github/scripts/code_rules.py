@@ -98,7 +98,10 @@ def style_problems(path: PurePath, *, tree: ast.Module, passed: set[str]) -> lis
         positional = [a.arg for a in [*fn.args.posonlyargs, *fn.args.args] if a.arg not in SELF_NAMES]
         dunder = fn.name.startswith("__") and fn.name.endswith("__")
         overrides = subclass and fn.name != "__init__"
-        if len(positional) > 1 and fn.name not in passed and not overrides and (not dunder or fn.name == "__init__"):
+        # numba cannot bind keyword-only parameters when one compiled function calls another
+        jitted = any("jit" in ast.unparse(d).split("(")[0] for d in fn.decorator_list)
+        exempt = fn.name in passed or overrides or jitted or (dunder and fn.name != "__init__")
+        if len(positional) > 1 and not exempt:
             out.append(f"{where}: parameters after `{positional[0]}` are keyword-only (add `*`)")
         doc = ast.get_docstring(fn, clean=False)
         private = fn.name.startswith("_") or nested
