@@ -18,7 +18,7 @@ from token_tax.tokenisers import counts, harness, load
 
 
 def preflight() -> None:
-    """Load and harness-check every open tokeniser without reading corpus text or writing anything, and exit 1 on any failure."""
+    """Load and check every open tokeniser without reading corpus text or writing, exiting 1 on any failure."""
     failed = False
     for model in (m for m in models() if m.access == "open"):
         try:

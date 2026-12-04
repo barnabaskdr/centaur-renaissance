@@ -1,8 +1,7 @@
 """Per-call input, visible and hidden-reasoning tokens by EU language against English, from clembench's request logs.
 
-An episode is game, experiment and instance. A language pairs with English on the episodes both finished, and a ratio
-is the sum of episode means over the sum of English's, with a bootstrap over episodes stratified by game. The logs are a
-sparse, blobless checkout at the pinned commit in `refdata/sources/`, fetched on first run (about 2.3 GB).
+A language pairs with English on episodes (game, experiment, instance) both finished; a ratio is summed episode means
+over English's, bootstrapped over episodes by game. Logs: a sparse checkout at the pinned commit in `refdata/sources/`.
 """
 
 import io

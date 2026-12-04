@@ -1,3 +1,5 @@
+"""Guard the steps' sampling, counting, joining, reasoning parsing and batch spending."""
+
 import importlib.util
 import json
 from pathlib import Path
@@ -17,6 +19,7 @@ STEPS = Path(__file__).resolve().parents[1] / "steps"
 
 
 def load(step: str) -> ModuleType:
+    """Import a step's run.py as a module."""
     spec = importlib.util.spec_from_file_location(step.replace("-", "_"), STEPS / step / "run.py")
     assert spec is not None and spec.loader is not None
     module = importlib.util.module_from_spec(spec)
@@ -63,7 +66,7 @@ def test_chunks_respect_the_limit_and_keep_order() -> None:
     assert count.chunks(units=["a", "b", "c"], texts=texts, limit=14) == [["a", "b"], ["c"]]
 
 
-def test_counter_retries_429_and_caches(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+def test_counter_retries_429_and_caches(tmp_path: Path, *, monkeypatch: pytest.MonkeyPatch) -> None:
     count = load(step="03-closed-count")
     monkeypatch.setenv("ANTHROPIC_API_KEY", "test")
     replies = iter([httpx.Response(429, headers={"retry-after": "0"}), httpx.Response(200, json={"input_tokens": 9})])
@@ -172,7 +175,7 @@ def test_parsers_split_reasoning_from_visible_output() -> None:
 
 
 def test_a_rerun_polls_a_submitted_batch_instead_of_resubmitting(
-    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+    tmp_path: Path, *, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     output = load(step="06-output-side")
     monkeypatch.setattr(output, "SUBMITTED", tmp_path / "submitted")
@@ -213,7 +216,7 @@ def test_a_rerun_polls_a_submitted_batch_instead_of_resubmitting(
     assert row["counts"] and row["detected_lang"] == "en"
 
 
-def test_a_wave_is_never_submitted_past_its_own_pools_cap(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+def test_a_wave_is_never_submitted_past_its_own_pools_cap(tmp_path: Path, *, monkeypatch: pytest.MonkeyPatch) -> None:
     output = load(step="06-output-side")
     monkeypatch.setattr(output, "SUBMITTED", tmp_path / "submitted")
     monkeypatch.setattr(output, "ANSWERS", tmp_path / "answers")
@@ -232,7 +235,8 @@ def test_a_wave_is_never_submitted_past_its_own_pools_cap(tmp_path: Path, monkey
 
 
 class WordTokeniser:
-    def encode(self, text: str, add_special_tokens: bool) -> list[str]:
+    def encode(self, text: str, *, add_special_tokens: bool) -> list[str]:
+        """Split text on whitespace, standing in for a tokenizer."""
         return text.split()
 
 

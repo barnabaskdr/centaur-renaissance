@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "To cite a single project, use the citation in its README."
+title: "centaur-renaissance: research projects done with LLM agents"
+type: software
+authors:
+  - family-names: "Kádár"
+    given-names: "Barnabás"  # leak-ok: owner name citation author
+    orcid: "https://orcid.org/0009-0009-3699-6907"
+license: MIT
+repository-code: "https://github.com/barnabaskdr/centaur-renaissance"

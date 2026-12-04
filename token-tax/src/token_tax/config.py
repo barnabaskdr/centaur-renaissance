@@ -1,4 +1,4 @@
-"""Typed views of `params.yaml` and `prices.yaml`, the only places a language, model or price is declared.
+"""Typed views of `params.yaml` and `data/prices.yaml`, the only places a language, model or price is declared.
 
 Every step filters these tables rather than keeping its own list, so adding a language or model is a config edit.
 """
@@ -114,5 +114,5 @@ def prices() -> dict[str, Price]:
             priced_on=row["priced_on"],
             promotional=row["promotional"],
         )
-        for key, row in _load(name="prices.yaml")["rates"].items()
+        for key, row in _load(name="data/prices.yaml")["rates"].items()
     }

@@ -28,7 +28,8 @@ plt.rcParams.update(
 )
 
 
-def save(fig: plt.Figure, name: str) -> None:
+def save(fig: plt.Figure, *, name: str) -> None:
+    """Save a figure as PDF and PNG in the step's fig folder."""
     out = step_dir(step="07-render") / "fig"
     out.mkdir(exist_ok=True)
     for ext in ("pdf", "png"):

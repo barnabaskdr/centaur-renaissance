@@ -14,12 +14,19 @@ Public repository of published research projects, one self-contained folder per 
 
 ## Adding a project
 
-A project is a folder per bet. A bet that releases several probes holds one subfolder per probe (`<bet>/<probe>/`), each its own uv project, and a later probe only adds a subfolder. A single-probe bet such as `token-tax/` stays flat. A released folder changes only under its own `## Deviations`. Each release is a git tag `<bet>/<probe>-vN` (`<bet>-vN` when flat), and its Zenodo deposit is built from that tag as a new version under the bet's one concept DOI.
+Every top-level folder except `.github/` and `common/` is one project, named for what it finds or measures (`quebec-boreal-forest-ring-map`), not for an internal bet. A later probe of the same question is a new sibling folder with its own name. A released folder changes only under its README's `## Deviations`. Each release is a git tag `<folder>-vN`, and its Zenodo deposit is built from that tag. The two v1 tags `boreal-forest-rings/boreal-forest-ring-map-v1` and `exoplanet-collision-afterglows/neowise-collisions-v1` keep their old paths (and the shared folder's old name, `kit/`), since their registrations and deposits refer to those trees.
 
-Shared helpers live in `kit/`, the `research_kit` package, and a project depends on it as `research_kit = { path = "../../kit" }` (`../kit` when flat). Its modules are byte-identical copies of the upstream ones, so never edit them here. A deposit packs `kit/` beside the project.
+`.github/scripts/check_project.py` defines the shape, and CI, the pre-commit hook and the export tool all run it. Its naming and style rules live in `.github/scripts/code_rules.py`, a byte-identical copy of the upstream module, so never edit it here:
+
+- A project holds only `README.md`, `CLAUDE.md` (its delta from this file), `PROTOCOL.md` (preregistered projects, with `## Registration` and `## Deviations`), `pyproject.toml`, `uv.lock`, `.python-version`, `params.yaml`, and the folders `src/`, `steps/`, `data/`, `docs/` and `tests/`.
+- The README opens with the question, then has `## Method`, `## Layout`, `## Reproduce`, `## Data and licence`, `## AI use` and `## Citation`.
+- Code is a package, `src/<package>/<stage>/<module>.py`, run as `uv run python -m <package>.<stage>.<module>` and imported by package path. At most 12 modules share a folder. A module name is snake_case words saying what it does, with no digits but a year and no vague words (`utils`, `page`, `patch`). A rule's code, such as T10, goes in the docstring, not the name.
+- Parameters after the first are keyword-only, unless the function is passed as a value. Modules have a docstring of at most 4 lines, public functions a one-line imperative one, private functions none.
+
+Each project's `pyproject.toml` runs ruff with `I`, `UP`, `B` and `S101` and ty, and CI runs both. A pipeline may follow `token-tax/`'s `params.yaml` and step contract, but nothing requires either. A project published from its own repository, as a Tiny Tapeout design must be, gets a README row linking there and no folder.
+
+Shared helpers live in `common/`, the `probe_common` package, and a project depends on it as `probe-common = { path = "../common" }`. Its modules are byte-identical copies of the upstream ones, so never edit them here. A deposit packs `common/` beside the project.
 
 Git holds code and small tables only. Data goes to Zenodo, never to git or LFS. The pre-commit hook refuses a file over 5 MB, a project over 20 MB, data and archive formats outside a `fig/` folder, secrets and private facts. Files enter through the export tool, which runs that hook, never by hand. A project's folder appears only on its release day, with its paper and post: the hook refuses a new folder before then, so no code is published ahead of its result.
 
 CI runs on GitHub-hosted runners only. A self-hosted runner never serves this repository, since a fork's pull request would run code on it.
-
-A project is a folder with its own `pyproject.toml` and `uv.lock` (where it has code), a `README.md` giving its question, method, AI use, data licence and how to reproduce it, and a `CLAUDE.md` holding only its delta from this file. Only a preregistered project adds `PROTOCOL.md` with `## Registration` and `## Deviations`. A pipeline may follow `token-tax/`'s `params.yaml` and step contract, but nothing requires either. A project published from its own repository, as a Tiny Tapeout design must be, gets a README row linking there and no folder.

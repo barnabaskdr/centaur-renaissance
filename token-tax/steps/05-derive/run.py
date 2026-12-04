@@ -1,7 +1,7 @@
 """Turn step 02 and 03 counts into ratios to English, tokens per document, context share and cost per document.
 
 Ratios use units present in both languages, and again units present in all. DGT supplies ratios only, being aligned
-segments. A model with a row in `prices.yaml` is costed as bought API access, and one without as self-hosting, in tokens.
+segments. A model priced in `data/prices.yaml` is costed as bought API access, one without as self-hosting, in tokens.
 """
 
 import io
@@ -25,7 +25,7 @@ CLOSED_SCHEMA = {
 
 
 def units(open_counts: pl.DataFrame, closed_counts: pl.DataFrame) -> pl.DataFrame:
-    """Stack the open and closed counts as (model, source, lang, unit, doc_id, tokens), where a closed unit is one counted request."""
+    """Stack open and closed counts as (model, source, lang, unit, doc_id, tokens); a closed unit is one request."""
     open_part = open_counts.select("model", "source", "lang", unit="unit_id", doc_id="doc_id", tokens="tokens")
     closed_part = closed_counts.filter(pl.col("complete")).select(
         "model", "source", "lang", unit="chunk", doc_id="doc_id", tokens="tokens"

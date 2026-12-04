@@ -66,7 +66,7 @@ def _headers(vendor: str) -> dict[str, str]:
     }[vendor]
 
 
-def submit(client: httpx.Client, model: Model, jobs: list[Job], max_tokens: int) -> str:
+def submit(client: httpx.Client, *, model: Model, jobs: list[Job], max_tokens: int) -> str:
     """Submit one vendor batch and return its ID, sending no temperature since the closed models reject or ignore it."""
     vendor = model.vendor or ""
     if vendor == "anthropic":
@@ -142,7 +142,7 @@ def submit(client: httpx.Client, model: Model, jobs: list[Job], max_tokens: int)
     return response.json()["name"]
 
 
-def poll(client: httpx.Client, model: Model, batch_id: str) -> list[Answer] | None:
+def poll(client: httpx.Client, *, model: Model, batch_id: str) -> list[Answer] | None:
     """Return a finished batch's answers, or None while it is still running."""
     vendor = model.vendor or ""
     if vendor == "anthropic":
@@ -247,7 +247,7 @@ def parse_gemini(item: dict) -> Answer:
     )
 
 
-def openrouter(client: httpx.Client, model: Model, job: Job, max_tokens: int, temperature: float) -> Answer:
+def openrouter(client: httpx.Client, *, model: Model, job: Job, max_tokens: int, temperature: float) -> Answer:
     """Run one job synchronously on OpenRouter's lowest-priced provider."""
     response = client.post(
         OPENROUTER,
@@ -266,7 +266,7 @@ def openrouter(client: httpx.Client, model: Model, job: Job, max_tokens: int, te
     return parse_openrouter(custom_id=job.custom_id, body=response.json())
 
 
-def parse_openrouter(custom_id: str, body: dict) -> Answer:
+def parse_openrouter(custom_id: str, *, body: dict) -> Answer:
     """Reduce one chat completion, where a returned `reasoning` string is the full trace."""
     choice = body["choices"][0]
     usage = body["usage"]

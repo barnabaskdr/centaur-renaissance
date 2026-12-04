@@ -45,7 +45,7 @@ def load(model: Model) -> tuple[str, PreTrainedTokenizerBase]:
     return revision, tokeniser
 
 
-def harness(key: str, tokeniser: PreTrainedTokenizerBase) -> list[str]:
+def harness(key: str, *, tokeniser: PreTrainedTokenizerBase) -> list[str]:
     """Fail on empty-text tokens or batch counts that differ from single ones, and return probes that do not round-trip."""
     empty = tokeniser.encode("", add_special_tokens=False)
     if empty:

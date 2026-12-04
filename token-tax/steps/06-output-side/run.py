@@ -1,8 +1,7 @@
 """Generate answers to the output tasks in every language and record their billed output, under hard per-pool stops.
 
-A wave is one run (the main run, the English-instruction test or an effort level) on one language and one model. Before it is sent, its worst case (UTF-8 bytes as an input-token bound plus the
-full output limit, at the billed rate) is reserved in its pool's ledger. Waves go in drop order, so the last languages are
-the ones a full budget leaves out. Batch IDs are saved the moment they exist, and a re-run polls them, never resubmits.
+A wave (one run, language and model) reserves its worst case in its pool's ledger before it is sent; waves go in drop
+order, so a full budget cuts the last languages. Saved batch IDs are polled on re-run, never resubmitted.
 """
 
 import argparse
@@ -76,7 +75,7 @@ def short_acts() -> list[str]:
     return sorted(ids)
 
 
-def pick(tasks: list[str], ids: list[str], seed: int) -> dict[str, str]:
+def pick(tasks: list[str], *, ids: list[str], seed: int) -> dict[str, str]:
     """Assign each task a distinct document, lowest sha256(seed|task|doc_id) first."""
     chosen: dict[str, str] = {}
     for task in tasks:
@@ -115,6 +114,7 @@ def wave_order() -> list[str]:
 
 def jobs_for(
     lang: str,
+    *,
     tasks: dict,
     docs: dict[str, tuple[str, str]],
     dry_run: bool,
@@ -141,8 +141,8 @@ def jobs_for(
     ]
 
 
-def plan(tasks: dict, docs: dict[str, tuple[str, str]], dry_run: bool) -> list[Wave]:
-    """Return the main waves, then the repeats and the English-instruction and effort tests, so a short budget drops those first."""
+def plan(tasks: dict, *, docs: dict[str, tuple[str, str]], dry_run: bool) -> list[Wave]:
+    """Return the main waves, then repeats and the English-instruction and effort tests, which a short budget drops."""
     axis = params()["axis1"]
     generation = [m for m in models() if m.generation]
     by_key = {m.key: m for m in generation}
@@ -170,7 +170,12 @@ def plan(tasks: dict, docs: dict[str, tuple[str, str]], dry_run: bool) -> list[W
             for m in generation
         ),
         *(
-            Wave(f"effort-{level}", lang, replace(by_key[key], effort=level), jobs_for(lang, tasks, docs, dry_run))
+            Wave(
+                f"effort-{level}",
+                lang,
+                replace(by_key[key], effort=level),
+                jobs_for(lang, tasks=tasks, docs=docs, dry_run=dry_run),
+            )
             for level in sweep["levels"]
             for lang in sweep["languages"]
             for key in sweep["models"]
@@ -184,8 +189,8 @@ def pool(model: Model) -> str:
     return vendor if vendor in params()["axis1"]["budget_usd_caps"] else "other"
 
 
-def worst_case(model: Model, jobs: list[Job]) -> float:
-    """Return a wave's worst case, with UTF-8 bytes as the upper bound on input tokens for byte-level and SentencePiece BPE."""
+def worst_case(model: Model, *, jobs: list[Job]) -> float:
+    """Return a wave's worst case, bounding input tokens by UTF-8 bytes for byte-level and SentencePiece BPE."""
     return worst_case_usd(
         requests=[Request(model=model.key, input_tokens=len(j.prompt.encode("utf-8"))) for j in jobs],
         prices=prices(),
@@ -204,7 +209,7 @@ def billed(model: Model, answers: list[Answer]) -> float:
     )
 
 
-def run_openrouter(client: httpx.Client, model: Model, jobs: list[Job], directory: Path) -> list[Answer]:
+def run_openrouter(client: httpx.Client, *, model: Model, jobs: list[Job], directory: Path) -> list[Answer]:
     """Run each job not yet answered, saving every answer as it arrives."""
     sampling = params()["sampling"]
 
@@ -226,7 +231,7 @@ def run_openrouter(client: httpx.Client, model: Model, jobs: list[Job], director
         return list(pool.map(one, jobs))
 
 
-def check(answer: Answer, lang: str, model: str, count: Callable[[str], int] | None) -> dict:
+def check(answer: Answer, *, lang: str, model: str, count: Callable[[str], int] | None) -> dict:
     """Return the answer row with the completion check applied, splitting reasoning out where the API did not."""
     recount = count is not None and answer.reasoning_tokens == 0 and answer.trace_class != "unavailable"
     if recount and count is not None:
@@ -246,7 +251,7 @@ def check(answer: Answer, lang: str, model: str, count: Callable[[str], int] | N
     }
 
 
-def visible_counter(client: httpx.Client, model: Model) -> Callable[[str], int] | None:
+def visible_counter(client: httpx.Client, *, model: Model) -> Callable[[str], int] | None:
     """Return a counter for the visible answer where the API bills reasoning without a separate count, else None."""
     if model.route == "openrouter":
         tokeniser = load(model=model)[1]
@@ -258,7 +263,7 @@ def visible_counter(client: httpx.Client, model: Model) -> Callable[[str], int] 
     return None
 
 
-def advance(client: httpx.Client, ledgers: dict[str, Ledger], wave: Wave) -> str:
+def advance(client: httpx.Client, *, ledgers: dict[str, Ledger], wave: Wave) -> str:
     """Move one wave on and return done, waiting (still running), or unaffordable or refused (not submitted)."""
     model, jobs, name = wave.model, wave.jobs, wave.name
     result = ANSWERS / f"{name}.jsonl"

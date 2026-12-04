@@ -1,8 +1,7 @@
 """Fix the sample of NTREX-128 news, DGT-TM legal segments, whole EUR-Lex acts, ParlaMint-HU speeches and HU Wikipedia.
 
-Units are ranked by sha256(seed|source|unit_id), so the language never enters selection. Parallel sources choose on
-the English side and every other language takes the same IDs, with gaps written to `missing.jsonl`, not intersected
-away. Output is canonical JSONL per (source, language) plus `manifest.sha256`, which also hashes each source file.
+Units rank by sha256(seed|source|unit_id), so language never enters selection; parallel sources pick on the English side
+and others take the same IDs, gaps to `missing.jsonl`. Writes JSONL per (source, language) and `manifest.sha256`.
 """
 
 import hashlib
@@ -32,12 +31,12 @@ CELEX_ACT = re.compile(r"^3(\d{4})([RLD])\d{4}$")
 XHTML_P = "{http://www.w3.org/1999/xhtml}p"
 
 
-def _key(seed: int, source: str, unit_id: str) -> str:
+def _key(seed: int, *, source: str, unit_id: str) -> str:
     return hashlib.sha256(f"{seed}|{source}|{unit_id}".encode()).hexdigest()
 
 
-def _fetch(client: httpx.Client, url: str, path: Path, headers: dict[str, str] | None = None) -> int:
-    """Download once to `path` and return the HTTP status, 200 for a file already on disk."""
+# Download once to `path` and return the HTTP status, 200 for a file already on disk.
+def _fetch(client: httpx.Client, *, url: str, path: Path, headers: dict[str, str] | None = None) -> int:
     if path.exists():
         return 200
     for attempt in range(4):
@@ -59,13 +58,13 @@ def _fetch(client: httpx.Client, url: str, path: Path, headers: dict[str, str] |
     raise RuntimeError(f"unreachable: {url}")
 
 
-def _write_cells(out: Path, source: str, rows: dict[str, list[dict]], missing: list[dict]) -> None:
+def _write_cells(out: Path, *, source: str, rows: dict[str, list[dict]], missing: list[dict]) -> None:
     for iso, cell in rows.items():
         write_atomic(path=out / source / f"{iso}.jsonl", data=canonical_jsonl(rows=cell, key=("unit_id",)))
     write_atomic(path=out / source / "missing.jsonl", data=canonical_jsonl(rows=missing, key=("lang", "unit_id")))
 
 
-def ntrex(client: httpx.Client, langs: list[Language], seed: int, out: Path) -> dict[str, str]:
+def ntrex(client: httpx.Client, *, langs: list[Language], seed: int, out: Path) -> dict[str, str]:
     """Write every NTREX-128 sentence, keyed `doc_id:line`, so whole-article cost is a group-by."""
     commit = params()["corpus"]["ntrex_commit"]
     base = SOURCES / "ntrex" / commit
@@ -103,8 +102,8 @@ def _dgt_lang(code: str) -> str:
     return code.split("-")[0].upper()
 
 
-def _tmx_units(data: bytes, celex: str) -> Iterator[tuple[str, dict[str, str]]]:
-    """Yield (`celex:position`, {DGT code: segment}) per translation unit of one TMX file."""
+# Yield (`celex:position`, {DGT code: segment}) per translation unit of one TMX file.
+def _tmx_units(data: bytes, *, celex: str) -> Iterator[tuple[str, dict[str, str]]]:
     for position, (_, tu) in enumerate(etree.iterparse(io.BytesIO(data), tag="tu"), start=1):
         segs: dict[str, str] = {}
         for tuv in tu.iterfind("tuv"):
@@ -118,8 +117,8 @@ def _tmx_units(data: bytes, celex: str) -> Iterator[tuple[str, dict[str, str]]]:
         yield f"{celex}:{position:05d}", segs
 
 
-def dgt(langs: list[Language], seed: int, out: Path) -> tuple[dict[str, str], list[str]]:
-    """Choose `dgt_units` units on the English side and return source hashes and the CELEX acts complete in every language."""
+def dgt(langs: list[Language], *, seed: int, out: Path) -> tuple[dict[str, str], list[str]]:
+    """Choose `dgt_units` English units; return source hashes and the CELEX acts complete in every language."""
     corpus = params()["corpus"]
     min_year = corpus["dgt_min_celex_year"]
     want = {lang.dgt_code for lang in langs if lang.dgt_code}
@@ -171,14 +170,15 @@ def _invert(key: str) -> str:
     return key.translate(str.maketrans("0123456789abcdef", "fedcba9876543210"))
 
 
+# Return an act's paragraphs, one per line, from the `p` elements that hold all body text in the Publications Office
+# XHTML.
 def _xhtml_text(path: Path) -> str:
-    """Return an act's paragraphs, one per line, from the `p` elements that hold all body text in the Publications Office XHTML."""
     tree = etree.parse(str(path), parser=etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False))
     paragraphs = (" ".join("".join(str(t) for t in p.itertext()).split()) for p in tree.iter(XHTML_P))
     return "\n".join(text for text in paragraphs if text)
 
 
-def eurlex(client: httpx.Client, langs: list[Language], seed: int, out: Path, celexes: list[str]) -> dict[str, str]:
+def eurlex(client: httpx.Client, *, langs: list[Language], seed: int, out: Path, celexes: list[str]) -> dict[str, str]:
     """Fetch the `eurlex_acts` lowest-keyed complete acts in every EU language as whole documents."""
     chosen = sorted(celexes, key=lambda c: _key(seed=seed, source="eurlex", unit_id=c))[
         : params()["corpus"]["eurlex_acts"]
@@ -203,8 +203,8 @@ def eurlex(client: httpx.Client, langs: list[Language], seed: int, out: Path, ce
     return hashes
 
 
+# Yield (utterance ID, text) from the plain-text layer, whose lines are `u-id<TAB>text`.
 def _speeches(path: Path) -> Iterator[tuple[str, str]]:
-    """Yield (utterance ID, text) from the plain-text layer, whose lines are `u-id<TAB>text`."""
     with tarfile.open(path, mode="r:gz") as archive:
         for member in archive:
             name = member.name
@@ -221,7 +221,7 @@ def _speeches(path: Path) -> Iterator[tuple[str, str]]:
                     yield unit_id, text.strip()
 
 
-def parlamint(client: httpx.Client, seed: int, out: Path) -> dict[str, str]:
+def parlamint(client: httpx.Client, *, seed: int, out: Path) -> dict[str, str]:
     """Take the lowest-keyed whole Hungarian speeches up to `parlamint_bytes` of UTF-8."""
     corpus = params()["corpus"]
     path = SOURCES / "ParlaMint-HU.tgz"
@@ -249,7 +249,7 @@ def parlamint(client: httpx.Client, seed: int, out: Path) -> dict[str, str]:
     return {f"source/parlamint/{path.name}": sha256_file(path=path)}
 
 
-def wikipedia(client: httpx.Client, seed: int, out: Path) -> dict[str, str]:
+def wikipedia(client: httpx.Client, *, seed: int, out: Path) -> dict[str, str]:
     """Take the lowest-keyed whole Hungarian Wikipedia articles up to `wikipedia_bytes`, ranked over every shard."""
     corpus = params()["corpus"]
     revision = corpus["wikipedia_revision"]

@@ -23,7 +23,7 @@ def step_dir(step: str) -> Path:
     return path
 
 
-def write_atomic(path: Path, data: bytes) -> None:
+def write_atomic(path: Path, *, data: bytes) -> None:
     """Write bytes to a temporary sibling unique to this process, then rename it over the target."""
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
@@ -31,7 +31,7 @@ def write_atomic(path: Path, data: bytes) -> None:
     os.replace(tmp, path)
 
 
-def canonical_jsonl(rows: Iterable[dict], key: tuple[str, ...]) -> bytes:
+def canonical_jsonl(rows: Iterable[dict], *, key: tuple[str, ...]) -> bytes:
     """Return rows as NFC, LF-terminated UTF-8 JSONL, sorted on `key`, with fields in insertion order."""
     normalised = [
         {k: unicodedata.normalize("NFC", v) if isinstance(v, str) else v for k, v in row.items()} for row in rows
@@ -50,7 +50,7 @@ def sha256_file(path: Path) -> str:
     return digest.hexdigest()
 
 
-def write_manifest(directory: Path, extra: dict[str, str]) -> str:
+def write_manifest(directory: Path, *, extra: dict[str, str]) -> str:
     """Write `manifest.sha256` over every `*.jsonl` under a directory plus `extra` lines and return the overall hash."""
     lines = [f"{sha256_file(path=p)}  {p.relative_to(directory).as_posix()}" for p in directory.rglob("*.jsonl")]
     lines += [f"{digest}  {name}" for name, digest in extra.items()]
@@ -59,6 +59,6 @@ def write_manifest(directory: Path, extra: dict[str, str]) -> str:
     return hashlib.sha256(body.encode("utf-8")).hexdigest()
 
 
-def write_json(path: Path, payload: object) -> None:
+def write_json(path: Path, *, payload: object) -> None:
     """Write indented JSON atomically."""
     write_atomic(path=path, data=(json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))

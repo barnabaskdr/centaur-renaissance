@@ -16,7 +16,7 @@ COUNTERS = {"claude": "claude-opus-5-5", "gpt": "gpt-6.2-sol", "gemini": "gemini
 ACT_TASKS = {"citizen", "letter", "obligations"}
 
 
-def summary(frame: pl.DataFrame, col: str) -> dict | None:
+def summary(frame: pl.DataFrame, *, col: str) -> dict | None:
     """Return the median, range and Hungarian's value and rank (most expensive first) of `col` over EU languages."""
     eu = frame.filter(pl.col("lang").is_in(EU)).sort(col, descending=True)
     langs = eu["lang"].to_list()
@@ -38,13 +38,13 @@ def input_side() -> dict:
     out: dict = {"closed": {}, "open": {}, "comparators": {}}
     for name, model in COUNTERS.items():
         out["closed"][name] = {
-            source: summary(ratios.filter(pl.col("model") == model, pl.col("source") == source), "ratio")
+            source: summary(ratios.filter(pl.col("model") == model, pl.col("source") == source), col="ratio")
             for source in ("ntrex", "dgt", "eurlex")
         }
     closed = {m for m in ratios["model"].unique() if m.startswith(("claude", "gpt-6", "gemini"))}
     for model in sorted(set(ratios["model"].unique()) - closed):
         out["open"][model] = {
-            source: summary(ratios.filter(pl.col("model") == model, pl.col("source") == source), "ratio")
+            source: summary(ratios.filter(pl.col("model") == model, pl.col("source") == source), col="ratio")
             for source in ("ntrex", "dgt", "eurlex")
         }
     # Turkish, Korean and Chinese are NTREX-only comparators outside the EU table.
@@ -63,7 +63,7 @@ def input_side() -> dict:
     return out
 
 
-def paired(answers: pl.DataFrame, run: str = "main") -> pl.DataFrame:
+def paired(answers: pl.DataFrame, *, run: str = "main") -> pl.DataFrame:
     """Return per (model, lang, kind) token sums against English's over tasks both answered and passed."""
     ok = answers.filter(pl.col("counts"), pl.col("run") == run).with_columns(
         task=pl.col("custom_id").str.split("-").list.get(1),
@@ -115,7 +115,7 @@ def output_side() -> dict:
             inp = ratios.filter(pl.col("model") == model, pl.col("source") == source).select("lang", input="ratio")
             both = part.join(inp, on="lang").filter(pl.col("lang").is_in(EU))
             entry[kind] = {
-                **{col: summary(part.drop_nulls(col), col) for col in ("total", "visible", "reasoning")},
+                **{col: summary(part.drop_nulls(col), col=col) for col in ("total", "visible", "reasoning")},
                 "en_reasoning_share": part["en_reasoning_share"].median(),
                 "output_over_input_languages": both.filter(pl.col("total") > pl.col("input")).height,
                 "input_median": both["input"].median(),

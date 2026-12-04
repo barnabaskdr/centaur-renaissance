@@ -1,16 +1,44 @@
 # centaur-renaissance
 
+[![ci](https://github.com/barnabaskdr/centaur-renaissance/actions/workflows/ci.yml/badge.svg)](https://github.com/barnabaskdr/centaur-renaissance/actions/workflows/ci.yml)
+[![licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 Research projects I do with LLM agents. The agents do most of the searching, coding and running, and I choose the questions, make the judgement calls and sign off every result. A project is added here when its result is ready, and a preregistered one links its registration.
 
-| Project | Question | Method |
+| Project | Question | Record |
 |---|---|---|
-| [token-tax](token-tax/) | What the same content costs in tokens in each of the 24 EU official languages, at input and output | [PROTOCOL.md](token-tax/PROTOCOL.md) |
-| [boreal-forest-rings](boreal-forest-rings/boreal-forest-ring-map/) | Where Quebec's boreal forest rings sit, what ground lies under them and whether detectors can find them | [README](boreal-forest-rings/boreal-forest-ring-map/README.md) |
-| [exoplanet-collision-afterglows](exoplanet-collision-afterglows/neowise-collisions/) | Whether planetary collisions show as lasting infrared brightenings of Sun-like stars in NEOWISE | [README](exoplanet-collision-afterglows/neowise-collisions/README.md) |
+| [token-tax](token-tax/) | What the same content costs in tokens in each of the 24 EU official languages, at input and output | [![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2F5E9UJ-blue)](https://doi.org/10.17605/OSF.IO/5E9UJ) |
+| [quebec-boreal-forest-ring-map](quebec-boreal-forest-ring-map/) | Where Quebec's boreal forest rings sit, what ground lies under them and whether detectors can find them | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24807559.svg)](https://doi.org/10.5281/zenodo.24807559) |
+| [neowise-collision-afterglow-search](neowise-collision-afterglow-search/) | Whether planetary collisions show as lasting infrared brightenings of Sun-like stars in NEOWISE | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24780128.svg)](https://doi.org/10.5281/zenodo.24780128) |
 
-## Layout
+## Repository layout
 
-Each project is a self-contained folder with its own README, and its own `pyproject.toml` and `uv.lock` where it has code. A preregistered project also has a `PROTOCOL.md`. Run every command from inside the project folder.
+Every project is one top-level folder in the same shape, and `.github/scripts/check_project.py` holds each one to it in CI and before every commit.
+
+```
+<project>/
+  README.md          question, then Method, Layout, Reproduce, Data and licence, AI use, Citation
+  CLAUDE.md          the coding agent's notes for this project
+  PROTOCOL.md        the preregistered protocol, where there is one
+  pyproject.toml     its own uv project and lock, so no project moves another's dependencies
+  src/<package>/     the code, one subpackage per stage of the work
+  steps/             numbered pipeline entry points, where the project has a pipeline
+  data/  docs/       small tracked inputs, and method notes
+  tests/
+common/              probe_common, small helpers the projects share
+```
+
+Run every command from inside the project folder, as its README's Reproduce section shows. Large data never enters git, and each project's README says where it is deposited.
+
+## Moved
+
+The released projects used to sit one level deeper, and the shared helpers were `kit/`. GitHub does not redirect a moved folder, so an older link to `main` maps as follows. The tagged releases keep their original paths.
+
+| Old path | New path |
+|---|---|
+| `boreal-forest-rings/boreal-forest-ring-map/` | [`quebec-boreal-forest-ring-map/`](quebec-boreal-forest-ring-map/) |
+| `exoplanet-collision-afterglows/neowise-collisions/` | [`neowise-collision-afterglow-search/`](neowise-collision-afterglow-search/) |
+| `kit/` (package `research_kit`) | [`common/`](common/) (package `probe_common`) |
 
 ## AI use
 
@@ -18,4 +46,4 @@ I do every project here with LLM coding agents, currently Claude Code on Anthrop
 
 ## Licence
 
-Code is MIT ([LICENSE](LICENSE)). Each project's README gives the licence of its data and results.
+Code is MIT ([LICENSE](LICENSE)). Each project's README gives the licence of its data and results. To cite the repository as a whole, use [CITATION.cff](CITATION.cff), and each project's README gives its own citation.

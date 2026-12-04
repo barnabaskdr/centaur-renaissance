@@ -1,9 +1,7 @@
 """The Racka replication and the EU fertility ordering, computed from step 02's counts without re-tokenising anything.
 
-Racka's published 47% was measured on its own validation documents, which are not public, so a different reduction
-on this corpus is reported as a finding, and only a harness fault in step 02 stops the study. Ovcharov's per-model
-fertility (SIB-200 news) is `data/ovcharov_fertility.csv`, from huggingface.co/datasets/overthelex/tokenizer-fertility-map
-at revision 1ac1b4e9ec2c69ae122f92e9dd9b39c854c8bc88; it has no Romanian.
+Racka's 47% came from private validation documents, so a different reduction here is a finding; only a step 02 fault
+stops the study. Ovcharov's fertility: `data/ovcharov_fertility.csv` (no Romanian).
 """
 
 import polars as pl
@@ -41,6 +39,7 @@ def ordering(counts: pl.DataFrame) -> pl.DataFrame:
 
 def ovcharov_agreement(order: pl.DataFrame) -> list[dict]:
     """Return the Spearman correlation of our NTREX fertility with Ovcharov's per shared tokeniser."""
+    # SIB-200 news; Hugging Face dataset overthelex/tokenizer-fertility-map at 1ac1b4e9ec2c69ae122f92e9dd9b39c854c8bc88.
     theirs = pl.read_csv(ROOT / "data" / "ovcharov_fertility.csv")
     rows = []
     for ours, name in params()["axis1"]["ovcharov_shared"].items():

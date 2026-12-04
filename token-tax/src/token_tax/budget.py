@@ -18,7 +18,7 @@ class Request:
     input_tokens: int
 
 
-def worst_case_usd(requests: list[Request], prices: dict[str, Price], max_output_tokens: int) -> float:
+def worst_case_usd(requests: list[Request], *, prices: dict[str, Price], max_output_tokens: int) -> float:
     """Return the most a set of requests can cost if every answer runs to the output limit."""
     total = 0.0
     for request in requests:
@@ -38,7 +38,7 @@ class Ledger:
     reserved_usd: float = 0.0
 
     @classmethod
-    def open(cls, path: Path, cap_usd: float) -> "Ledger":
+    def open(cls, path: Path, *, cap_usd: float) -> "Ledger":
         """Load the ledger from disk, or start an empty one."""
         if not path.exists():
             return cls(path=path, cap_usd=cap_usd)
@@ -57,7 +57,7 @@ class Ledger:
         self._save()
         return True
 
-    def settle(self, reserved: float, billed: float) -> None:
+    def settle(self, reserved: float, *, billed: float) -> None:
         """Release a reservation and record what was actually billed."""
         self.reserved_usd -= reserved
         self.settled_usd += billed

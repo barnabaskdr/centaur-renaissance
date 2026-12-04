@@ -1,8 +1,7 @@
 """Count tokens for the closed models with each vendor's own counting endpoint and no other tokeniser.
 
-NTREX goes one article per request, DGT in size-bounded chunks and whole documents one each. Units are grouped on the
-English side so every language's request holds the same units. A one-character baseline per model is subtracted to
-remove the message wrapper, and answers are cached by text hash, so a re-run only sends what is missing.
+Requests hold one NTREX article, a size-bounded DGT chunk or one whole document, grouped on the English side. A one-
+character baseline per model drops the wrapper; a text-hash cache makes re-runs send only gaps.
 """
 
 import io
@@ -24,7 +23,7 @@ MODEL_URL = {
 }
 
 
-def resolve(client: httpx.Client, closed: list[Model]) -> dict[str, dict]:
+def resolve(client: httpx.Client, *, closed: list[Model]) -> dict[str, dict]:
     """Confirm each closed model ID exists today and record what the vendor returns for it."""
     headers = {
         "anthropic": lambda: {"x-api-key": os.environ[KEYS["anthropic"]], "anthropic-version": "2023-06-01"},
@@ -45,7 +44,7 @@ def resolve(client: httpx.Client, closed: list[Model]) -> dict[str, dict]:
     return resolved
 
 
-def plan(rows: list[dict], limit: int) -> list[list[str]]:
+def plan(rows: list[dict], *, limit: int) -> list[list[str]]:
     """Group English unit IDs by article where the source has one, otherwise into size-bounded chunks."""
     if "doc_id" in rows[0]:
         articles: dict[str, list[str]] = {}
@@ -55,7 +54,7 @@ def plan(rows: list[dict], limit: int) -> list[list[str]]:
     return chunks(units=sorted(r["unit_id"] for r in rows), texts={r["unit_id"]: r["text"] for r in rows}, limit=limit)
 
 
-def chunks(units: list[str], texts: dict[str, str], limit: int) -> list[list[str]]:
+def chunks(units: list[str], *, texts: dict[str, str], limit: int) -> list[list[str]]:
     """Group unit IDs in order into chunks whose joined English text stays within `limit` characters."""
     out: list[list[str]] = [[]]
     size = 0
@@ -71,6 +70,7 @@ def chunks(units: list[str], texts: dict[str, str], limit: int) -> list[list[str
 
 def paired(
     counter: Counter,
+    *,
     baseline: int,
     cell: Cell,
     chunk: int,

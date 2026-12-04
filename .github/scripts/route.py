@@ -1,6 +1,6 @@
-"""Print the CI matrix: every project folder (one holding pyproject.toml, kit/ aside) touched since BASE, as JSON.
+"""Print the CI matrix: every project folder (one holding pyproject.toml, common/ aside) touched since BASE, as JSON.
 
-A kit change, an unknown base or a workflow change routes every project. Each entry carries its `[tool.centaur] ci`.
+A common/ change, an unknown base or a workflow change routes every project. Each entry carries its `[tool.centaur] ci`.
 """
 
 import json
@@ -14,9 +14,8 @@ ZERO = "0" * 40
 
 
 def projects() -> list[Path]:
-    """Return every project folder, one or two levels deep."""
-    found = [*Path().glob("*/pyproject.toml"), *Path().glob("*/*/pyproject.toml")]
-    return sorted(p.parent for p in found if p.parts[0] not in {"kit", ".github"})
+    """Return every top-level project folder."""
+    return sorted(p.parent for p in Path().glob("*/pyproject.toml") if p.parts[0] not in {"common", ".github"})
 
 
 def main() -> None:
@@ -26,7 +25,7 @@ def main() -> None:
     if not every:
         diff = subprocess.run(["git", "diff", "--name-only", base, "HEAD"], capture_output=True, text=True)
         changed = diff.stdout.split() if diff.returncode == 0 else []
-        every = diff.returncode != 0 or any(c.startswith(("kit/", ".github/")) for c in changed)
+        every = diff.returncode != 0 or any(c.startswith(("common/", ".github/")) for c in changed)
     rows = []
     for folder in projects():
         if every or any(c.startswith(f"{folder}/") for c in changed):

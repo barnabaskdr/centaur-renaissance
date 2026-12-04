@@ -1,3 +1,5 @@
+"""Guard the spend ledger: worst-case pricing, the cap refusal, restarts and price coverage."""
+
 from pathlib import Path
 
 from token_tax.budget import Ledger, Request, worst_case_usd

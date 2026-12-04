@@ -17,12 +17,13 @@ from token_tax.store import step_dir, write_atomic
 
 OUT = step_dir(step="06-output-side")
 spec = importlib.util.spec_from_file_location("output_side", ROOT / "steps" / "06-output-side" / "run.py")
-assert spec and spec.loader
+if not (spec and spec.loader):
+    raise ValueError("failed check: spec and spec.loader")
 run = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(run)
 
 
-def translate(client: httpx.Client, text: str, lang: str) -> str:
+def translate(client: httpx.Client, *, text: str, lang: str) -> str:
     """Return Claude Sonnet's English translation of one answer."""
     response = client.post(
         "https://api.anthropic.com/v1/messages",

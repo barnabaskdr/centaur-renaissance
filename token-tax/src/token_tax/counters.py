@@ -23,7 +23,7 @@ BASELINE = "."
 class Counter:
     """One vendor's counting endpoint behind a fixed request interval, a retry on 429 and 5xx, and a disk cache."""
 
-    def __init__(self, client: httpx.Client, model: Model, rpm: int, cache: Path) -> None:
+    def __init__(self, client: httpx.Client, *, model: Model, rpm: int, cache: Path) -> None:
         self.client = client
         self.cache = cache
         self.model = model
