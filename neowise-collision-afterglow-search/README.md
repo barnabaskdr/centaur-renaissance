@@ -115,6 +115,16 @@ uv run python -m neowise_collisions.figures.note_figure search-2026-10 figure1.p
 
 Each script's docstring gives its usage. The fetch scripts query the public archives again; the full search streams NEOWISE's Parquet from AWS and runs for days on many cores.
 
+<!-- records: generated from records.json by .github/scripts/records.py -->
+## Record
+
+| Output | Version | Public since | Link |
+|---|---|---|---|
+| Code release | 1.0.0 | 2026-12-03 | [10.5281/zenodo.24780128](https://doi.org/10.5281/zenodo.24780128) |
+
+The latest code release is 1.0.0, [10.5281/zenodo.24780128](https://doi.org/10.5281/zenodo.24780128).
+<!-- /records -->
+
 ## Citation
 
 Kádár, B. (2026). *Code, frozen rules and logs for: A Sun-like star's three-month occultation and later 4.6 µm brightening* (1.0.0). Zenodo. [10.5281/zenodo.24780128](https://doi.org/10.5281/zenodo.24780128).

@@ -1,0 +1,56 @@
+{
+  "projects": [
+    {
+      "folder": "token-tax",
+      "question": "What the same content costs in tokens in each of the 24 EU official languages, at input and output",
+      "outputs": [
+        {
+          "kind": "prereg",
+          "date": "2026-11-26",
+          "url": "https://doi.org/10.17605/OSF.IO/5E9UJ"
+        },
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-03",
+          "url": "https://doi.org/10.5281/zenodo.24784052"
+        }
+      ]
+    },
+    {
+      "folder": "neowise-collision-afterglow-search",
+      "question": "Whether planetary collisions show as lasting infrared brightenings of Sun-like stars in NEOWISE",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-03",
+          "url": "https://doi.org/10.5281/zenodo.24780128"
+        }
+      ]
+    },
+    {
+      "folder": "quebec-boreal-forest-ring-map",
+      "question": "Where Quebec's boreal forest rings sit, what ground lies under them and whether detectors can find them",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "url": "https://doi.org/10.5281/zenodo.24807559"
+        },
+        {
+          "kind": "code",
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "url": "https://doi.org/10.5281/zenodo.24842059"
+        },
+        {
+          "kind": "prereg",
+          "date": "2026-12-04",
+          "url": "https://osf.io/ywrp3"
+        }
+      ]
+    }
+  ]
+}

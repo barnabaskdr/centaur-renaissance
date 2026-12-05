@@ -132,6 +132,18 @@ uv run python -m boreal_rings.figures.note_figure
 
 Each script's docstring gives its usage. The view and fetch scripts read Quebec's public WMS and NRCan's terrain tiles again, and the detector tests need a GPU or several hours on many cores.
 
+<!-- records: generated from records.json by .github/scripts/records.py -->
+## Record
+
+| Output | Version | Public since | Link |
+|---|---|---|---|
+| Code release | 1.0.0 | 2026-12-04 | [10.5281/zenodo.24807559](https://doi.org/10.5281/zenodo.24807559) |
+| Code release | 1.1.0 | 2026-12-04 | [10.5281/zenodo.24842059](https://doi.org/10.5281/zenodo.24842059) |
+| Preregistration |  | 2026-12-04 | [osf.io/ywrp3](https://osf.io/ywrp3) |
+
+The latest code release is 1.1.0, [10.5281/zenodo.24842059](https://doi.org/10.5281/zenodo.24842059).
+<!-- /records -->
+
 ## Citation
 
 Kádár, B. (2026). *Quebec boreal forest ring map from free lidar: labels, scripts and logs*. Zenodo. [10.5281/zenodo.24807559](https://doi.org/10.5281/zenodo.24807559).

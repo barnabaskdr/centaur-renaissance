@@ -10,7 +10,7 @@ import sys
 from pathlib import Path, PurePosixPath
 
 NOT_PROJECTS = frozenset({".github", "common"})
-ROOT_FILES = frozenset({"README.md", "CLAUDE.md", "CITATION.cff", "LICENSE", ".gitignore"})
+ROOT_FILES = frozenset({"README.md", "CLAUDE.md", "CITATION.cff", "LICENSE", ".gitignore", "records.json"})
 PROJECT_FILES = frozenset(
     {"README.md", "CLAUDE.md", "PROTOCOL.md", "pyproject.toml", "uv.lock", ".python-version", "params.yaml"}
 )

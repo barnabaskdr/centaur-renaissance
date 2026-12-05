@@ -43,6 +43,17 @@ Source texts keep their own licences (listed in `PROTOCOL.md#data`). The code is
 
 The code was written with Claude Code on Claude Opus 5 and 5.5, and every script was read before it ran. No generative AI produced the measurements, which are tokeniser and API calls, and no model scores, selects or interprets anything. The non-English task instructions were machine-drafted, as recorded per language in `data/tasks.yaml`. The full statement is `PROTOCOL.md#ai-use`.
 
+<!-- records: generated from records.json by .github/scripts/records.py -->
+## Record
+
+| Output | Version | Public since | Link |
+|---|---|---|---|
+| Preregistration |  | 2026-11-26 | [10.17605/OSF.IO/5E9UJ](https://doi.org/10.17605/OSF.IO/5E9UJ) |
+| Code release | 1.0.0 | 2026-12-03 | [10.5281/zenodo.24784052](https://doi.org/10.5281/zenodo.24784052) |
+
+The latest code release is 1.0.0, [10.5281/zenodo.24784052](https://doi.org/10.5281/zenodo.24784052).
+<!-- /records -->
+
 ## Citation
 
 Kádár, B. (2026). *token-tax: the token cost of the EU's official languages*. Preregistration, OSF, [10.17605/OSF.IO/5E9UJ](https://doi.org/10.17605/OSF.IO/5E9UJ).
