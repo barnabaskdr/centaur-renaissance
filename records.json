@@ -1,6 +1,11 @@
 {
   "projects": [
     {
+      "folder": "freshwater-radiocarbon-offsets",
+      "question": "Whether bone nitrogen isotopes can flag medieval European radiocarbon dates skewed old by a fish diet",
+      "outputs": []
+    },
+    {
       "folder": "generational-amnesia-weather",
       "question": "Whether quiet spells of weather made Central Europe's hot summers look hotter in the record, 1500–1854",
       "outputs": []
