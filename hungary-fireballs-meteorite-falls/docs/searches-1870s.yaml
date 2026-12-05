@@ -1,0 +1,167 @@
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1870-01-01--1870-12-31), the 1870s rule's first query, all 23 hits at snippet level, with article reads of Alföldi Hirlap 1870-02-05 and 02-19 and Vasárnapi Ujság 1870-10-02"
+  date: 2026-11-20
+  hits: 23
+  kept: "nothing"
+  near_misses: "The two fireball leads that looked like sightings are Verne's Round the Moon, serialised in Alföldi Hirlap and Vasárnapi Ujság. The rest is a syndicated aurora description of October, popular explainers on meteorites (Somogy, A Hon, Pesti Napló), incendiary shells at Paris and Strasbourg, and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR \"égi tünemény\" OR aerolit OR hullócsillag) AND DATE=(1870-01-01--1870-12-31), the second query without its NOT clause, all four pages at snippet level, with article reads of Eger 1870-11-10, Reform 1870-05-23 and 01-01 and 01-05, Budapesti Közlöny 1870-05-25, Pesti Napló 1870-05-24 and 05-25, Ungarischer Lloyd 1870-05-24, Debreczen 1870-09-29 and 04-09, Wiener Zeitung 1870-10-08, Neuer Freier Lloyd 1870-10-07, Hermannstädter Zeitung 1870-08-01 and Alföldi Hirlap 1870-02-16"
+  date: 2026-11-20
+  hits: 334
+  kept: "three primary events, all from this query alone: Pécs on 15 May about 22.00 (a green ball that burst with a report; the Pest copies say the 16th), Pest on 6 October about 03.00 (a fiery ball that split in two) and Eger on Sunday 6 November about 17.00 (burst in flight)"
+  near_misses: "Poprád on 24 September, several comet-like stars throwing rays, reads as an aurora. The aurora of 24-25 October fills a dozen rows. Új-Pest's rumoured bursting meteor of May was the powder-mill explosion. Szentes's daylight stars of April are no meteor. Graz (twice, in Reform), Vienna, Innsbruck, Bucharest, England, Belgium, Bohemia and Moscow are abroad. Most rows are the gunboat Meteor off Havana, the racehorse Meteor, Verne and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1871-01-01--1871-12-31), all 24 hits at snippet level, with article reads of Zala-Somogyi Közlöny 1871-04-01, Vasárnapi Ujság 1871-12-03 and Magyar Ujság 1871-08-02"
+  date: 2026-11-20
+  hits: 24
+  kept: "one event: a meteorite fall observed at Pécs on Monday 27 March, a single line in Zala-Somogyi Közlöny of 1 April"
+  near_misses: "Peshtigo's fireballs in the Wisconsin forest fire are abroad. The rest is meteorite explainers (Greenland, Toluca, the British Museum), a 1790 French fireball in a shooting-star essay, fireworks, artillery and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR \"égi tünemény\" OR aerolit OR hullócsillag) AND DATE=(1871-01-01--1871-12-31), the second query without its NOT clause, all four pages at snippet level; on each page, rows matching a fixed noise pattern (racehorse and gunboat names, the song Földiekkel játszó égi tünemény, Verne, Toluca, meteorological-institute notices, wie/mint egy meteor) were hidden before reading; article reads of Természet 1871-10-01, Magyar Ujság 1871-12-02, Szegedi Híradó 1871-01-11, Ellenőr 1871-02-13, A Hon 1871-02-01, Neue Freie Presse 1871-01-25, Morgen-Post 1871-03-09 and Arader Zeitung 1871-04-04 and 08-26"
+  date: 2026-11-20
+  hits: 313
+  kept: "two successor events: Szaniszló in Szatmár on 14 September at 19.30, a slow white, green-blue and red body that broke up (Természet of 1 October, a reader's letter), and Pancsova on one evening of the last full week of November, a white ball with a red spark trail (Pester Lloyd of 1 December and five copies), with no day given"
+  near_misses: "Duna-Adony's red pillar above the moon on 8 February and Szeged's fourfold rainbow of 3 January are optics. Langenberg's tricolour meteor is in Germany and undated. Ljubljana on 30 March, Vienna, Furth, Vordernberg, St Pölten, Bohemia, Brünn, Leipzig, England, Peru, Moscow and Veracruz are abroad. A Vienna Morgen-Post meteor of 8 March is a parcel of filth thrown from a window"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1872-01-01--1872-12-31), all 63 hits at snippet level, with article reads of Természettudományi Közlöny 1872-05-01 and 09-01, Természet 03-01 and 09-15, Magyar Polgár 04-20, Budapesti Közlöny 06-28, Vasárnapi Ujság 12-15 and Néptanítók lapja 05-09"
+  date: 2026-11-20
+  hits: 63
+  kept: "seven events: Ógyalla on 18 February (successor); Debrecen and Szászágota on the night of 12/13 April at 01.00 (hungary and successor, separate regions); an unplaced green bolide at 06.50 on 13 April in Heller Ágost's Közlöny note; Kisvárda on 22 June at 21.10 (Budapesti Közlöny's 'jan. 23' dateline is June); Hódmezővásárhely on 23 July at 21.50, ball-flagged for its printed 30 minutes; and Zsablya in the November star shower, with a stone found"
+  near_misses: "Ógyalla observatory's August tally of 20 Perseid fireballs is a shower note with no single one described. Vesuvius, Rome, Copenhagen and Peshtigo are abroad. The rest is meteorite explainers, museum purchases, the sun as a fiery ball, fireworks and jewellery"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR \"égi tünemény\" OR aerolit OR hullócsillag) AND DATE=(1872-01-01--1872-12-31), the second query without its NOT clause, all five pages at snippet level with the fixed noise pattern hidden, with article reads of Debreczen 1872-04-13 and 04-15, Pesti Napló 04-18, Szentesi Lapok 04-21, Szegedi Híradó 04-17, Kassa-Eperjesi Értesitő 04-17, Kecskeméti Lapok 05-04, Orvosi Hetilap 04-21, Ellenőr 06-11 and 08-17, Ungarischer Lloyd 06-11, 07-04 and 12-04, Federatiunea 06-29, Fővárosi Lapok 06-29 and 11-30, Magyar Ujság 11-10, Budapesti Közlöny 07-25, Wiener Zeitung 10-30 and Torontál 10-31"
+  date: 2026-11-20
+  hits: 439
+  kept: "six 1872 events and one of 1871: Nagyvárad, Szentes with Szeged (ball-flagged for Szentes's 20-25 minutes) and Kassa on the 12/13 April night; Kecskemét on 27 April (ball-flagged, five minutes); Pest toward the Buda hills on 8 June at 21.45; Nagyvárad on 23 June (ball-flagged, 15 minutes); and Nyitra on 24 October 1871, in that town's yearly report printed in Orvosi Hetilap"
+  near_misses: "Nagyvárad's silver ray of 6 November, 5.5 minutes with no moving body, is optics. The Debrecen cívis's star at sunset on 12 April is a planet. Kraków on 22 June, Bozen, Lindau, Innsbruck, Graz, Rome, Albano and Nevada are abroad. The bulk is the racehorse and gunboat Meteor, Vienna meteorological tables, reports of the 27 November shower, Greenland irons and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1873-01-01--1873-12-31), all 24 hits at snippet level, with article reads of Torontál 1873-06-26 and Természet 09-15"
+  date: 2026-11-20
+  hits: 24
+  kept: "none: the hits name no Hungarian sighting"
+  near_misses: "Torontál's report of the 17 June fireball quotes Bohemia, Moravia and Silesia and mentions news from Hungary without a place. Ógyalla's August tally of 9 Venus-sized fireballs is a shower note. The rest is ball lightning, meteorite explainers and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR \"égi tünemény\" OR aerolit OR hullócsillag) AND DATE=(1873-01-01--1873-12-31), the second query without its NOT clause, all five pages at snippet level with the fixed noise pattern hidden, with article reads of Békés 1873-06-22, Ellenőr 05-24, 06-19 and 06-21, Fővárosi Lapok 06-20, 06-22 and 10-01, Magyar Polgár 02-07, 05-27, 06-21 and 06-22, Ungarischer Lloyd 05-23, Arader Zeitung 06-22, Pesti Napló 07-02, Sopron 08-02, Alföldi Hirlap 01-04 and Természettudományi Közlöny 01-01 and 11-01"
+  date: 2026-11-20
+  hits: 443
+  kept: "seven events: Nagyszeben on 2 February (ball-flagged, some minutes); Temesvár on 21 May at 23.00; the 17 June fireball at Pest, on the Gyula-Csaba road and at an OCR-garbled 'Mas Szenty', unplaced; Jákfa on 25 July; and Ógyalla on 13 October, Konkoly's spectrum of a persistent train"
+  near_misses: "Szeged's stationary half-moon shape of 27 June is optics. Pest's storm funnel, Debrecen's sunrise rainbow and a Kiscell moon anecdote are not meteors. Pettau, Prague, Darmstadt, Graz, Linz and the Bohemian sightings of 17 June are abroad. The bulk is meteor theory, the 1872 shower, Vienna meteorological tables and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1874-01-01--1874-12-31), all 18 hits at snippet level"
+  date: 2026-11-20
+  hits: 18
+  kept: "none: the hits name no sighting"
+  near_misses: "The sun and moon as fire-globes, fireworks, Pesti Napló's 5 November explainer on bolides and A Hon's 13 October note on meteor-stone slag"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR \"égi tünemény\" OR aerolit OR hullócsillag) AND DATE=(1874-01-01--1874-12-31), the second query without its NOT clause, all four pages at snippet level with the fixed noise pattern hidden, with article reads of Debreczen 1874-05-06, 05-09, 06-17, 09-16 and 10-19, Sopron 04-11, Budapesti Közlöny 09-11, Pester Lloyd 09-10, Neuigkeits-Welt-Blatt 05-12, 08-20 and 10-02, Gross-Becskereker Wochenblatt 05-16, Kaschauer Zeitung 09-23, Ungarischer Lloyd 10-29 and A Hon 01-24"
+  date: 2026-11-20
+  hits: 340
+  kept: "eight events: 5 May at Debrecen with Hajdúböszörmény (ball-flagged, two minutes) and at Nagyvárad; Nagyvárad on 13/14 August (ball-flagged, a loud bang); Oravica on 5 September; Szeged on 6 September; Debrecen on 14 September (ball-flagged, crack and boom); Kassa on 22 September; Temesvár on 15 October"
+  near_misses: "Sopron's stationary light band of 6 April, Kassa's lunar halo headed 'Prachtvolles Meteor' and Debrecen's heat lightning are not meteors. Vienna, Bohemia, Graz, Görz, Innsbruck and Bessarabia are abroad. The bulk is the Venus transit, Coggia's comet, the 1878 shower forecast, a serialised novel and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1875-01-01--1875-12-31), all 64 hits at snippet level, with article reads of Budapesti Közlöny 1875-04-16, Természettudományi Közlöny 06-01, Debreczeni Ellenőr 12-07 and Vasárnapi Ujság 03-14"
+  date: 2026-11-20
+  hits: 64
+  kept: "three events: the Zsadány meteorite fall of 31 March (ball-flagged, crackling and a roar); Budajenő on 20 May at 21.30; Hódmezővásárhely on 3 December at 00.30"
+  near_misses: "Vasárnapi Ujság's fireball over a raft is Verne. The bulk is the Zsadány society reports and gifts, Knyahinya analyses, fireworks and ball lightning"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR \"égi tünemény\" OR aerolit OR hullócsillag) AND DATE=(1875-01-01--1875-12-31), the second query without its NOT clause, all three pages at snippet level with the fixed noise pattern hidden, with article reads of Ungarischer Lloyd 1875-01-20, 05-23 and 06-15, Neues Pester Journal 01-12, Jelenkor 01-09 and 01-26, Székesfejérvár 05-22, Abauj-Kassai Közlöny 11-11, Nemzeti Hirlap 04-20 and 10-21, Debreczeni Ellenőr 02-18 and 09-14, Egyetértés 09-07, Hermannstädter Zeitung 01-23 and Természettudományi Közlöny 08-01"
+  date: 2026-11-20
+  hits: 275
+  kept: "six events: Szeged on 2 January; Dombóvár on 7 January (ball-flagged, burst with a great crash); Budapest on 23 January; Székesfehérvár on 2 May (ball-flagged, several minutes); Nagydisznód on 30 August; Kassa on 1 November"
+  near_misses: "Nyíregyháza's slow silver ball out of a cloud on 3 October, three minutes under aurora-like rays, is judged not a meteor and left for the second pass to reconsider. Pola on 14 February is abroad. A Budapest lunar halo, Nagykároly's red glow and Békéscsaba's cloud rays are optics or aurora. The bulk is Brünn, Leitmeritz and Skutari sightings, the gunboat Meteor, a serial villain called Meteor and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1876-01-01--1876-12-31), all 62 hits at snippet level, with article reads of A Hon 1876-01-30 and 04-12, Kelet Népe 02-05, Hód-Mező-Vásárhely 08-27, Egyetértés 07-31, Nemzeti Hirlap 11-02 and Figyelő 02-06"
+  date: 2026-11-20
+  hits: 62
+  kept: "four dated events: Kapornak on 23 January; Eperjes on 9 April (ball-flagged, burst with a great bang); Hódmezővásárhely on 11 August; Budapest on 31 October. Egyetértés 07-31's Debrecen fireball of 'last night' is a copy whose night is not fixed"
+  near_misses: "Egyetértés 07-31's Debrecen fireball waits for the second pass to find its original. The bulk is the Zsadány society reports, a feuilleton's falling meteorites, the Windsor fall and the rising sun"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR \"égi tünemény\" OR aerolit OR hullócsillag) AND DATE=(1876-01-01--1876-12-31), the second query without its NOT clause, all five pages at snippet level with the fixed noise pattern hidden and, from page 3, Austrian, Bohemian, German and Romanian-kingdom paper places hidden too, with article reads of Vasárnapi Ujság 07-23, Debreczeni Ellenőr 08-09, Pápai Lapok 09-02, Neuigkeits-Welt-Blatt 04-14 and 11-05, Székesfehérvár és Vidéke 01-12, Egyetértés 07-23, 09-04 and 12-10, Nemere 05-06, Fővárosi Lapok 01-28 and 07-22, Székesfejérvár 10-11 and 11-08, Grazer Volksblatt 07-25, Nemzeti Hirlap 05-05, Ellenőr 07-24, Debreczen 02-08, Hermannstädter Zeitung 05-02, Národnie Noviny 07-22, Gross-Becskereker Wochenblatt 12-16 and Magyar Polgár 02-02"
+  date: 2026-11-20
+  hits: 471
+  kept: "eight events: Korpona on 9 April (the Eperjes fireball); Bodza on 26 April; the great 17 July meteor at Leszti, Küngös, Szombathely, Sopron and Pozsony; Debrecen on 8 August (ball-flagged, light 4-5 minutes)"
+  near_misses: "Szeged's purple cloud glow at dawn on 6 December, nearly four minutes with no body seen, is judged auroral and left for the second pass. Pápai Lapok's Haján flash and Zagreb's meteor carry no date. Nagyvárad's ten-minute rays and a Balaton moon halo are not meteors. The bulk is the 17 July meteor reported from Austria, Bohemian sightings, a book-series advertisement and Verne's serial"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1877-01-01--1877-12-31), all 58 hits at snippet level, with article reads of Természettudományi Közlöny 1877-07-10, 08-10 and 12-10, Természet 02-01, Képes Néplap 02-11, Miskolc 03-01 and Ellenőr 07-17"
+  date: 2026-11-20
+  hits: 58
+  kept: "two events: Miskolc on 27 February, during the lunar eclipse; Hódmezővásárhely on 17 June"
+  near_misses: "Természettudományi Közlöny 08-10's corkscrew fireball of 13 April names its place only as K. Ellenőr's goose-egg meteorite amid hail at Hedrehely is a hailstone. Kansas, a Jutland ball lightning and a novel's fireball are abroad or fiction. The bulk is a monument's fire-ball ornament, balloon fire-balls, explainers and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR \"égi tünemény\" OR aerolit OR hullócsillag) AND DATE=(1877-01-01--1877-12-31), the second query without its NOT clause, all four pages at snippet level with the fixed noise pattern and foreign paper places hidden, with article reads of Hód-Mező-Vásárhely 11-04, Ellenőr 10-20 and 10-23, Sopron 01-27 and 11-10, Nemzeti Hirlap 06-21 and 11-03, Pápai Lapok 04-01, 08-05 and 09-23, Budapest 11-15, Debreczen 04-11, Egyetértés 07-04, 11-17 and 12-11, Pécsi Figyelő 12-15, Ung 06-17, Fővárosi Lapok 09-16, Gross-Becskereker Wochenblatt 10-27, Maros 09-23, Hermannstädter Zeitung 03-30, 08-27 and 10-25 and Vadász- és Versenylap 06-06"
+  date: 2026-11-20
+  hits: 360
+  kept: "ten events: Pápa on 21 March; Debrecen on 10 April; Hódmezővásárhely on 15 July (ball-flagged, among thunderclouds); Negotin in Serbia on 13 October (ball-flagged, 20 minutes of crackling); Törökbecse on 15 October; Nagykanizsa on 20 October; Veszprém (ball-flagged, five minutes) and Feketeváros on 21 October; Pécs on 8 December; Budapest on 9 December (ball-flagged, three explosions)"
+  near_misses: "Nyitra's half-hour burning rod of 3 October is not a meteor. Pákozd's 40-second meteor on a spring hunt carries no date. Pápa's dancing red star is a planet or star. Halos at Sopron, Budapest and Pozsony, Nagyvárad's fire pillar and cloud shapes at Zirc and Szombathely are optics. The bulk is talks on meteors as carriers of life, the gunboat Meteor, a book-series advertisement and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1878-01-01--1878-12-31), all 40 hits at snippet level, with article reads of Természettudományi Közlöny 1878-01-01, Székesfehérvár és Vidéke 11-16, Kecskemét 10-20 and A Hon 10-30"
+  date: 2026-11-20
+  hits: 40
+  kept: "Marosvásárhely on 6 November 1878 (ball-flagged, burst); and, in Nagy Tamás's letter, two fireballs at Hódmezővásárhely on 15 October 1877, logged under 1877"
+  near_misses: "Stanislau's four-minute violet meteor of 24 October is abroad. Kecskemét's giant fireball is the moon rising at sea. The bulk is the Zsadány and Alexinac meteorite reports, a railway signal's fire-balls, fireworks and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR \"égi tünemény\" OR aerolit OR hullócsillag) AND DATE=(1878-01-01--1878-12-31), the second query without its NOT clause, all four pages at snippet level with the fixed noise pattern, foreign paper places, the meteorological institute and the shooting-star survey reports hidden, with article reads of Ellenőr 04-06, Pesti Napló 10-12, Székesfehérvár és Vidéke 03-30, Die Berzava 08-18 and Hermannstädter Zeitung 11-11"
+  date: 2026-11-20
+  hits: 395
+  kept: "one new event: Németbogsán on 14 August. Hermannstädter Zeitung 11-11 is the earliest copy of the Marosvásárhely fireball"
+  near_misses: "Veszprém's parhelia of 5 April, a Budapest double lunar halo on 11 October and Kisbér's black cloud and glow of 23-24 March are optics or aurora. Riegersburg in Styria and Bessarabia are abroad. The bulk is the shooting-star survey reports, the meteorological institute, the gunboat Meteor, a racehorse called Meteor and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1879-01-01--1879-12-31), all 58 hits at snippet level, with article reads of Természettudományi Közlöny 09-01, Magyar Polgár 08-15, Magyarország 07-09, Debreczeni Ellenőr 01-16, A Hon 06-27 and Közművelődés 09-13"
+  date: 2026-11-20
+  hits: 58
+  kept: "Fiume on 7 July, and Kolozsvár and Bihardiószeg on 12 August, all successor"
+  near_misses: "A Prague fireball of January is abroad. A Hon 06-27 is a war memoir's powder explosion. Közművelődés's meteor essay recalls an undated Kolozsvár fireball 'in 1873', which the 1873 sweep did not log: a second-pass lead. The bulk is the Knyahinya and Issoudun stones, volcano eruptions, fireworks and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR \"égi tünemény\" OR aerolit OR hullócsillag) AND DATE=(1879-01-01--1879-12-31), the second query without its NOT clause, all five pages at snippet level with the fixed noise pattern plus each page's already-read copies hidden, with article reads of Békésmegyei Közlöny 08-19 and 09-02, Esztergom és Vidéke 10-16, Eger 05-22, Pesti Hírlap 11-05, Pesti Napló 08-16, A Hon 08-17 and 02-19, Hód-Mező-Vásárhely 02-16, Debreczen 10-02, 08-13 and 06-18, Egyetértés 07-09, Torontál 08-07, Magyar Polgár 08-27, Magyar Lapok 03-09, Die Berzava 08-31, Fővárosi Lapok 09-03 and 10-03, Ellenőr 01-13, Borsod-Miskolci Értesítő 08-14, Hermannstädter Zeitung 08-14, 08-18, 08-27 and 06-16, and Telegraful Roman 10-20"
+  date: 2026-11-20
+  hits: 494
+  kept: "Hungary: Budapest on 8 March and 4 November, Nyírbátor, Debrecen and Gyoma on 12 August, Esztergom on 11 October. Successor: Petrozsény on 27 July, Szatmár and Nagyszeben on 12 August, Kolozsvár, Nagyszeben, Resicabánya, Ungvár and Nagyvárad on 26 August, Eperjes on 19 September (ball-flagged for the rumble)"
+  near_misses: "Parhelia at Eger, crepuscular rays at Nagybecskerek, a dawn electrical glow at Máramarossziget, a winter thunderstorm at Kassa, a double rainbow and a lightning 'stone' at Fibis are not events. Paris, Innsbruck, Saxony, Zug, Biella and Moravia are abroad. The bulk is the shooting-star survey, a racehorse and a magazine called Meteor, drainage 'meteor water', and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR tűzgömb OR tűzgolyó OR \"égi tünemény\") AND DATE=(1870-01-01--1879-12-31), narrowed to Természettudományi Közlöny (filed under Természet Világa in the collection facet), both pages at snippet level, with the place-naming items opened: 1871 p210, 1872 p365, 1873 p467, 1877 p293, p324 and p474, 1878 p45, p176 and p324, 1879 p373"
+  date: 2026-11-20
+  hits: 137
+  kept: "Hungary: Hódmezővásárhely on 23 July 1872 (ball-flagged), 17 June 1877 and 15 October 1877, Budajenő on 20 May 1875. Successor: Ógyalla on 13 October 1873, Bihardiószeg on 12 August 1879. Unplaced: Heller's 13 April 1872 bolide and V. M.'s spiral meteor at 'K.' on 13 April 1877. All were already in the press table"
+  near_misses: "Soko Banja's fall of 13 October 1877 (Serbia) and a Jutland ball lightning are abroad; the Abaúj report of 3 January 1871 is an aurora; 1875 p337 is Heller on ball lightning in general and 1878 p176 the 1874 transit of Venus. The rest are meteor theory, the Greenland irons, society minutes and indexes"
+  watch: false

@@ -1,0 +1,9 @@
+# Fireballs in the 1880s press, wider query: the frozen rule
+
+Frozen in git before any hit of the wider query is read. The 1880s gave 5 distinct `hungary` events against a line of 10 under `docs/fireball_rule_1880s.md`, and items found there were headed with words its query lacks ("meteor", "égi tünemény"). The author chose to widen the query on the same decade. This rule tests whether the shortfall was the query's words or the press itself.
+
+**Reading.** Query `TEXT=(meteor OR "égi tünemény" OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1880-01-01--1889-12-31)`, in Arcanum by hand in the browser, 100 hits per page, so only hits the first query did not return are read. First pass: every hit at snippet level. Second pass: every unflagged sighting whose snippet has a date but no place is opened in full, in a window of a few days around its paper date, as in the first rule. Shower notes (the Perseids, the Leonids, "hullócsillagok" in general) are not events unless one named bright meteor is described at a named place.
+
+**Events, territory and merging** are exactly as in `docs/fireball_rule_1880s.md`. New events are added as rows of `out/fireball_events_1880s.tsv` with `wide` in the note column; an event both queries reach is one event.
+
+**Outcome, fixed in advance.** `src/press_fireballs/decade_event_count.py out/fireball_events_1880s.tsv` prints the counts. The first kill criterion is met for the 1880s if, with both queries together, fewer than 10 distinct `hungary` events without the `ball` flag have both a date and a place. Also recorded: events found by the wide query alone, and its hit count. Prediction: still met, with 6 to 9 events, since "meteor" in the 1880s press is mostly showers and foreign news. Any verdict change is the author's.

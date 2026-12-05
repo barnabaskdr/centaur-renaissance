@@ -1,0 +1,90 @@
+- probe: hungary-fireballs-meteorite-falls
+  id: "10.23716/TTO.05.1998.10"
+  retrieved: 2026-11-23
+  depth: full
+  claim: "Bartha's five-page essay argues diaries, minutes and newspapers are sources for astronomy history, with no list of fireball events."
+  role: precedent
+- probe: hungary-fireballs-meteorite-falls
+  id: "1511.00464"
+  retrieved: 2026-11-13
+  depth: abstract
+  claim: "The Historical Fireballs project compiles superfireballs from mainly Spanish and American newspapers, 1850-2000, with no Hungarian coverage."
+  role: method
+- probe: hungary-fireballs-meteorite-falls
+  id: "10.1177/00218286221127966"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Šišulák and Pastorek describe the instruments and observations of the Ógyalla (Hurbanovo) observatory, 1871-1918."
+  role: precedent
+- probe: hungary-fireballs-meteorite-falls
+  id: "10.1016/0275-1062(87)90053-1"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Liu Xie-lin analyses Chinese historical fireball records statistically."
+  role: precedent
+- probe: hungary-fireballs-meteorite-falls
+  id: 10.1177/002182867800900204
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Founding catalogue of meteor and fireball records from medieval European sources."
+  role: precedent
+- probe: hungary-fireballs-meteorite-falls
+  id: 10.1177/0021828617693081
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Enlarges Dall'Olmo's list of medieval European meteoric events from digitised sources."
+  role: precedent
+- probe: hungary-fireballs-meteorite-falls
+  id: 10.1007/s11207-021-01811-7
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "78 aurora sightings from Transylvania in documentary sources; 23 missing from Rethly and Berkes's 1963 Hungarian catalogue."
+  role: precedent
+- probe: hungary-fireballs-meteorite-falls
+  id: https://www.zobodat.at/pdf/SBAWW_88_2_0117-0138.pdf
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Niessl (1883): the 13 March 1883 meteor, about 19:20-19:30, passed south of Pecs and the west end of Lake Balaton to an end point near Gamming, Lower Austria, at 38.7 km, from Moravian, Austrian and Carniolan observers gathered after press reports."
+  role: competitor
+- probe: hungary-fireballs-meteorite-falls
+  id: https://www.zobodat.at/pdf/SBAWW_102_2a_0265-0297.pdf
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Niessl (1893): path determination of the meteor of 7 July 1892 from lay observations."
+  role: precedent
+- probe: hungary-fireballs-meteorite-falls
+  id: 10.1016/j.pss.2017.02.016
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Compares eyewitness-derived trajectories of bright meteors with instrumental data (title-level; abstract not retrieved)."
+  role: method
+- probe: hungary-fireballs-meteorite-falls
+  id: 10.1111/j.1945-5100.1954.tb01325.x
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Projective graphic method to reconstruct a fireball trajectory and end point from laymen's field observations."
+  role: method
+- probe: hungary-fireballs-meteorite-falls
+  id: 10.1023/a:1005069928850
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Standard review of meteor phenomena and fireball physics."
+  role: method
+- probe: hungary-fireballs-meteorite-falls
+  id: 10.1144/gsl.sp.2006.256.01.02
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Overview of meteorites in history from the Renaissance to the 20th century (title-level)."
+  role: precedent
+- probe: hungary-fireballs-meteorite-falls
+  id: https://real.mtak.hu/id/eprint/241254
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Primary description of the Kisvarsany meteorite (record only)."
+  role: method
+- probe: hungary-fireballs-meteorite-falls
+  id: "10.5277/met140102"
+  retrieved: 2026-12-05
+  depth: full
+  claim: "Mészáros, Kereszturi and Ditrói-Puskás state Nyírábrány fell on 17 July 1914 and its single 1104 g stone was recovered by an eyewitness right after the fall, citing no source for the date."
+  role: limit

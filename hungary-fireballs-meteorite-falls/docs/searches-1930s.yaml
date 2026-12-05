@@ -1,0 +1,280 @@
+# The 1930s full reread's search log (docs/fireball_rule_1930s_full.md): one row per query window, read by hand.
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1930-01-01--1930-12-31), both pages at snippet level"
+  date: 2026-11-23
+  hits: 120
+  kept: "Successor: the Mezőség fireball of early August. Unplaced, to open: the Transdanubian wheat-stack fall of 4 August, a Maros July fall, Somogyi Ujsag's slow fireball, Uj Idők's county fall, Feversbruck (the wide query shows it is Beversbruch, Mecklenburg)"
+  near_misses: "Ballenberg, Kamchatka, Tunguska, Vesuvius and an American fall are abroad; Tiszaföldvár's daylight fireball reads as a tale. The bulk is Mussolini's 'single fireball' speech, fireworks and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1930-01-01--1930-12-31), the first half of the frozen wide query, which Arcanum refuses as one string ('Túl komplex a keresőkérdés'), split as in docs/fireball_rule_1880s_wide.md; page one of the relevance-ranked list read at snippet level. The list pages only to 5,000 hits, so the year is read in half-year windows"
+  date: 2026-11-23
+  hits: 6789
+  kept: "Hungary: Mosonszolnok on 4 August (the narrow query's wheat-stack fall, placed). To open: the 17 July meteor seen in Hungary too"
+  near_misses: "Beversbruch (Mecklenburg), Vienna and Peggau, Idaho and Siberia are abroad. The bulk is Debrecen's Meteor cinema, Meteor football and cycling clubs, radio weather bulletins and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1930-01-01--1930-06-30), language facet Magyar (docs/fireball_rule_1930s_full_hu.md; 2,893 hits in every language), all 11 pages at snippet level, second screen over the same session's page text"
+  date: 2026-11-23
+  hits: 1081
+  kept: "To open: a star-shaped fiery body, probably a meteor, that fell to the ground (Magyarország 05-28, Szentesi Hirlap 05-29; place not in the snippet, perhaps a foreign wire story); a meteor flight with thunder-like noise (Hiradó, Pozsony, 01-28; place not in the snippet)"
+  near_misses: "An American four-quintal fall, a Detroit aircraft, the Siberian and Tunguska falls, Kulik's expedition and Brewster's crater are abroad; Ujság 05-23 is an essay on a historical fall. The bulk is Szenc's Meteor football club, Debrecen's Meteor cinema, Meteor crêpe de Chine, lamp, stove, stone and chemical companies, the Meteorological Institute's balloon-finder notices ('Meteor Buda'), shower forecasts and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1930-07-01--1930-12-31), language facet Magyar (docs/fireball_rule_1930s_full_hu.md; 3,896 hits in every language), all 13 pages at snippet level, then a second screen of every page"
+  date: 2026-11-23
+  hits: 1275
+  kept: "Hungary: the Sopron and Brennberg meteor of 17 July (MTI, Pesti Napló, Népszava, Sopron papers; Zalaegerszeg and Budapest sightings probably the same body); Mosonszolnok on 4 August (wheat stacks fired), in many wide-only papers. Successor: Újvidék (Reggeli Ujság 08-07). To open: a village's rose-shaped bursting meteor (Nemzeti Ujság 07-20, Orosházi Friss Hirek 07-22); Magyarság 07-20 and 07-27; Kis Ujság 09-11; Reggeli Ujság 12-25 (Újvidék area); A Reggel 11-02 (a box of papers inside a meteor, likely fiction); Erdélyi Hirlap 08-05 (Arad street light, perhaps figurative)"
+  near_misses: "Beversbruch (Mecklenburg), Siberia, an Arizona find, a Christmas Eve meteor in an American state, Paris and the Garmisch, Innsbruck and Friedrichshafen earthquakes ('as if a meteor fell') are abroad. The bulk is Szenc's and Prague's Meteor football clubs, Debrecen's Meteor cinema, Meteor stoves, crêpe de Chine, lamp, chandelier and chemical companies, the 'Meteor Buda' balloon notices, the Meteor research ship and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(\"égi tünemény\") NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1930-01-01--1930-12-31), the second half of the frozen wide query; the Magyar facet holds all 51 hits, so it changes nothing. One page at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 51
+  kept: "Hungary: the Sopron meteor of 17 July (Sopronvármegye 07-18, Sopronmegyei Népujság 07-20; Reggeli Hirlap 07-18); a rare sky phenomenon over Bonyhád, seen too at Győr and Zalaegerszeg (Orosházi Friss Hirek 07-22, Magyarság 07-20), which places the rose-shaped village check. To open: A Nap (Pozsony) 12-28 (a meteor fell, place not in the snippet); Rimaszombat's whole town watching a sky phenomenon (Pesti Hírlap 11-18, perhaps aurora); Bajai Ujság 10-07 (a phenomenon come down to the ground, likely an airship)"
+  near_misses: "Munich, New York's Christmas Eve sign and an aurora are abroad or not meteors; a Nagybecskerek rainbow, a burning balloon story and a filmed 'phenomenon'. The bulk is Csokonai's song 'Földiekkel játszó égi tünemény' and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1931-01-01--1931-12-31), every language, one page at snippet level"
+  date: 2026-11-23
+  hits: 95
+  kept: "No placed domestic event. To open: a huge meteorite fell at an unnamed village's edge (Maros, Marosvásárhely, 08-13; perhaps the Pelhřimov fall retold); three large meteorites found at one place, a museum purchase sought (A Mai Nap 12-03); a fireball falling overhead (Magyarság 09-26, perhaps fiction)"
+  near_misses: "Malinta (Ohio), Pelhřimov (Moravia), Canada's red fireball, Brazil, Tanganyika, South Africa, Arizona and a December harbour fall are abroad; Vásárhelyi Reggeli Ujság 04-03 is the lunar eclipse. The bulk is the sun as a 'fireball', ball-lightning theory, fireworks, fiction and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1931-01-01--1931-12-31), language facet Magyar (docs/fireball_rule_1930s_full_hu.md; 7,838 hits in every language), all 19 pages at snippet level, then a second screen of every page"
+  date: 2026-11-23
+  hits: 1819
+  kept: "Hungary: Tápiógyörgye in June (Uj Nemzedék 06-16, Dunántúl 06-16); Mindszent on 16 July (Mindszenti Hirlap 07-19). To open: a meteor about three-quarters of a metre across (Somogyi Ujsag 07-04, perhaps Kaposvár); the pieces of a huge meteor fell at an unnamed place (Napló, Szabadka, 09-23); a meteor seen falling beside a military passage (A Reggel, Pozsony, 01-10, perhaps a memoir); stones that did not fall as meteors (A Nap, Pozsony, 07-12). A Mai Nap 12-03's three meteorites are Namaqualand's (Budapesti Hírlap 12-03)"
+  near_misses: "The Christmas Eve 1930 fall near London, the American taxed meteor, Malinta (Ohio), the Nyasa-Tanganyika find, Cumberland Valley, central Australia, a six-tonne American fall and the Vatican observatory's meteor are abroad. The bulk is Szenc's, Prague's and Kladno's Meteor football clubs, Debrecen's Meteor cinema, Meteor stoves, crêpe de Chine, chandelier, lamp-oil, stone, chemical and building companies, the 'Meteor Buda' balloon notices and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(\"égi tünemény\") NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1931-01-01--1931-12-31), the second half of the frozen wide query; the Magyar facet holds all 83 hits, so it changes nothing. One page at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 83
+  kept: "To open: a meteor that excited people around the capital (Uj Nemzedék 12-30); a rare sky phenomenon dissolving into a cobweb-like haze before many onlookers (Debreczen 01-31); an unusual phenomenon stared at in awe (Ellenzék, Kolozsvár, 05-10); a wondrous sky phenomenon (A Vármegye 09-01)"
+  near_misses: "Berlin, Lisbon and London are abroad; the 2 April and 26 September lunar eclipses, a moonlit rainbow over Sztarakanizsa, a stratosphere balloon mistaken for a phenomenon and an airship are not meteors. The bulk is Csokonai's 'Földiekkel játszó égi tünemény', crosswords and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1932-01-01--1932-12-31), every language, one page at snippet level"
+  date: 2026-11-23
+  hits: 82
+  kept: "Successor: a stone of several quintals fell at an Arad-county village's edge in early April (Erdélyi Hirlap and Aradi Közlöny 04-10, Erdélyi Hirlap 05-06). Hungary: a meteorite at Dombóvár in September (Budapesti Hírlap 09-14, Vasárnap and Uj Barázda 09-22). To open: a huge fireball to the south in July (Kecskeméti Közlöny 07-18, Délmagyarország 07-20, Vásárhelyi Friss Ujság 07-21) and a meteorite fall (Kis Ujság 07-22), perhaps Kisgyőr; Zalamegyei Ujság 09-22; Prágai Magyar Hirlap 02-09"
+  near_misses: "Kisvarsány and Nyírábrány stones are earlier finds; a harbour fall and Harry Price's séance-room ball are abroad; the Természettudományi Közlöny meteorite articles are historical. The bulk is the sun as a 'fireball', fireworks, poems, a Gömbös pun and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1932-01-01--1932-12-31), language facet Magyar (docs/fireball_rule_1930s_full_hu.md; 8,961 hits in every language), all 25 pages at snippet level, then a second screen of every page"
+  date: 2026-11-23
+  hits: 2441
+  kept: "Hungary: Kisgyőr on 13 September (a glowing meteor fired a thatched house; MTI 09-15, Kis Ujság 09-17, Magyar Jövő and Reggeli Hirlap 09-14, Az Időjárás 10-01); Dombóvár on 11 September (Nemzeti Ujság and Kis Ujság 09-14, many reprints); Törökszentmiklós on 8 January (Kis Ujság 01-10); Budapest about 11 a.m. (Friss Ujság, Az Est and Alföldi Ujság 11-08); Balatonszárszó (Az Est 09-15, perhaps the Dombóvár night). Successor: the Arad-county fall in early April (Szentesi Hirlap 04-13, Az Est 04-12). To open: Az Időjárás 10-01's unplaced bright meteor; Tata-Tóvárosi Hiradó 09-24 (Dombóvár wording); Soproni Hirlap 09-14; Dunántúl 09-15 (date conflict); Aradi Közlöny 01-23 and 03-20; Szegedi Friss Ujság 05-05; Napló (Szabadka) 10-30 and Szamos 11-05"
+  near_misses: "Heidelberg and the Pfalz, Cherbourg, Buenos Aires, Bogotá, Belebey, the Polish–Lithuanian border and a Moscow academy dig are abroad; a Milan friary story is historical. The bulk is Szenc's, Prague's and Kladno's Meteor football clubs, Debrecen's Meteor cinema, Meteor chandelier, stove, lamp-oil, millstone, hat, crêpe and radio firms, the 'Meteor Buda' balloon notices, shower notes and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(\"égi tünemény\") NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1932-01-01--1932-12-31), the second half of the frozen wide query; the Magyar facet holds all 106 hits, so it changes nothing. Two pages at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 106
+  kept: "Hungary: Szekszárd on Monday evening, 12 September, an unusually large body in the north-western sky (Tolnamegyei Ujság 09-14, Pécsi Napló 09-15, Mohácsi Hirlap 09-18), perhaps the Dombóvár body; Balatonszárszó (Az Est 09-15). To open: Kecel in early February (Kis Ujság 02-06 and many reprints; perhaps aurora or a halo); Kecskeméti Közlöny 07-21; Pesti Hírlap 08-31 (a phenomenon on 30 August); Aranyosvidék 04-16 (Aranyosgyéres at midday); Komáromi Lapok 09-17; Magyar Hirlap 11-08"
+  near_misses: "Hódmezővásárhely's night rainbow, two-hour displays at Nagyszombat and Arad, a two-hour light beam, the 31 August eclipse (London, Bucharest, Detroit) and the Leonids are not meteors. The bulk is Csokonai's 'Földiekkel játszó égi tünemény', Christmas pieces, crosswords and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1933-01-01--1933-12-31), every language, two pages at snippet level"
+  date: 2026-11-23
+  hits: 106
+  kept: "No placed domestic event. To open: a glowing meteorite across the sky 'at the same time' (Kis Ujság 08-18, Alföldi Ujság 08-19, Hajduhadházi Lapok 08-20); a metre-and-a-half yellow fireball (Magyarság 08-20); a huge fireball falling in a storm (Bars, Léva, 02-12); 'Horrible fireball over Kecskemét' (Kecskeméti Közlöny 04-27, probably a humorous column)"
+  near_misses: "The Berlin fireball of 29 August, the Besançon house fire, the Willamette and Youndegin irons and Lipman's meteorite bacteria are abroad or scientific; an Arad-area fireball was a hoax; Kecskemét's June fireball is ball lightning and Orosháza's a power-line flash. The bulk is the sun as a 'fireball', fiction and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1933-01-01--1933-12-31), language facet Magyar (docs/fireball_rule_1930s_full_hu.md; 6,456 hits in every language), all 23 pages at snippet level, then a second screen of every page"
+  date: 2026-11-23
+  hits: 2268
+  kept: "Hungary: an August cluster, one or two bodies, in Békés county on the night of 15 August (Békésmegyei Hirlap 08-18, Körösvidék 08-17), Karcag (Uj Lap 08-19, A Mai Nap 08-18), Szarvas, bursting, seen at Kondoros and Gyula (Hétfői Napló 08-21, Reggel 08-22), Hódmezővásárhely (Debreczen 08-19) and Csongrád (Csongrádi Hiradó 08-17); Szentes or Csongrád in July, a blood-red disc (Szentesi Hirlap and Alföldi Ujság 07-15, Csongrádi Ujság 07-16). To open: a member's letter on a bursting meteor (Természettudományi Közlöny 04-15); a meteor that fired farm buildings (Borsod, Gömör és Kishont vármegyék Hivatalos Lapja 01-07); a half-quintal fall (Hétfői Alföldi Friss Ujság 01-09, likely the Bulgarian one); a bluish-white meteor (Napló, Szabadka, 04-25, likely the Kent one); A Reggel 11-20; a scout-camp meteor (Cserkészlányok Lapja 01-01)"
+  near_misses: "The Kent earthquake meteor of 24 April, Besançon, Tunguska, the Bulgarian 50 kg fall, a central-France scare, the Australian fall of December and radio noise from shooting stars in northern Italy are abroad; the October Draconids are a shower. The bulk is Szenc's, Prague's and Kassa's Meteor football clubs, Debrecen's Meteor cinema, the Meteor chandelier, stove, radio and millstone firms, the 'Meteor Buda' balloon notices, the German survey ship and Italian steamer Meteor, the 'élelmezési meteor' menu, crosswords and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(\"égi tünemény\") NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1933-01-01--1933-12-31), the second half of the frozen wide query; the Magyar facet holds all 66 hits, so it changes nothing. One page at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 66
+  kept: "Hungary: Gyula at 23:45, an unexplained sky phenomenon followed by a huge rumbling (Békésmegyei Hirlap 08-17), the hour and detonation of the Békés 15 August body; the August phenomenon at 00:15 (Debreczen 08-19). To open: Senta (Napló, Szabadka, 12-23); Békésmegyei Közlöny 03-28; Magyarság 06-21; Napló (Szabadka) 07-14, probably a football joke"
+  near_misses: "The Monday-evening shower of 9 October (Draconids), a Berlin sighting, the Dalai Lama's death in London and a Finnish aurora are a shower or abroad; a 'Greater Hungary' map in the evening clouds, a mock sun, coloured rain and the Hortobágy mirage are not meteors. The bulk is Csokonai's 'Földiekkel játszó égi tünemény', crosswords and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1934-01-01--1934-12-31), every language, two pages at snippet level"
+  date: 2026-11-23
+  hits: 154
+  kept: "Hungary: a January cluster, perhaps one body: Kecskemét, a head-sized white fireball bursting after six seconds (Kecskeméti Közlöny 01-12 and many reprints); Lajosmizse on Friday 12 January at dusk (Magyarság, Friss Ujság and Dunántúl 01-14); a paired fireball over Budapest (Az Est 01-19 to 01-21, Kis Ujság 01-19). To open: a 30 dkg find at Pozsony (Hiradó 05-23); Népszava 02-02; Szabolcs-county stones (Természettudományi Közlöny 10-15, likely historical); an aeroplane in a meteorite's path (Uj Magyarság and Ujság 10-02); a meteorite in a capital's north-east (Reggel 07-11, likely Bucharest)"
+  near_misses: "Berlin on 7 September, Siberia, Rhodesia, Marburg (Maribor) on 12 December, Salzburg, Yorkshire, Amecameca, the Astor ship and New York are abroad; July's storm fireballs are ball lightning. The bulk is the sun as a 'fireball', fireworks, meteorite popular science, fiction and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1934-01-01--1934-12-31), language facet Magyar (docs/fireball_rule_1930s_full_hu.md; 6,317 hits in every language), all 30 pages at snippet level, then a second screen of every page"
+  date: 2026-11-23
+  hits: 2911
+  kept: "Hungary: Hódmezővásárhely on Thursday 15 March, a bursting meteor (Vásárhelyi Ujság 03-17 and 03-20, Vásárhelyi Reggeli Ujság 03-17), with Csongrád (Csongrádi Hiradó 03-17) and Orosháza (Orosházi Friss Ujság 03-17) perhaps the same body; Jánoshalma on Thursday 2 August, a smoke trail after a falling meteor (MTI 08-04, Kassai Ujság 08-07, Kecskeméti Közlöny 08-09, Hevesi Lapok 08-12, Friss Ujság 08-05); Eger on 26 November at 18:00 (Eger 11-27); the MTI 01-13 'probably a meteor, 50-60 cm' item, likely the narrow Kecskemét/Lajosmizse body. Successor: Szatmárnémeti on 6 July (Szamos 07-07). To open: the MTI 01-29 'probably a meteor' item (Reggel, Arad, and Reggeli Ujság, Újvidék, 01-30) and Marosvásárhely's earthquake meteor (Reggeli Ujság 01-30); Félegyházi Közlöny 08-12 (a Jánoshalma reprint); Karcagi Napló 05-05; Somogyi Ujság 11-15"
+  near_misses: "Linz on 12 January, Rhodesia, the Teutoburg forest, Maribor and Laibach on 13 December, Sakhalin, Mexico's gold meteor, the Atlantic freighter, the Lodz Meteor factory and the Arizona crater are abroad; the July '300 an hour' Perseid item is a shower. The bulk is the Meteor chandelier, stove, typewriter, motorcycle, fly-paper, upholstery and quarry firms, Debrecen's Meteor cinema, Szenc's, Prague's, Kassa's and Kolozsvár's Meteor clubs, the 'Meteor Buda' sonde notices, personal-column pseudonyms and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(\"égi tünemény\") NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1934-01-01--1934-12-31), the second half of the frozen wide query; the Magyar facet holds all 73 hits, so it changes nothing. One page at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 73
+  kept: "Hungary: Csongrád's March sighting dated the 15th (Csongrádi Hiradó 03-17), the Vásárhely Thursday; the January body put on a Thursday at Kecskemét and seen at Nagykőrös, Lajosmizse and Budapest (Kecskeméti Közlöny 01-16 and 01-19, Pesti Hirlap 01-18), and at Kiskunhalas on a Thursday before five, called a meteor fall (Alföldi Ujság 01-20); a fiery disc during the 29 January earthquake (Reggeli Ujság, Újvidék, 01-30). To open: Hejőbába on the evening of 11 July (Magyar Jövő 07-15); Felsőtanya's cross on 25 February (Szegedi Friss Ujság 02-27); Komáromi Lapok 09-08; Dicsőszentmárton (Ellenzék 12-20)"
+  near_misses: "The Dutch sky sign of 1 February, Popocatepetl, Greece, the Dalai Lama's death and Linz are abroad; the shower of 11 November 1904 is recalled history. The bulk is Csokonai's 'Földiekkel játszó égi tünemény', crosswords and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1935-01-01--1935-12-31), every language, two pages at snippet level"
+  date: 2026-11-23
+  hits: 144
+  kept: "Hungary: Orosháza, a pale-green fireball in the north-east (Orosházi Friss Ujság 02-23, many reprints 02-28 and 03-01); the Orosháza fireball at the turn of March and April, bluish, bursting, seen at Szentes, Vásárhely, Karcag, Eger and Békéscsaba (MTI 04-01, papers 04-02 to 04-07, Az Időjárás's April number); Nyíregyháza on Tuesday 12 November, child's-head-sized, seen at Debrecen (MTI 11-13, many reprints). Successor: Nagyszentmiklós on Tuesday 2 April at 20:00 (Népszava 04-04); the Kazán gorge (Uj Lap 10-06, reprinted in December). To open: a meteorite ploughed up near the Velence lake (Nemzeti Ujság 10-20); two fireballs by a road (Ellenzék 12-22)"
+  near_misses: "Ostrzeszów's 20-quintal find, Maubeuge's stolen stone, Argentina, Arizona and New Mexico are abroad; Baja's zigzag fireball in a room is ball lightning. The bulk is the sun as a 'fireball', meteorite popular science, fiction and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1935-01-01--1935-12-31), language facet Magyar (docs/fireball_rule_1930s_full_hu.md; 6,295 hits in every language), all 32 pages at snippet level, then a second screen of every page"
+  date: 2026-11-23
+  hits: 3121
+  kept: "Hungary: Kaposvár on 5 or 6 March (Somogyi Ujság 03-07); Orosháza again on Sunday 7 April (Orosházi Friss Ujság 04-09); Sárvár before 13 April, standing still for seconds, then falling in pieces (Reggel 04-16, Dunántúl and Uj Nemzedék 04-13); Szentes on Sunday 21 April (Alföldi Ujság 04-24, Csongrádi Hiradó and Békésmegyei Közlöny 04-26); Dombóvár on Monday 22 April (Magyarország 04-24); Kecskemét on 14 November (Kecskeméti Közlöny 11-15); more papers for the narrow 1 April body (Debrecen, Kecskemét, Gyula, Szeged, Cegléd, Baja via Szabadka). Successor: Temesvár by the bishop's palace (Déli Hírlap 10-07) and in early December (Déli Hírlap 12-11); Csík at 20:00 (Csiki Néplap 04-10); the Lugos area (Krassó-Szörényi Lapok 12-15). To open: Szeged's late-March visit (Délmagyarország 04-02); Kamnica (Az Én Ujságom 02-03); Szeged's two October meteors (Szegedi Friss Ujság 10-23); Ellenzék 06-15; Kecskeméti Közlöny 06-29 and 03-09; Nemzeti Ujság 08-10; Sopronvármegye 10-22; Brassói Napló 12-11; Szentesi Hirlap 07-14; Szamos 11-27; Napló 12-05; Dunántúl 01-18; A Pesti Hirlap Vasárnapja 05-05"
+  near_misses: "The Cambridge near-collision of 26 May, Tunguska, Vienna's 1 March meteor, Toggenburg, Innsbruck, Poznań and Ostrzeszów, Lecce, Sinai, Mexico's faked ploughland meteorite and the syndicated west-to-east hours-long tail are abroad or reprints. The bulk is the Meteor chandelier and radio firm, Meteor stoves, Kolozsvár's fountain-pen repairer, the Arad, Kassa and Kolozsvár Meteor clubs, the 'Meteor Buda' sonde notices, weather-station columns, personal-column pseudonyms and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(\"égi tünemény\") NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1935-01-01--1935-12-31), the second half of the frozen wide query; the Magyar facet holds all 129 hits, so it changes nothing. Two pages at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 129
+  kept: "Successor: Magyarkanizsa, a human-head-sized meteor changing colour in a clear sky (Ellenzék 06-15); Brassó's December meteor fall dated 4 December (Brassói Napló 12-11). To open: Érmihályfalva on Tuesday 26 February at 22:00 (Szentesi Hirlap, Uj Magyarság and Friss Ujság 02-28); Nyíregyháza and Hajdúhadház's minutes-long white globe of Wednesday 10 April (Hiradó, Kis Ujság 04-11, Uj Lap 04-12, Hajduhadházi Lapok 04-14); a phenomenon with a thunder-roll (Reggel, Arad, 02-08); Miskolc (Felsőmagyarországi Reggeli Hirlap 09-14); Dejocna (Keleti Ujság 09-29); Békéscsaba on Whit Sunday night (Békésmegyei Közlöny 06-16); Kaposvár at 20:30 (Uj-Somogy 06-14); daylight brightness from a big shooting star (Magyar Nép, Kolozsvár, 04-13); a reader's east-to-west sighting (Az Időjárás 02-01). The rest are more papers for the 22 February, 1 April, 22 April and 14 November bodies"
+  near_misses: "South Germany, Jassy, New York's eclipse, the 1 March Vienna body and the American 120-witness report are abroad; Somogysárd turned out not to be one. The bulk is Csokonai's 'Földiekkel játszó égi tünemény', crosswords and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1936-01-01--1936-12-31), every language, one page at snippet level"
+  date: 2026-11-23
+  hits: 96
+  kept: "To open: a bright bursting fireball, an office asking for reports (Pesti Napló 08-29, Magyarország 08-30); Az Időjárás's 'a big meteor, that is a bright fireball' (10-01); a 2 kg meteorite (Búvár 03-01); a pigeon-egg-sized meteorite (Ellenzék 02-08); Debrecen's blue-green meteor (Debreczeni Ujság 07-30)"
+  near_misses: "Ball lightning at Vásárhely (06-02), by a road near Kassa (06-23) and in a Zala storm (08-25); Augsburg, Villarejo de Fuentes, Tunguska and the Kaaba are abroad; the bulk is the Crystal Palace fire 'turned into a fireball', the British air-defence 'fireball', the sun and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1936-01-01--1936-12-31), language facet Magyar (docs/fireball_rule_1930s_full_hu.md; 6,209 hits in every language), all 28 pages at snippet level, then a second screen of every page"
+  date: 2026-11-23
+  hits: 2712
+  kept: "Hungary: Székesfehérvár's moon-sized meteor on Sunday 14 June at 23:45 (Uj Magyarság 06-16, Zalamegyei Ujság 06-20, Kecskeméti Közlöny 07-05); Nyíregyháza on Saturday 25 July (Nyírvidék 07-28); Sárospatak and Kunmadaras on 19 August at 21:00, with Bonyhád's letter (Magyarország 09-01, 09-02, 09-05); Szentes's north-eastern sky (Alföldi Ujság 08-30); Hódmezővásárhely's blue-green meteor in March (Vásárhelyi Friss Ujság 03-07) and its farmstead fall in early October (Népszava 10-08); the Hungary-wide body of Saturday 12 December about 17:00, seen from Budapest, Cegléd, Baja, Devecser, Sopron, Kocsér and Szentes. Successor: Pozsony on Thursday 20 August at 21:00 (Magyar Nap 08-22, Hiradó 08-21); Rimaszombat (Prágai Magyar Hirlap 08-23); Újvidék on the night of 23/24 April (Reggeli Ujság 04-24). To open: Nagykőrös (8 Órai Ujság 12-24); Esti Kurir 05-01; Brassói Friss Ujság 04-25; Ujság 06-18; Ellenzék 06-04; Napló 01-18; Nemzeti Ujság 11-27; Debreczeni Ujság 02-16; Békés 08-27"
+  near_misses: "Humpolec's 23 November burst, the Prague meteor of 23/24 July, Long Island, Krasnoyarsk, Augsburg, Posen, Madrid, Warsaw, Bologna, Constanța, Villarejo, the Natuna islands, the Swedish meteorite expedition and Tunguska are abroad. The bulk is the Meteor chandelier and radio firm, Debrecen's and Dob utca's Meteor cinemas, the Meteor café, stoves, the Pozsony, Kassa, Prague, Kolozsvár and Arad Meteor clubs, Hankóczy's yacht, Čapek's novel, the 'Meteor Buda' sonde notices, weather-station columns and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(\"égi tünemény\") NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1936-01-01--1936-12-31), the second half of the frozen wide query; the Magyar facet holds all 132 hits, so it changes nothing. Two pages at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 132
+  kept: "Hungary: Nyíregyháza saw the Saturday-evening phenomenon of 15 February (Nyírvidék 02-19; Friss Ujság 02-18 asks what caused it). The rest are more papers for the 12 December body (Csongrádmegyei Hirlap 12-17, Szegedi Friss Ujság 12-16, Sopronvármegye 12-20 for the Rábaköz, Friss Ujság 12-19), the Székesfehérvár June and Nyíregyháza July bodies. To open: Galgóc's Sunday-forenoon phenomenon (Prágai Magyar Hirlap 05-27); a reader's clear-sky phenomenon (Uj Magyarság 05-06); Eger 07-19; Csongrádmegyei Hirlap 03-15"
+  near_misses: "Long Island's March meteor, the 19 June solar eclipse, the January lunar eclipse and the May comet are abroad or not meteors. The bulk is Csokonai's 'Földiekkel játszó égi tünemény', crosswords, personal columns and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1937-01-01--1937-12-31), every language, one page at snippet level"
+  date: 2026-11-23
+  hits: 90
+  kept: "Hungary: Kalocsa's huge meteorite fall on the evening of 5 July (Független Magyarság 07-06, Pécsi Napló 07-07, Baja-Bácska 07-08). Successor: a meteorite fall in Arad county after a thunder-like roar, known only from emigrant reprints (Amerikai Magyar Népszava 04-22, Délamerikai Magyarság 05-18); to open for the date"
+  near_misses: "Western Poland's January meteor, Texas, Argentina's 20-tonne meteorite, Bombay's meteoric iron and the Kaaba are abroad; the bulk is the comet-tail pieces of August, the sun as a fireball, verse, fiction and fireworks"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1937-01-01--1937-12-31), language facet Magyar (docs/fireball_rule_1930s_full_hu.md; 5,837 hits in every language), all 28 pages at snippet level, then a second screen of every page"
+  date: 2026-11-23
+  hits: 2733
+  kept: "Hungary: Miskolc's huge meteor down the north-eastern sky on the night of 24/25 June (Felsőmagyarországi Reggeli Hirlap 06-26); Orosháza's small meteor breaking up near the Gaál restaurant in March (Orosházi Friss Hírek 03-19, Békésmegyei Közlöny 03-19); Hódmezővásárhely's bluish-violet meteor on the evening of 1 March (Vásárhelyi Ujság 03-02); the Hungary-wide body descending in the western sky on Monday 21 June about 20:15, with the Meteorological Institute's call for reports and Kecskemét among the places (Függetlenség, Uj Magyarság and others 06-22, Kecskeméti Közlöny 06-23, Békés 06-24); Kalocsa's fall on 5 July at 20:00, more papers for the narrow query's body (Alföldi Ujság 07-08, Friss Ujság 07-07, Kecskeméti Közlöny 07-08, with the Institute's analysis in Uj Magyarság 07-09). To open: A Mai Nap 06-23; Kecskeméti Közlöny 08-11; Nemzeti Ujság 01-12; Esti Ujság 10-15; Magyarság 12-25; Kassai Ujság 06-26; Uj Magyarság 07-18; the lake meteor of MTI Napi Hírek 12-11"
+  near_misses: "Tunguska, Croxley Green, Rupununi, Tatarstan, Kazan, Lidköping and the Hindenburg are abroad. The bulk is the Meteor chandelier and radio firm, Debrecen's Meteor cinema, the Meteor café, stoves, the Kassa, Prague, Kolozsvár, Pozsony and Arad Meteor clubs, Kulin's radio talk 'A hullócsillagok', the 'Meteor Budapest' sonde notices, the Finsler comet shower notes, the syndicated 'est passé en météore' feuilleton, Čapek's novel, the Atlantis serial, weather-station columns and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(\"égi tünemény\") NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1937-01-01--1937-12-31), the second half of the frozen wide query, every language. One page at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 67
+  kept: "Hungary: Hódmezővásárhely's 7 pm phenomenon of 1 March, the half A body (Vásárhelyi Ujság 03-02). To open: Debrecen's Thursday-night phenomenon at 23:00 (Debreczen 05-21); Zilah's rare winter phenomenon (Szilágyság 12-10); a sky phenomenon on the 25th (Hölgyfutár 07-01); a street crowd's dazzling phenomenon (Nemzeti Ujság 08-06); Napló 06-16; the syndicated January item (Kis Ujság 01-14 and three others)"
+  near_misses: "The January ring round a star, the June eclipse and the Finsler comet are not meteors. The bulk is Csokonai's 'Földiekkel játszó égi tünemény', crosswords, fiction, a stage play and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1938-01-01--1938-12-31), every language, one page at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 97
+  kept: "Hungary: a freshly fallen meteorite found near Kaposvár (Pesti Hírlap 11-10); to read in full for the date. To read in full: a roaring meteorite fall with an expedition sent (Magyar Ujság 05-15, Keleti Ujság 05-16, Bánáti Friss Ujság 05-17); a fireball lighting everything red (MTI 08-05 and two reprints); early October's dazzling fireball (Dunántúl and Uj Nemzedék 10-09); passengers' fireball (Tolnai Világlapja 09-21); Világposta 12-01"
+  near_misses: "Ball lightning on a stream, from a tailor's chimney and in an explainer. Tajikistan's November fireball and Hissar valley fall, Lorient's 4 October fireball, Mexico's gold meteorite and Tunguska are abroad; Knyahinya, Mócs 1882 and an anniversary piece are history; the rest are the British air-defence 'fireball', the sun as a fireball, verse and fiction"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1938-01-01--1938-12-31), language facet Magyar (docs/fireball_rule_1930s_full_hu.md; 5,636 hits in every language), all 22 pages at snippet level, then a second screen of every page"
+  date: 2026-11-23
+  hits: 2190
+  kept: "Hungary: the Kaposvár-area body in the western sky on the night of 31 October/1 November, lilac-white, the narrow query's fall (Soproni Hirlap 11-05, Friss Ujság, Uj Magyarság, Magyarság, Nemzeti Ujság and Magyarország 11-03, MTI 11-02); Kecskemét's bright meteor bursting halfway down the eastern sky, with a second in the west (Kecskeméti Közlöny 03-10); 'meteor seen at Szolnok' (Nemzeti Ujság 12-08). Successor: Tótaradác, a meteor falling into a farmyard (Ellenzék 07-15). To read in full: the October meteor cluster round a comet, perhaps seen from Miskolc (Függetlenség 10-26, Alföldi Ujság 10-27, Magyar Jövő 10-27); Szegedi Friss Ujság 11-30; MTI 09-09's giant meteor or small planet; Az Időjárás 06-01's shooting star due north; Kulin's meteorite fragments (Búvár 04-01); Vásárhelyi Reggeli Ujság 10-09"
+  near_misses: "The aurora meteor of 25-27 January (British stations), Tunguska and its radio talk, the Siberian crater, the Frankfurt and South German blue meteor of 20 November, the late-November fall in an unknown area, Mexico, the Anglo Australian, the Trenton scare and the lake meteor are abroad; MTI 06-17's dense shower is a comet's shower note. The bulk is the Meteor chandelier and radio firm, Debrecen's Meteor cinema, the Meteor café, stoves, the Kolozsvár, Arad, Prague, Kassa and Pozsony Meteor clubs, the 'Meteor Budapest' sonde notices, the '400,000 meteors an hour' filler, weather-station columns, crosswords and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(\"égi tünemény\") NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1938-01-01--1938-12-31), the second half of the frozen wide query, every language. Two pages at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 146
+  kept: "Hungary: Kaposvár's peculiar phenomenon on Monday night at 2 o'clock, the 31 October/1 November body (Uj-Somogy 11-03); to read in full for the hour. To read in full: the minutes-long pink phenomenon over Debrecen, Miskolc and Győr on the night of 11/12 May, likely an aurora (Debreczen 05-12, Esti Ujság and others 05-13); Szeged's eastern-sky phenomenon (Szegedi Friss Ujság 11-30); Nyíregyháza's blinding morning phenomenon (Nyírvidék 03-25)"
+  near_misses: "The 25 January aurora fills most of the hits; the 14 August sun ring, Debrecen's three suns, the 7/8 November lunar eclipse and a Kolozsvár halo are not meteors; Oregon and Woolwich are abroad. The rest is Csokonai's 'Földiekkel játszó égi tünemény', fiction and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1939-01-01--1939-12-31), the frozen narrow query, every language. Two pages at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 105
+  kept: "No event at snippet level. To read in full: Hódmezővásárhely's roaring fireball (Vásárhelyi Reggeli Ujság 04-09); the 15 kg fall into Rasits Nikola's yard, place unnamed, perhaps Yugoslavia (Uj Lap and others 07-19); a fireball expedition (Uj Hirek 07-05); a fall in Magyar Nép 03-18; a hotel struck (Magyar Lapok 03-03). Flagged ball, not read: Zalamegyei Ujság 03-25"
+  near_misses: "Lübeck's tower fireball, Pietersburg, Arizona, Montreal and the 400,000-an-hour filler are foreign or filler; the rest is the sun as a fireball, explainers, fiction, verse and artillery"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(meteor OR aerolit OR hullócsillag) NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1939-01-01--1939-12-31), language facet Magyar (docs/fireball_rule_1930s_full_hu.md; 4,507 hits in every language), all 19 pages at snippet level, then a second screen of every page"
+  date: 2026-11-23
+  hits: 1868
+  kept: "Hungary: Friday evening's 21:15 bright meteor, phoned in as the comet (Pesti Hírlap 06-03, A Mai Nap 06-04); a bright meteor falling south to north with a long yellowish-blue trail, perhaps over Kaposvár (Uj-Somogy 02-05). Successor: Krapina's 20:58 meteor fall on Saturday 12 August, which caused panic (Napló 08-14). To read in full: an expedition to find a meteor at Nagykőrös (Ceglédi Függetlenség 01-08); a meteor falling into a car (Pesti Ujság 02-16); Orosházi Friss Ujság 05-06's blinding meteor; Gyula's dialect piece (Békésmegyei Hírlap 05-21); Baranya's meteoric-iron find (Dunántúl 07-11); Soproni Hirlap 08-10; Népszava 11-21's hollow; the Tisaljini 15 kg fall, Belgrade-sourced (Orosházi Friss Ujság 07-19); the microbe meteor near a town (Déli Hirlap 08-28, Hirlap 08-27); Vásárhelyi Reggeli Ujság 04-15 beside the narrow Hódmezővásárhely fireball"
+  near_misses: "Bosnia's Goražde meteors and the Serbian-mountain and Aleksinac items are outside the kingdom; Texas, Oregon, Halle, Dortmund/Frankfurt, Durham/Nottingham's Red Lion, Pietersburg, Bagdad, Chile, Ontario and Tunguska are abroad; MTI 07-19's 44 kg buried fragment is unplaced. The bulk is the Meteor chandelier firm, Debrecen's Meteor cinema, Csorna's chandelier adverts, stoves, typewriters, the Meteor café, Magyar Meteor Rt, the 'Meteor Budapest' telegram address, Munkács's Meteor choir, sports clubs, the German ship Meteor, the 400,000-a-day filler, crosswords, verse and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(\"égi tünemény\") NOT TEXT=(tűzgömb OR tűzgolyó OR meteorkő) AND DATE=(1939-01-01--1939-12-31), the second half of the frozen wide query, every language. One page at snippet level, screened twice"
+  date: 2026-11-23
+  hits: 78
+  kept: "Hungary: the observatory asked about the 2 June phenomenon, the half A Budapest body (Pesti Hírlap 06-03, A Mai Nap 06-04). To read in full: the 3 am phenomenon over Szeged and Vásárhely headed 'the Martians sent word', likely an April fool (Szegedi Friss Ujság 04-01, Vásárhelyi Ujság 04-02); Szeged's crossroads phenomenon (Délmagyarország 04-23); Debrecen's phenomenon last night (Debreczeni Ujság 07-07); Kolozsvár's late-October dusk phenomenon (Ellenzék 10-22); Uj Hirek 07-07 beside the narrow expedition item"
+  near_misses: "Kolozsvár's November ribbon arc is a halo, Léva's October phenomenon a rainbow; the 15-minute phenomenon is over Stockholm; the March aurora, sunspot items, Sicily's blood rain and a sunset conjunction are not meteors. The rest is Csokonai's 'Földiekkel játszó égi tünemény', Kossovits's song, crosswords, fiction and figures of speech"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "TEXT=(Tauti OR Tăut OR Tauţ) AND TEXT=(meteor OR meteorit OR meteorul), July 1937 to December 1938; the Tauti fall check (docs/fireball_rule_tauti_coverage.md)"
+  date: 2026-11-23
+  hits: 10
+  kept: none
+  near_misses: "Bucharest street addresses (Logofătul Tăut), adverts and radio listings"
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "the same words for 1937 to 1960 (221 hits); Arcanum refused the frozen form as too complex, so narrowed to the village name within 40 words of a meteor word"
+  date: 2026-11-23
+  hits: 1
+  kept: none
+  near_misses: an advert
+  watch: false
+
+- source: Arcanum Újságok (adt.arcanum.com), subscription, by hand in a browser
+  query: "meteor words beside \"Arad\", July to December 1937, screened at snippet level; the Tauti fall check"
+  date: 2026-11-23
+  hits: 234
+  kept: none
+  near_misses: "the Croxley Green meteorite in London (Erdélyi Hirlap, Arad, 10 October 1937, read in full); Arad's Meteor cycling club, radio listings, Rome's bolide, the Kalocsa fall and essays"
+  watch: false
