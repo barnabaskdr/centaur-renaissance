@@ -1,0 +1,56 @@
+- url: https://keplerebs.villanova.edu/ (POST, format=file_csv)
+  file: villanova/villanova_ebs.csv
+  version: Kepler Eclipsing Binary Catalog, revision 2019-08-08
+  sha256: c255a181bfb0674a38331b67479c7779f1ef090ac81e5782cae117f688f3f12a
+  size: 279027
+  fetched: 2026-11-11
+- url: https://archive.stsci.edu/missions/kepler/fpc/prf/
+  file: prf/kplr*_2011265_prf.fits (84 files; sha256 of their concatenation in name order)
+  version: Kepler PRF model 2011-265
+  sha256: 67d51630716d83bc9fa78ccfc5000cec90adfecf89eb680889d87b1134be202d
+  size: 552280320
+  fetched: 2026-11-11
+- url: https://arxiv.org/e-print/2107.04488
+  file: results/bs2021_EDR3_upload_list.csv (EDR3_upload_list.csv from the source tarball)
+  version: arXiv 2107.04488v1, Bienias and Szabó background short-period eclipsing binaries
+  sha256: f8f757c735731c4482b7c830d8c5e64084428f60aee4f15eb08e15015dcef67a
+  size: 47421
+  fetched: 2026-11-14
+- url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/151/101/table1&-out=FP,KIC,V3&-out.max=unlimited
+  file: vizier/abdul_masih_2016_table1.tsv
+  version: VizieR J/AJ/151/101 (Abdul-Masih et al. 2016), doi:10.26093/cds/vizier.51510101
+  sha256: 3f7fd92d863f2bc7944c6843f20902c76f50e4cc6a333166952eb1b443359150
+  size: 8975
+  fetched: 2026-11-30
+- url: https://exoplanetarchive.ipac.caltech.edu/TAP/sync (select from cumulative)
+  file: data/cumulative.csv (not on disk 2026-12-01; the scripts refetch it)
+  version: NASA Exoplanet Archive KOI cumulative table, doi:10.26133/NEA4, 9,564 rows; koi_dikco fetched 2026-11-13
+  sha256: null
+  fetched: 2026-10-28
+- url: https://exoplanetarchive.ipac.caltech.edu/ (TblView download of fpwg; not in TAP)
+  file: results/check-2026-10-29/dl/fpwg.csv
+  version: Kepler certified false-positive table, doi:10.26133/NEA25, 9,564 rows
+  sha256: 8f61d8fe25477711801a8999bcad83633ac1fa92db5740eac0a598825c66d7b1
+  size: 1518514
+  fetched: 2026-10-29
+- url: https://archive.stsci.edu/hlsps/kbonus-bkg/ (KOI-neighbour catalogue and lcs/ light curves)
+  file: data/lcs/ (deleted after reduction; 8,845 light curves read)
+  version: Kepler Bonus HLSP, doi:10.17909/7jbr-w430
+  sha256: null
+  fetched: 2026-10-28 to 2026-11-13, per probe.md's dated checks
+- url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V/133/kic (per-KIC position queries)
+  file: none kept
+  version: Kepler Input Catalog, VizieR V/133, doi:10.17909/T9059R at MAST
+  sha256: null
+  fetched: by src/culprit_census/vetting/villanova_table.py; positions also from the cumulative table
+- url: https://gea.esac.esa.int/tap-server/tap/sync (gaiadr3.gaia_source, astrophysical_parameters, vari_eclipsing_binary)
+  file: results/culprit_gaia.csv
+  version: Gaia DR3
+  sha256: 61be62ed9f576eb6d5ec2508abb0a8068e8fe2d3d3e101171780f88c7085ed49
+  size: 13023
+  fetched: 2026-11-13
+- url: https://simbad.cfa.harvard.edu/simbad/sim-tap/sync (object types within 2 arcsec of each culprit)
+  file: none kept; types logged in out/recheck_doubts.log
+  version: SIMBAD as queried by src/culprit_census/vetting/archive_vetting.py and src/culprit_census/census/referee_rechecks.py
+  sha256: null
+  fetched: on each run of those scripts

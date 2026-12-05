@@ -1,0 +1,32 @@
+- name: Wikidata landscape paintings with an inception year and a Commons image, queried per window by src/painted_skies/harvest/wikidata_landscapes.py
+  url: https://query.wikidata.org/sparql (query text in src/painted_skies/harvest/wikidata_landscapes.py)
+  file: results/
+  fetched: 2026-11-23 to 2026-11-24
+  terms: Wikidata, CC0
+  files:
+    landscapes-1805-1830.csv: {sha256: 49b87317e54c0a2f7386ef0abd4a68d4fd81e6aa996469d26667aea408eadee3, bytes: 242790, modified: 2026-11-23}
+    creator_labels.json: {sha256: a1b55e6d48d2660c1801f8bc4aba34b97775eba05e256f9ab438db66f677dfbb, bytes: 455472, modified: 2026-11-30}
+- name: Wikimedia Commons 500 px thumbnails of those paintings, measured by src/painted_skies/measure/clipseg_sky.py and not kept; the measurements are kept
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/ (path rule in src/painted_skies/harvest/fetch.py)
+  fetched: 2026-11-23 to 2026-11-26
+  terms: each file's own licence; the paintings are public domain by age
+  files:
+    sky2.jsonl: {sha256: f5613f8a7e055e615d01110b8714f47ebd4e22da745bbade728576c466d6f54c, bytes: 1233600, modified: 2026-11-24}
+- name: Figure 2 images, Caspar David Friedrich, Woman before the Setting Sun and Wanderer above the Sea of Fog
+  url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Frau_vor_untergehender_Sonne.jpg, https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
+  file: results/art/
+  fetched: 2026-11-29
+  terms: public domain
+  files:
+    friedrich-wanderer.jpg: {sha256: 2ca3b90ed75a991e32050dbc2ad60ad93f70d3eaa4965a829e046ad998543db8, bytes: 590081, modified: 2026-11-29}
+    friedrich-woman-sunset.jpg: {sha256: 51f78aacc6a8540e1ff248e8f754e2b7c3bb3abc9c550fab2a2d20b5af5a6293, bytes: 339101, modified: 2026-11-29}
+- name: Tate collection metadata and 10-size images of the Zerefos et al. paintings
+  url: https://github.com/tategallery/collection; images from https://media.tate.org.uk/art/images/work/ (path rule in src/painted_skies/eruptions/zerefos_agreement.py)
+  file: results/zerefos/
+  fetched: 2026-11-24 to 2026-11-25
+  terms: metadata CC0; images used for measurement only, not redistributed
+- name: Model weights
+  url: https://huggingface.co/openai/clip-vit-large-patch14, https://huggingface.co/CIDAS/clipseg-rd64-refined
+  revisions:
+    openai/clip-vit-large-patch14: 32bd64288804d66eefd0ccbe215aa642df71cc41
+    CIDAS/clipseg-rd64-refined: 999e0328d9e10b484360c477313983f9afdd7050

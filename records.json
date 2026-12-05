@@ -41,8 +41,18 @@
       "outputs": []
     },
     {
+      "folder": "hungary-phd-brain-drain",
+      "question": "What share of Hungary's doctoral graduates of 2000–2024 work abroad, from public ORCID records",
+      "outputs": []
+    },
+    {
       "folder": "ionosphere-earthquake-warning",
       "question": "Whether published ionospheric earthquake-precursor rules fire more often before M7+ earthquakes than at random times",
+      "outputs": []
+    },
+    {
+      "folder": "kepler-false-positive-sources",
+      "question": "Which nearby star causes each Kepler false positive flagged for a displaced dip",
       "outputs": []
     },
     {
@@ -53,6 +63,11 @@
     {
       "folder": "sunquakes-per-flare",
       "question": "Whether automated detectors can find the sunquakes some solar flares launch",
+      "outputs": []
+    },
+    {
+      "folder": "volcanic-skies-in-paintings",
+      "question": "Whether painted sunset skies turn redder after large volcanic eruptions in 9,936 dated landscapes",
       "outputs": []
     },
     {

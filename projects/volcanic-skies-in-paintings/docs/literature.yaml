@@ -1,0 +1,114 @@
+- probe: volcanic-skies-in-paintings
+  id: 10.5194/acp-7-4027-2007
+  retrieved: 2026-11-25
+  depth: full
+  claim: "Red-to-green ratios of a few hundred hand-picked sunset paintings, 1500-1900, correlate 0.8 with the dust veil index; Table B1 lists each painting's R/G"
+  role: competitor
+- probe: volcanic-skies-in-paintings
+  id: 10.5194/acp-14-2987-2014
+  retrieved: 2026-11-25
+  depth: full
+  claim: "Re-measures 124 Tate landscapes (Table A1, by accession number) and finds online images give accurate R/G"
+  role: competitor
+- probe: volcanic-skies-in-paintings
+  id: 10.1098/rsta.1970.0010
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Lamb's dust veil index and eruption chronology, the index Zerefos et al. correlate with"
+  role: method
+- probe: volcanic-skies-in-paintings
+  id: 10.5194/essd-9-809-2017
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Ice-core reconstruction of volcanic sulfur injection and aerosol optical depth, 500 BCE to 1900 CE"
+  role: precedent
+- probe: volcanic-skies-in-paintings
+  id: 2103.00020
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "CLIP, the zero-shot image-text model behind the sunset classifier"
+  role: method
+- probe: volcanic-skies-in-paintings
+  id: 2112.10003
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "CLIPSeg, the text-prompted segmenter that finds the sky"
+  role: method
+- probe: volcanic-skies-in-paintings
+  id: 10.1145/2629489
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Wikidata, the source of painting records and dates"
+  role: method
+- probe: volcanic-skies-in-paintings
+  id: 10.5194/cp-18-2345-2022
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Radiative transfer: size distribution and zenith angle change painted R/G as much as AOD; critiques Zerefos 2007/2014"
+  role: limit
+- probe: volcanic-skies-in-paintings
+  id: 10.1073/pnas.2219118120
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Turner and Monet contrast tracks 19th-century coal-smoke trends"
+  role: precedent
+- probe: volcanic-skies-in-paintings
+  id: 10.1002/j.1477-8696.1970.tb03232.x
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Content analysis of about 12,000 paintings: painted cloud tracks records after 1850 with artist bias"
+  role: precedent
+- probe: volcanic-skies-in-paintings
+  id: 10.1364/AO.30.003514
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Atmospheric optics read from paintings"
+  role: precedent
+- probe: volcanic-skies-in-paintings
+  id: 10.1029/1998RG000054
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Review of volcanic aerosol effects and the dust veil index"
+  role: method
+- probe: volcanic-skies-in-paintings
+  id: 10.1038/nature14565
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Ice-core eruption chronology and forcing"
+  role: method
+- probe: volcanic-skies-in-paintings
+  id: 10.1175/BAMS-D-17-0144.1
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "The Scream's sky favours nacreous clouds over a Krakatau sunset"
+  role: limit
+- probe: volcanic-skies-in-paintings
+  id: 10.1073/pnas.2011927117
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Landscape composition drifts over centuries"
+  role: method
+- probe: volcanic-skies-in-paintings
+  id: 10.1038/srep07370
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Palette usage drifts by period across about 29,000 paintings"
+  role: method
+- probe: volcanic-skies-in-paintings
+  id: 10.1016/j.geoforum.2006.10.015
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Painted skies as cultural representations"
+  role: limit
+- probe: volcanic-skies-in-paintings
+  id: 10.18653/v1/2020.emnlp-demos.6
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Transformers library"
+  role: method
+- probe: volcanic-skies-in-paintings
+  id: 10.5479/si.GVP.VOTW5-2024.5.2
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Eruption dates"
+  role: method

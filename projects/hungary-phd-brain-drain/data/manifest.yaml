@@ -1,0 +1,25 @@
+# Inputs behind the note. Harvested files in results/ stay undeposited (they hold ORCID iDs).
+- name: ORCID public API v3.0, expanded search and per-record education and employment
+  url: https://pub.orcid.org/v3.0/
+  fetched: 2026-11-23 to 2026-11-24
+  licence: ORCID public data, CC0 1.0
+  files:
+    - {path: results/ids.json, bytes: 1507925, sha256: fc0ef04480460a8f65245f80237dfc03c26094a1004635b24d220f474801ac31}
+    - {path: results/activities.jsonl, bytes: 11353061, sha256: 49bee98abc79311ebee16d3caed99f64736951ea163ded4f8eb9c915f8828986}
+    - {path: results/modified.json, bytes: 71225, sha256: c4b8efaeb4d1581878fcb50eac48584eaa659aa2a7de558d9068f4117cc34443}
+- name: Research Organization Registry API v2, Hungarian education organisations
+  url: https://api.ror.org/v2/organizations
+  fetched: 2026-11-23
+  licence: ROR data, CC0 1.0; queried live by src/doctorates_abroad/orcid_harvest.py, response not kept
+- name: Eurostat educ_grad5 (ISCED 6, 1998–2012), Hungary
+  url: https://doi.org/10.2908/EDUC_GRAD5
+  fetched: 2026-11-23
+  licence: Eurostat reuse policy, CC BY 4.0; yearly totals copied into src/doctorates_abroad/share_abroad.py NATIONAL
+- name: Eurostat educ_uoe_grad01 (ISCED 8, 2013–), Hungary
+  url: https://doi.org/10.2908/EDUC_UOE_GRAD01
+  fetched: 2026-11-23
+  licence: Eurostat reuse policy, CC BY 4.0; yearly totals copied into src/doctorates_abroad/share_abroad.py NATIONAL
+- name: Eurostat educ_uoe_grad02 (ISCED 8 by field), Hungary
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/educ_uoe_grad02
+  fetched: 2026-11-29
+  licence: Eurostat reuse policy, CC BY 4.0; queried live by src/doctorates_abroad/referee_checks.py

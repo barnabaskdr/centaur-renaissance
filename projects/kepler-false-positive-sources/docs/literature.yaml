@@ -1,0 +1,264 @@
+- probe: kepler-false-positive-sources
+  id: 10.3847/1538-3881/ad0727
+  retrieved: '2026-10-21'
+  depth: full
+  claim: 'Future work: A full analysis of all the false positive KOIs (> 1800) is left for future work.'
+  role: precedent
+- probe: kepler-false-positive-sources
+  id: '2310.17733'
+  retrieved: 2026-10-22
+  depth: abstract
+  claim: 'Kepler Bonus: LFD PSF photometry of 606,900 Gaia DR3 sources (G<19) in long-cadence TPFs, 406,548 new background sources; demonstrated on contaminated false-positive KOIs'
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.3847/1538-3881/ad0727
+  retrieved: 2026-10-22
+  depth: abstract
+  claim: Journal version of Kepler Bonus (AJ 2023); 12 citing works in OpenAlex on 2026-10-22, none a false-positive census
+  role: method
+- probe: kepler-false-positive-sources
+  id: '2609.16201'
+  retrieved: 2026-10-22
+  depth: full
+  claim: 'Wang, Huber et al. recompute Kepler centroid offsets for all targets from Gaia DR3 positions, rescue KOI-1623.01 as a planet around a 0.7" companion, and estimate about 70 of 515 centroid-only false positives are planets in binaries; no Kepler Bonus or per-source light curves'
+  role: competitor
+- probe: kepler-false-positive-sources
+  id: 10.3847/1538-3881/ade718
+  retrieved: 2026-10-22
+  depth: abstract
+  claim: Wang, Esamdin et al. (AJ 2025) trace KOI-1755's 6.14 d signal to a faint background eclipsing binary by pixel-level modelling and Gaia DR3 cross-match, one KOI only
+  role: competitor
+- probe: kepler-false-positive-sources
+  id: 10.1051/0004-6361/202451693
+  retrieved: 2026-10-22
+  depth: abstract
+  claim: Bienias and Szabó (A&A 2025) survey Kepler background pixels for periodic signals and report seven background hot-Jupiter candidates; longer-period eclipsing binaries promised in later papers
+  role: competitor
+- probe: kepler-false-positive-sources
+  id: '1401.1240'
+  retrieved: 2026-10-22
+  depth: abstract
+  claim: Coughlin et al. 2014 name the parent of 685 KOIs by ephemeris matching against other Kepler targets and catalogued variables, so culprits that are themselves Kepler targets are partly known
+  role: precedent
+- probe: kepler-false-positive-sources
+  id: 10.3847/0004-6256/151/3/68
+  retrieved: 2026-11-19
+  depth: abstract
+  claim: Kirk et al. 2016, the final catalogue of eclipsing binaries in the Kepler field, used for the parent and catalogued-binary checks
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1051/0004-6361/202243940
+  retrieved: 2026-11-19
+  depth: abstract
+  claim: Vallenari et al. 2023, Gaia DR3 summary, the source positions and stellar parameters
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1086/671767
+  retrieved: 2026-11-19
+  depth: abstract
+  claim: Bryson et al. 2013 identify background false positives from Kepler difference-image centroids, the basis of the centroid-offset flag
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.26133/NEA25
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: DataCite record of Kepler Project document KSCI-19093, the Kepler Certified False Positive Table (2021)
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.26133/NEA4
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: DataCite record of the NASA Exoplanet Archive's Kepler Objects of Interest Cumulative Table (2019)
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1086/672273
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Akeson et al. 2013, the NASA Exoplanet Archive, its data and tools
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.3847/1538-4365/aab4f9
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Thompson et al. 2018, Kepler DR25 KOI catalogue with measured completeness and reliability
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1126/science.1185402
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Borucki et al. 2010, Kepler mission introduction and first results
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.3847/0004-637x/822/2/86
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Morton et al. 2016, false-positive probabilities for all KOIs, 1,284 validated planets and 428 likely false positives
+  role: precedent
+- probe: kepler-false-positive-sources
+  id: 10.1051/aas:2000332
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Wenger et al. 2000, the SIMBAD database
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1051/0004-6361/202245330
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Mowlavi et al. 2023, Gaia DR3 catalogue of eclipsing-binary candidates
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.3847/1538-4365/abefe1
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Guerrero et al. 2021, the TESS Objects of Interest catalogue from the prime mission
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.3847/1538-3881/abc6af
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: Giacalone et al. 2021, TRICERATOPS and its FPP classes (validated under 0.015, likely planet under 0.5)
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.3847/0004-6256/151/4/101
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Traced 285 Kepler EB-catalogue targets' eclipses to other sources from pixel data, including non-targets; cross-matched in src/culprit_census/vetting/abdul_masih_sources.py"
+  role: competitor
+- probe: kepler-false-positive-sources
+  id: 10.3847/2515-5172/adcb3a
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Transit-APP ranks nearby stars by probability of being the transit source from difference images"
+  role: competitor
+- probe: kepler-false-positive-sources
+  id: 10.3847/2515-5172/ac3765
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Contaminante recovers a light curve of the true transiting source via an optimised aperture"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.3847/1538-3881/aea6d0
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Journal version of R. L. Wang et al.: Gaia DR3 centroid offsets for Kepler targets"
+  role: precedent
+- probe: kepler-false-positive-sources
+  id: 10.26133/NEA21
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Centroid Robovetter sets the DR24/DR25 centroid-offset flag"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1088/0004-637X/766/2/81
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Kepler false-positive rate including background eclipsing binaries"
+  role: precedent
+- probe: kepler-false-positive-sources
+  id: 10.3847/0067-0049/224/1/12
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "DR24 uniform Robovetter catalogue"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.3847/1538-3881/153/2/71
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "High-resolution imaging companions of KOI hosts"
+  role: limit
+- probe: kepler-false-positive-sources
+  id: 10.3847/1538-3881/ac0825
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Linearized Field Deblending, the PSF method behind Kepler Bonus"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.33232/001c.117415
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Ephemeris matching finds false positives among K2 candidates"
+  role: precedent
+- probe: kepler-false-positive-sources
+  id: 10.1051/0004-6361/202243462
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Gaia DR3 GSP-Phot astrophysical parameters"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1051/0004-6361/202243919
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Gaia DR3 Apsis II including FLAME masses"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1051/0004-6361/202039709
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Gaia EDR3 astrometric solution and RUWE"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1051/0004-6361/202243782
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Gaia DR3 non-single-star catalogue"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1088/0004-6256/142/4/112
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Kepler Input Catalog"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1080/01621459.1927.10502953
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Wilson score interval"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.3847/1538-4357/ac7c74
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "astropy 5.0"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.3847/1538-3881/aafc33
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "astroquery"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1038/s41586-020-2649-2
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "NumPy"
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.17909/7jbr-w430
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Kepler Bonus** (J. Martínez-Palomera et al. 2023; the point-spread-function (PSF) photometry of Gaia sources in Kepler's pixel files (C. Hedges et al. 2021b). Its KOI-neighb"
+  role: data
+- probe: kepler-false-positive-sources
+  id: 10.17909/T9059R
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: The inputs, all public, are the NASA Exoplanet Archive cumulative ( and certified false-positive ( tables, Kepler Bonus at MAST ( the KIC a"
+  role: data
+- probe: kepler-false-positive-sources
+  id: 10.1088/0004-6256/147/5/119
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Coughlin, J. L., Thompson, S. E., Bryson, S. T., et al. 2014, AJ, 147, 119,"
+  role: precedent
+- probe: kepler-false-positive-sources
+  id: 10.1051/0004-6361/201629272
+  retrieved: 2026-12-01
+  depth: title
+  claim: "The Gaia mission paper, which the Gaia DR3 credit instructions ask users to cite"
+  role: data
+- probe: kepler-false-positive-sources
+  id: 10.1051/aas:2000169
+  retrieved: 2026-12-01
+  depth: title
+  claim: "The VizieR paper, which CDS asks users of VizieR to cite"
+  role: data
