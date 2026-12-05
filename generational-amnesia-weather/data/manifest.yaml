@@ -1,0 +1,199 @@
+- name: Dobrovolný et al. 2010 Central European temperature, ann-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-ann-noaa.txt
+  file: dl/dobrovolny2010temperature-ann-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: b402e61c06a633b2e16a1791348b32b5713f2d138796a559bbdfe1159133f690
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, apr-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-apr-noaa.txt
+  file: dl/dobrovolny2010temperature-apr-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: 8a79001ce3a8496b4eec013b012e0965114f5fdfb39e114e8274674ae2c47dae
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, aug-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-aug-noaa.txt
+  file: dl/dobrovolny2010temperature-aug-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: bb24d0d575e7c67c68b6379b5a3943d6fae6403a363704bc75d0d7c10a9d0931
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, dec-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-dec-noaa.txt
+  file: dl/dobrovolny2010temperature-dec-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: f34fd3ecf5bce43b52e167d056747788bc067b44dfe9956018c0a9419281c819
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, feb-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-feb-noaa.txt
+  file: dl/dobrovolny2010temperature-feb-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: e327ee8441ac74bed5dcb7cf1740654f3ba58684f71a975afe81bda190e01396
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, jan-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-jan-noaa.txt
+  file: dl/dobrovolny2010temperature-jan-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: 82d9e41b8ed73a79fed8d1a83853ba8a215e95139caa30528ff3fa00a383884c
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, jul-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-jul-noaa.txt
+  file: dl/dobrovolny2010temperature-jul-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: 0081dabb6e86234914dec74fb5649a4bc23d59f64b97a8646ac574f4733e7323
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, jun-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-jun-noaa.txt
+  file: dl/dobrovolny2010temperature-jun-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: becdc88191a18a8fa3aeb097d2cfd2660fb42166f62dd86cf155553ad224cd8c
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, mar-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-mar-noaa.txt
+  file: dl/dobrovolny2010temperature-mar-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: 9ff2b8218a4b35afa1f2f817d47bc01e8d3ca49b6ab80f1e4f9cf6440e9c91c9
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, may-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-may-noaa.txt
+  file: dl/dobrovolny2010temperature-may-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: f382f0fb4b56be65ab9266208fe2abce5d7335ba3576a56c8ac4d1e90ade23ba
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, nov-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-nov-noaa.txt
+  file: dl/dobrovolny2010temperature-nov-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: 47f84aca56541c7f75a9568304651f19bf0243f9021daaf528828cc6573a7608
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, oct-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-oct-noaa.txt
+  file: dl/dobrovolny2010temperature-oct-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: 849369860eb0aa1094e19a8eef92e608e98fa9fb7422b032ee71a026d49d0fc8
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Dobrovolný et al. 2010 Central European temperature, sep-noaa.txt (NOAA study 9970)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/dobrovolny2010temperature-sep-noaa.txt
+  file: dl/dobrovolny2010temperature-sep-noaa.txt
+  fetched: 2026-11-24
+  size_kb: 37
+  rows: 508
+  sha256: f92a7fee92d638787b5878022ff535d554a74d70ef59ce350dff101d30a8815b
+  terms: NOAA paleo archive, open; cite Dobrovolný et al. 2010 (10.1007/s10584-009-9724-x), dataset DOI 10.25921/w3yg-xe03
+- name: Büntgen et al. 2011 Central European tree-ring AMJ precipitation and JJA temperature (NOAA paleo)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/treering/reconstructions/europe/buentgen2011europe.txt
+  file: dl/buentgen2011europe.txt
+  fetched: 2026-11-24
+  size_kb: 1085
+  rows: 11075
+  sha256: fa46bb988bc5a827e9c6327334927d12abd3209ae6112364d6e329d4e1a0ce28
+  terms: NOAA paleo archive, open; cite Büntgen et al. 2011 (10.1126/science.1197175)
+- name: IMGW 500-year Poland temperature and precipitation indices (Kilar 2010, NOAA study 10433)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/imgw-poland-t-p-indices.txt
+  file: dl/imgw-poland-t-p-indices.txt
+  fetched: 2026-11-24
+  size_kb: 304
+  rows: 2652
+  sha256: 0eb80944e81194395111b00ef4679832113222ca462c13cafa19ca50801d7796
+  terms: NOAA paleo archive, open; cite Kilar 2010, WDC Paleo contribution series 2010-135
+- name: van Engelen, Buisman & IJnsen 2001 Low Countries winter and summer indices (KNMI nederland_wi_zo, 751-2000)
+  url: https://web.archive.org/web/20250525050351id_/https://cdn.knmi.nl/knmi/map/page/klimatologie/gegevens/daggegevens/antieke_wrn/nederland_wi_zo.zip
+  file: dl/nederland_wi_zo.dat
+  fetched: 2026-11-25
+  size_kb: 57
+  rows: 1278
+  sha256: a3b6de3106593b004f3786a7e3dbf0a870dea4f93fd704d9801e89ad1a64a062
+  terms: free use crediting the Royal Netherlands Meteorological Institute (KNMI), per the file header; KNMI's own URL now returns 403, the Wayback capture is unchanged since 2007
+- name: Kiss, Wilson & Bariska 2011 Koszeg documentary May-July temperature reconstruction (NOAA study 13138)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/historical/europe/hungary/Koszeg2011_TemperatureRecon.txt
+  file: dl/Koszeg2011_TemperatureRecon.txt
+  fetched: 2026-11-25
+  size_kb: 13
+  rows: 485
+  sha256: 1efc81e5d1160054d5229fbac50392904de05acebc482773899b02ddf4c596b7
+  terms: NOAA paleo archive, open; cite Kiss et al. 2011, Int J Biometeorol 55:595-611, doi 10.1007/s00484-010-0367-4
+- name: DOCU-CLIM V1.0 (Burgdorf et al. 2023), Carpathian Basin temperature index June, July, August (series 001074-001076; Bartholy et al. 2004)
+  url: https://doi.org/10.48620/167
+  file: dl/DOCU_CLIM_001074_V1.0_Thermal_climate_Carpathian_Basin_Temp_index_JUN.txt, dl/DOCU_CLIM_001075_V1.0_Thermal_climate_Carpathian_Basin_Temp_index_JUL.txt, dl/DOCU_CLIM_001076_V1.0_Thermal_climate_Carpathian_Basin_Temp_index_AUG.txt
+  fetched: 2026-11-25
+  size_kb: 126
+  rows: 476
+  sha256: eda8701879e82d884564bef6a105c3b92078651ebd85349ad15446b0c5df5e5a, 73e20a3bd5e5a42ebc1ab05c24f8bef483d7eaff18a03d8354b3885208389508, bcbbb09aba92cdcfca86dcf8569d0d5726213b1afab7dffc6ce9ae199ced1048
+  terms: Bern BORIS open data, downloaded by the author in a browser past its bot check (zip sha256 f4b2b22d4c54f3ee20aa97775b92ec050625f6517f3b75e3636fb82163b66486, kept in results/hand/); cite Burgdorf et al. 2023, Scientific Data, doi 10.1038/s41597-023-02303-y, and Bartholy et al. 2004
+- name: DOCU-CLIM V1.0 (Burgdorf et al. 2023), Wroclaw (000527-000529) and Zafra (001086-001088) temperature index June, July, August
+  url: https://doi.org/10.48620/167
+  file: dl/DOCU_CLIM_000527_V1.0_Thermal_climate_Wroclaw_Temp_index_JUN.txt, dl/DOCU_CLIM_000528_V1.0_Thermal_climate_Wroclaw_Temp_index_JUL.txt, dl/DOCU_CLIM_000529_V1.0_Thermal_climate_Wroclaw_Temp_index_AUG.txt, dl/DOCU_CLIM_001086_V1.0_Thermal_climate_Zafra_Temp_index_JUN.txt, dl/DOCU_CLIM_001087_V1.0_Thermal_climate_Zafra_Temp_index_JUL.txt, dl/DOCU_CLIM_001088_V1.0_Thermal_climate_Zafra_Temp_index_AUG.txt
+  fetched: 2026-11-25
+  size_kb: 204
+  rows: 874
+  sha256: caa13fc4262a1a416f4af4f5f0b49d2943cfdc3e19d2130ddf4fe4005f526d77, 6354c225c96c5621b2dbe43ebfcb40c99fd41b9a61574422a09b5c192f29304e, e9611e1ecea88a3f6b736cbebf4eeb9799859c1159b6833314fb18138223f2d6, f07b3d84ffd8da57a613841dd7c400e85e02d2478e7d880530e31d79a13f65a1, 54a32c0062515ca311dc74af69c1a6635a99fbd807ddd59b3bb1cc24b8818228, 8262001936d0fb03f8192b11afb228e0d86a7aba5fcb1066d44e766af2eee930
+  terms: as the Carpathian Basin entry (same zip); cite Burgdorf et al. 2023 and the series' compilers
+- name: DOCU-CLIM V1.0 (Burgdorf et al. 2023), REACHES Yellow River Plain temperature index May-September (series 000804; Wang et al. 2018)
+  url: https://doi.org/10.48620/167
+  file: dl/DOCU_CLIM_000804_V1.0_Thermal_climate_Yellow_River_Plain_ReachesB_temp_index_MJJAS.txt
+  fetched: 2026-11-25
+  size_kb: 84
+  rows: 269
+  sha256: 16c6f606cc3e36cc4c82f7dc56e0d5bc1869bb1f35a6d5a7c9daee4a8124b3c3
+  terms: as the Carpathian Basin entry (same zip); cite Burgdorf et al. 2023 and Wang et al. 2018
+- name: Asia2k tree-ring June-August temperature anomalies, gridded (Cook et al. 2013, NOAA study 19523), data and cell coordinates
+  url: https://www.ncei.noaa.gov/pub/data/paleo/pages2k/asia2k-jja-temp-anom.txt, https://www.ncei.noaa.gov/pub/data/paleo/pages2k/asia2k-cru-xy.txt
+  file: dl/asia2k-jja-temp-anom.txt, dl/asia2k-cru-xy.txt
+  fetched: 2026-11-25
+  size_kb: 6280
+  rows: 1984
+  sha256: 646b1069891616b3d587b526dc8ec94831f26a0ec5f896072a7161a87d26feaa, c832aa08a8f85b97c37a96d39859d853ef793d93c49d696932d46b73bf51b049
+  terms: NOAA paleo archive, open; cite Cook et al. 2013, Clim Dyn 41:2957-2972, doi 10.1007/s00382-012-1611-x, dataset doi 10.25921/bcb0-gw86
+- name: King et al. 2021 NTREND data-assimilation temperature field, ensemble mean (NOAA study 33632)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/reconstructions/king2021/finalreconstructions/ensemble-mean-reconstruction.nc
+  file: dl/king2021-ensemble-mean-reconstruction.nc
+  fetched: 2026-11-25
+  size_kb: 30363
+  rows: 1262
+  sha256: 9067731b200615f1a9617491b511c7384d47b253cc366ea9d6353a680031cb02
+  terms: NOAA paleo archive, open; cite King et al. 2021, J Climate 34:7091-7111, dataset doi 10.25921/vey7-kx38
+- name: Büntgen et al. 2021 Central European oak δ18O, non-pooled latewood cellulose per sample (NOAA study 32292)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/treering/reconstructions/europe/buntgen2021d18o-noaa.txt
+  file: dl/buntgen2021d18o-noaa.txt
+  fetched: 2026-11-25
+  size_kb: 474
+  rows: 2110
+  sha256: 64d453a33f058e1387c850c3e87cc84ce40fa7c80dc4b8ad7dd96dd52713cf7c
+  terms: NOAA paleo archive, open; cite Büntgen et al. 2021, Nat Geosci, doi 10.1038/s41561-021-00698-0, dataset doi 10.25921/n4k0-bc86
+- name: Treydte et al. 2023 European tree-ring δ18O site network and its site metadata (NOAA)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/treering/reconstructions/europe/treydte2023/treydte2023-d18o-network.txt, https://www.ncei.noaa.gov/pub/data/paleo/treering/reconstructions/europe/treydte2023/treydte2023-RecordsUsed_Metadata.txt
+  file: dl/treydte2023-d18o-network.txt, dl/treydte2023-RecordsUsed_Metadata.txt
+  fetched: 2026-11-25
+  size_kb: 125
+  rows: 415
+  sha256: 51810cd51a3fd89b93b07f9f1e5860d59d2a5c62280114b1dfbff8f50501fc97, 3e56ae8df70640a27155cdc88ff8088f4a3ed11fb9c5155c4efd234d8b8dca7c
+  terms: NOAA paleo archive, open; cite Treydte et al. 2023 and each site's source (ISONET, doi 10.5880/GFZ.4.3.2023.001); dataset doi 10.25921/rt6p-df91 per its metadata file
+- name: GHCN-Daily station EZE00100082, Praha-Klementinum, daily precipitation (from ECA&D)
+  url: https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/EZE00100082.csv.gz
+  file: dl/klem.csv.gz
+  fetched: 2026-11-29
+  size_kb: 1019
+  sha256: 1278bc774350c93f6c0ef4d88a2bfb8aaaa6f1e76280ba071187bfe24714b9d3
+  terms: NOAA NCEI, open; cite Menne et al. 2012 (doi 10.1175/JTECH-D-11-00103.1) and Klein Tank et al. 2002 (doi 10.1002/joc.773)

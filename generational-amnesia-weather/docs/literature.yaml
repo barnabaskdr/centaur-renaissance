@@ -1,0 +1,198 @@
+- probe: generational-amnesia-weather
+  id: "10.1016/S0169-5347(00)89171-5"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Pauly names the shifting baseline syndrome, in which each generation takes the state it first knew as normal."
+  role: precedent
+- probe: generational-amnesia-weather
+  id: "10.1073/pnas.1816541116"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Moore et al. find that the remarkability of a temperature anomaly is judged against the last few years of weather."
+  role: precedent
+- probe: generational-amnesia-weather
+  id: "10.1007/s10584-005-5924-1"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Brázdil et al. review European historical climatology, including documentary index construction."
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.1002/joc.1106"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Carpathian Basin documentary index source"
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.1038/s41597-023-02303-y"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "DOCU-CLIM documentary dataset (Wroclaw, Zafra indices)"
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.1175/JCLI3917.1"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Alpine summer temperature series, 755-2004, used as check benchmark"
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.1126/science.1197175"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Alpine JJA tree-ring temperature series used as benchmark"
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.1038/s41561-021-00698-0"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Czech and Bavarian oak isotope raw samples"
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.1007/s10584-009-9724-x"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Central European documentary temperature indices from 1500, calibrated on instruments"
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.1007/s00484-010-0367-4"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Koszeg May-July reconstruction from vine and grain evidence"
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.1002/joc.773"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "ECA daily station series (Prague precipitation)"
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.1175/JTECH-D-11-00103.1"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "GHCN-Daily station data"
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.1038/s41467-026-78922-x"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Yellow River chronicles agree with tree rings only over 20-40 year windows, read as generational amnesia"
+  role: precedent
+- probe: generational-amnesia-weather
+  id: "10.1175/JCLI-D-22-0831.1"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Oak isotope calibration on station temperature sums"
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.25921/rt6p-df91"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "European oak d18O site chronologies from 1600"
+  role: method
+- probe: generational-amnesia-weather
+  id: "10.1007/978-1-4757-3365-5_6"
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Low Countries summer classes"
+  role: method
+- probe: generational-amnesia-weather
+  id: 10.1038/nclimate1816
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Tree-ring proxies carry excess low-frequency (red) variance"
+  role: limit
+- probe: generational-amnesia-weather
+  id: 10.1175/JCLI-D-14-00673.1
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Ring width amplifies early-19th-century Central European cooling"
+  role: limit
+- probe: generational-amnesia-weather
+  id: 10.1016/j.gloplacha.2010.02.004
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Tree-ring density vs documentary summer extremes, Central Europe 1550-2003"
+  role: precedent
+- probe: generational-amnesia-weather
+  id: 10.1038/s41561-023-01335-8
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "ISONET oak d18O network read as atmospheric drying"
+  role: method
+- probe: generational-amnesia-weather
+  id: 10.5194/cp-18-1071-2022
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Raters disagree when building documentary indices"
+  role: limit
+- probe: generational-amnesia-weather
+  id: 10.5194/cp-17-1273-2021
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Review of ordinal climate index construction"
+  role: precedent
+- probe: generational-amnesia-weather
+  id: 10.14512/gaia.18.3.10
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Swiss disaster gap 1882-1976 eroded disaster memory"
+  role: precedent
+- probe: generational-amnesia-weather
+  id: 10.1002/jqs.1302
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "German documentary temperature indices"
+  role: method
+- probe: generational-amnesia-weather
+  id: 10.1007/s10584-014-1184-2
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Documentary evidence rates 1540 more extreme than tree rings"
+  role: precedent
+- probe: generational-amnesia-weather
+  id: 10.1007/s10584-015-1423-1
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Tree-ring rebuttal of 1540 megadrought"
+  role: precedent
+- probe: generational-amnesia-weather
+  id: 10.1214/aos/1176347265
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Block bootstrap for dependent series"
+  role: method
+- probe: generational-amnesia-weather
+  id: 10.1007/s00382-012-1611-x
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Asia2k summer temperature reconstruction"
+  role: method
+- probe: generational-amnesia-weather
+  id: 10.1175/JCLI-D-20-0661.1
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "NTREND data-assimilation temperature field"
+  role: method
+- probe: generational-amnesia-weather
+  id: 10.1038/sdata.2018.288
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "REACHES Chinese documentary climate database"
+  role: method
+- probe: generational-amnesia-weather
+  id: 10.25921/jpc2-3w53
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: All series are open. NOAA's paleoclimate archive holds Dobrovolný et al. (2010, Büntgen et al. (2011,"
+  role: data
+- probe: generational-amnesia-weather
+  id: 10.7289/V5D21VHZ
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: All series are open. NOAA's paleoclimate archive holds Dobrovolný et al. (2010, Büntgen et al. (2011,"
+  role: data
+- probe: generational-amnesia-weather
+  id: "10.1007/s10584-017-1910-7"
+  retrieved: 2026-12-01
+  depth: metadata
+  claim: "Zafra temperature indexes 1750-1840 from documentary sources; the compiler DOCU-CLIM's Zafra series metadata cite"
+  role: data
