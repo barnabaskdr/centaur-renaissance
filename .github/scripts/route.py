@@ -1,4 +1,4 @@
-"""Print the CI matrix: every project folder (one holding pyproject.toml, common/ aside) touched since BASE, as JSON.
+"""Print the CI matrix: every project folder (one holding pyproject.toml, nested ones too) touched since BASE, as JSON.
 
 A common/ change, an unknown base or a workflow change routes every project. Each entry carries its `[tool.centaur] ci`.
 """
@@ -10,12 +10,14 @@ import sys
 import tomllib
 from pathlib import Path
 
+from check_project import project_roots, tracked
+
 ZERO = "0" * 40
 
 
 def projects() -> list[Path]:
-    """Return every top-level project folder."""
-    return sorted(p.parent for p in Path().glob("*/pyproject.toml") if p.parts[0] not in {"common", ".github"})
+    """Return every project folder holding a pyproject.toml, nested approaches included."""
+    return [Path(p) for p in project_roots(tracked()) if (Path(p) / "pyproject.toml").is_file()]
 
 
 def main() -> None:

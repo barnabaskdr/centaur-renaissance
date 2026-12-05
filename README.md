@@ -13,7 +13,7 @@ Research projects I do with LLM agents. The agents do most of the searching, cod
 
 ## Repository layout
 
-Every project is one top-level folder in the same shape, and `.github/scripts/check_project.py` holds each one to it in CI and before every commit.
+Every project is one top-level folder in the same shape (or, once a question has two approaches, one folder each under it), and `.github/scripts/check_project.py` holds each one to it in CI and before every commit.
 
 ```
 <project>/

@@ -30,32 +30,45 @@ def tracked() -> list[PurePosixPath]:
     return [PurePosixPath(p) for p in out.split("\0") if p]
 
 
+def project_roots(files: list[PurePosixPath]) -> list[PurePosixPath]:
+    """Return every project folder: a top-level folder holding files, or each subfolder of one holding only folders."""
+    tops = {f.parts[0] for f in files if len(f.parts) > 1 and f.parts[0] not in NOT_PROJECTS}
+    flat = {f.parts[0] for f in files if len(f.parts) == 2}
+    nested = {PurePosixPath(*f.parts[:2]) for f in files if f.parts[0] in tops - flat}
+    return sorted({PurePosixPath(t) for t in tops & flat} | nested)
+
+
 def layout_problems(files: list[PurePosixPath]) -> list[str]:
-    """Return breaches of the one-level repository shape and the per-project allowlist."""
+    """Return breaches of the repository shape and the per-project allowlist."""
     problems = []
-    projects = sorted({f.parts[0] for f in files if len(f.parts) > 1 and f.parts[0] not in NOT_PROJECTS})
+    roots = project_roots(files)
     problems += [f"{f}: the repository root holds only {sorted(ROOT_FILES)}" for f in files
                  if len(f.parts) == 1 and f.name not in ROOT_FILES]  # fmt: skip
-    for project in projects:
-        own = [f for f in files if f.parts[0] == project]
-        names = {f.parts[1] for f in own}
+    # An outcome nests its approaches only once it holds two; a lone one is the outcome's folder itself.
+    outcomes = [r.parts[0] for r in roots if len(r.parts) == 2]
+    problems += [
+        f"{o}/: one nested project; move it up to {o}/" for o in sorted(set(outcomes)) if outcomes.count(o) == 1
+    ]
+    for project in roots:
+        own = [f.relative_to(project) for f in files if f.is_relative_to(project)]
+        names = {f.parts[0] for f in own}
         if "README.md" not in names:
             problems.append(f"{project}/: no README.md")
         if any(f.suffix == ".py" for f in own) and "pyproject.toml" not in names:
             problems.append(f"{project}/: code but no pyproject.toml")
         for f in own:
-            top = f.parts[1]
-            if len(f.parts) == 2 and top not in PROJECT_FILES:
-                problems.append(f"{f}: not an allowed project file; docs go in docs/, inputs in data/")
-            elif len(f.parts) > 2 and top not in PROJECT_DIRS:
-                problems.append(f"{f}: {top}/ is not one of {sorted(PROJECT_DIRS)}")
-            elif top == "src" and f.suffix == ".py" and len(f.parts) < 4:
-                problems.append(f"{f}: code sits in a package, src/<package>/[<stage>/]<module>.py")
-        problems += readme_problems(project=project, readme=PurePosixPath(project, "README.md"), names=names)
+            top = f.parts[0]
+            if len(f.parts) == 1 and top not in PROJECT_FILES:
+                problems.append(f"{project / f}: not an allowed project file; docs go in docs/, inputs in data/")
+            elif len(f.parts) > 1 and top not in PROJECT_DIRS:
+                problems.append(f"{project / f}: {top}/ is not one of {sorted(PROJECT_DIRS)}")
+            elif top == "src" and f.suffix == ".py" and len(f.parts) < 3:
+                problems.append(f"{project / f}: code sits in a package, src/<package>/[<stage>/]<module>.py")
+        problems += readme_problems(project=project, readme=project / "README.md", names=names)
     return problems
 
 
-def readme_problems(*, project: str, readme: PurePosixPath, names: set[str]) -> list[str]:
+def readme_problems(*, project: PurePosixPath, readme: PurePosixPath, names: set[str]) -> list[str]:
     """Return the README's missing required headings."""
     if "README.md" not in names:
         return []
@@ -67,9 +80,9 @@ def readme_problems(*, project: str, readme: PurePosixPath, names: set[str]) -> 
 def main() -> int:
     files = tracked()
     problems = layout_problems(files)
-    for project in sorted({f.parts[0] for f in files if len(f.parts) > 1 and f.parts[0] not in NOT_PROJECTS}):
-        own = [PurePosixPath(*f.parts[1:]) for f in files if f.parts[0] == project]
-        problems += code_rules.problems(PurePosixPath(project), files=own)
+    for project in project_roots(files):
+        own = [f.relative_to(project) for f in files if f.is_relative_to(project)]
+        problems += code_rules.problems(project, files=own)
     for p in problems:
         print(f"::error::{p}")
     print(f"project checks: {len(problems)} problem(s)" if problems else "project checks: clean")
