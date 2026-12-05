@@ -1,0 +1,102 @@
+- probe: sunquakes-per-flare
+  id: 1911.04197
+  retrieved: 2026-11-11
+  depth: full
+  claim: 94 sunquakes among 500 cycle-24 M/X flares in HMI; power tracks peak soft X-ray derivative better than class; new catalogue
+  role: competitor
+- probe: sunquakes-per-flare
+  id: 10.3847/1538-4357/ab88d1
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Journal version (ApJ 2020) of the cycle-24 census
+  role: precedent
+- probe: sunquakes-per-flare
+  id: 2212.06717
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: ML sunquake detection on cycle 23-24 egression maps is a prototype with no published metrics
+  role: method
+- probe: sunquakes-per-flare
+  id: 10.3847/1538-4357/abd240
+  retrieved: 2026-11-23
+  depth: full
+  claim: Proposes an impulsive-phase selection rule; Table 1 lists 24 sunquake flares among the 60 strongest on-disk cycle-24 flares, of which 3 are unseen by us and usable
+  role: competitor
+- probe: sunquakes-per-flare
+  id: 10.1134/s1063772923110094
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 'Sharykin, Zimovets, Kosovichev: statistics of thermal and non-thermal X-ray parameters of helioseismic flares'
+  role: competitor
+- probe: sunquakes-per-flare
+  id: 10.1134/s1990341324600856
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 'Sharykin, Zimovets: CME statistics of flares with helioseismic response (2025)'
+  role: competitor
+- probe: sunquakes-per-flare
+  id: 10.1134/s1063773724700026
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: A helioseismically active flare with weak >50 keV flux (2024)
+  role: limit
+- probe: sunquakes-per-flare
+  id: 10.1007/s11207-015-0786-9
+  retrieved: 2026-11-23
+  depth: full
+  claim: Table 1 lists 18 seismically active flares among 75 (time-distance and holography); 5 are unseen by us and on the disk
+  role: precedent
+- probe: sunquakes-per-flare
+  id: 10.1038/30629
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: First sunquake detection, after the 1996 July 9 X-class flare
+  role: precedent
+- probe: sunquakes-per-flare
+  id: 10.1086/311915
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Holography egression maps of the 1996 flare's acoustic source at 3.5 and 6 mHz
+  role: method
+- probe: sunquakes-per-flare
+  id: 10.1023/A:1005227200911
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Review of acoustic holography principles, the egression basis of the detector
+  role: method
+- probe: sunquakes-per-flare
+  id: 10.1007/s11207-011-9842-2
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: HMI design and calibration, with Doppler velocity from the Fe I 6173 Å line
+  role: method
+- probe: sunquakes-per-flare
+  id: 10.1007/s11207-022-02081-7
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: Solar Physics version of the ML sunquake detector; prototype trained on cycle 23-24 egression maps, metrics need improvement
+  role: method
+- probe: sunquakes-per-flare
+  id: 10.3847/1538-4357/acf9eb
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: First significant cycle-25 sunquake (X1.5, 2022 May 10) studied in HMI
+  role: precedent
+- probe: sunquakes-per-flare
+  id: 10.1007/s11207-013-0358-9
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: Apparent HMI Doppler signal at flare footpoints shown by GONG comparison to be an instrumental artifact
+  role: caveat
+- probe: sunquakes-per-flare
+  id: 10.1007/s11207-011-9834-2
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: HMI investigation paper JSOC asks users to cite for HMI data
+  role: data
+- probe: sunquakes-per-flare
+  id: 10.1007/s11207-010-9624-2
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: Heliophysics Events Knowledgebase, source of the flare listings used for the null rule
+  role: data

@@ -1,0 +1,20 @@
+- name: Sharykin and Kosovichev (2020) Table 1, the 113 flares and their holography detections, transcribed with HEK positions by src/sunquake_census/sources/sharykin_kosovichev_2020.py
+  url: https://doi.org/10.3847/1538-4357/ab88d1 (Table 1); https://www.lmsal.com/hek/her (positions)
+  file: results/
+  fetched: 2026-11-11
+  terms: table facts used for comparison
+  files:
+    sk2020_events.json: {sha256: 11d32fa1fa885f48938c7d20c4ed2ca3c1c3a4fb755a769dfbdd06d0929f10dd, bytes: 29757, modified: 2026-11-11}
+- name: HMI 45 s Dopplergram windows (hmi.V_45s), two hours from 55 minutes before each flare onset, one per row of data/h1/plan.yaml, data/h1/strong_plan.yaml and data/h1/weak_plan.yaml
+  url: http://jsoc.stanford.edu/cgi-bin/ajax/jsoc_info (queries in src/sunquake_census/heldout/blind_recovery_test.py); files from https://jsoc1.stanford.edu
+  fetched: 2026-11-11 to 2026-11-23, streamed on h1 and on the home Mac, reduced to the scores and not kept, so no hash; a rerun refetches the same records
+  terms: SDO data policy, open with acknowledgement (https://sdo.gsfc.nasa.gov/data/rules.php)
+- name: HEK flare events, frm_name SWPC, for null selection and flare positions
+  url: https://www.lmsal.com/hek/her (queries in src/sunquake_census/heldout/blind_recovery_test.py and src/sunquake_census/sources/hek_flare_counts.py)
+  fetched: 2026-11-11 to 2026-11-23
+  terms: open; NOAA SWPC records
+- name: Scores of every scored window
+  file: results/h1/
+  files:
+    blind.jsonl: {sha256: 068f127a8b52372af49f510950e0f82ceee5d51645ede0cf5d576de3acfe5481, bytes: 9898, modified: 2026-11-12}
+    blind.jsonl: {sha256: 90eed5d847e5589b0737f1935cfe6d216ae8021a73c86304344bade205f36f74, bytes: 3240, modified: 2026-11-13}
