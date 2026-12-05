@@ -6,6 +6,11 @@
       "outputs": []
     },
     {
+      "folder": "sunquakes-per-flare",
+      "question": "Whether automated detectors can find the sunquakes some solar flares launch",
+      "outputs": []
+    },
+    {
       "folder": "token-tax",
       "question": "What the same content costs in tokens in each of the 24 EU official languages, at input and output",
       "outputs": [

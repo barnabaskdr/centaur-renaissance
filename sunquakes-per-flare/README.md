@@ -54,6 +54,8 @@ Each script's docstring gives its usage. A held-out window is two hours of full-
 
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
+
+The Zenodo deposit of this release is to follow.
 <!-- /records -->
 
 ## Citation
