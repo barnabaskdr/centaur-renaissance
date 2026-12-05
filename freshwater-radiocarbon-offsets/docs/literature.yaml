@@ -1,0 +1,156 @@
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1017/s0033822200038327
+  retrieved: 2026-11-24
+  depth: abstract
+  claim: Cook et al. 2001 found a 300-500 year freshwater offset between human and associated ungulate bone at Schela Cladovei and assumed a linear relation between d15N and aquatic protein
+  role: method
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1017/s0033822200039606
+  retrieved: 2026-11-24
+  depth: abstract
+  claim: Bonsall et al. 2004 used d15N as the indicator of freshwater protein to correct 24 Lepenski Vir dates for an offset of about 500 years
+  role: precedent
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1002/ajpa.22140
+  retrieved: 2026-11-24
+  depth: abstract
+  claim: O'Connell et al. 2012 estimate the human diet-to-collagen d15N spacing at about 6 permil, larger than the 3-5 usually assumed
+  role: method
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1017/rdc.2018.56
+  retrieved: 2026-11-24
+  depth: abstract
+  claim: Shamanka II on Lake Baikal is a test site for freshwater reservoir offsets in human bone
+  role: precedent
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1016/j.quageo.2016.07.001
+  retrieved: 2026-11-24
+  depth: abstract
+  claim: Lake Mývatn's freshwater reservoir effect has been modelled with FRUITS for re-dating human remains there
+  role: precedent
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1038/s41597-023-02783-y
+  retrieved: 2026-11-24
+  depth: abstract
+  claim: MAIA collates over 48,000 isotope measurements on human, animal and plant samples from the Mediterranean, about 6000 to 600 BCE, downloadable from Pandora
+  role: method
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1038/s41597-022-01462-8
+  retrieved: 2026-11-26
+  depth: abstract
+  claim: CIMA, a multi-isotope database for medieval Europe
+  role: data
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1016/j.jasrep.2017.07.030
+  retrieved: 2026-11-26
+  depth: abstract
+  claim: IsoArcH, an open collaborative isotope database for bioarchaeological samples
+  role: data
+- probe: freshwater-radiocarbon-offsets
+  id: 10.2458/56.17770
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Sayle et al. 2014 measured d13C, d15N and d34S on Hofstadir humans and explain the 14C ages that predate landnam by marine and/or freshwater reservoir effects; Myvatn freshwater biota have marine-like d13C
+  role: precedent
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1017/rdc.2019.112
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Olsen et al. 2019 radiocarbon-date the Town Hall Square cemetery in Copenhagen, placing its onset in the early 11th century with a Bayesian model
+  role: data
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1111/arcm.12667
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Beaumont et al. 2021 combine d13C, d15N and radiocarbon on five individuals from St Stephen's Chapel, Westminster, assigning them to two cohorts
+  role: data
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1016/j.jasrep.2025.105299
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Drtikolova Kaupova et al. 2025 report d13C and d15N for 97 humans at Stara Boleslav, with more animal products and/or fish after 1150 CE
+  role: data
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1007/s12520-019-00982-6
+  retrieved: 2026-11-30
+  depth: metadata
+  claim: Paladin et al. 2020 measured diet and mobility isotopes for early medieval burials in the Italian Alps, including Malles Maso Pauli, the source CIMA cites for MHP7
+  role: data
+- probe: freshwater-radiocarbon-offsets
+  id: 10.1017/RDC.2020.41
+  retrieved: 2026-11-30
+  depth: metadata
+  claim: Reimer et al. 2020 publish IntCal20, the Northern Hemisphere calibration curve used to calibrate the ten flagged ages
+  role: method
+- probe: .
+  id: 10.1038/s40494-026-02958-x
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Danish monastery burials dated before foundation; fish under fasting rules; may be Europe-wide"
+  role: competitor
+- probe: .
+  id: 10.2458/azu_rc.57.18458
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Upper Lena offsets 255-1010 14C yr; human d15N little or no correlation with offset"
+  role: limit
+- probe: .
+  id: 10.1186/2050-7445-1-24
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Review: freshwater offsets vary within and between water bodies"
+  role: precedent
+- probe: .
+  id: 10.1016/j.jas.2011.12.025
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Freshwater offsets too variable to transfer between sites"
+  role: limit
+- probe: .
+  id: 10.1016/j.quageo.2015.02.024
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Best practice calibration of mixed-diet samples"
+  role: method
+- probe: .
+  id: 10.2458/56.17963
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Baikal paired dates: d15N correlates with offset"
+  role: precedent
+- probe: .
+  id: 10.2458/56.17160
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Baikal: d15N and Bayesian modelling of offsets"
+  role: method
+- probe: .
+  id: 10.1017/s003382220004618x
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Mývatn freshwater offset varies over time and space"
+  role: precedent
+- probe: .
+  id: 10.2458/56.16939
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Belgium historical period: isotope data show no reservoir impact"
+  role: limit
+- probe: .
+  id: 10.1371/journal.pone.0087436
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "FRUITS Bayesian diet model"
+  role: method
+- probe: .
+  id: 10.1016/j.jas.2006.10.015
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Review of human trophic d15N step"
+  role: method
+- probe: .
+  id: 10.1371/journal.pone.0293717
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Isotòpia database"
+  role: method

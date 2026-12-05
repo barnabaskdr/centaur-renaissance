@@ -1,0 +1,70 @@
+- name: p3k14c 1.0.0 (people3k/p3k14c on Zenodo), the public scrubbed and fuzzed date table inside
+  url: https://zenodo.org/api/records/5597795/files/people3k/p3k14c-1.0.0.zip/content
+  file: dl/p3k14c-1.0.0.zip
+  fetched: 2026-11-24
+  size_kb: 35035
+  rows: 179689
+  sha256: b0d79d4d381a754a0c7a11d0801a28aff2b417d728e58302879209dbf1478b19
+  terms: Zenodo record licence other-open; cite Bird et al. 2022, Scientific Data
+- name: XRONOS whole-database measurement export
+  url: https://xronos.ch/api/v1/data
+  file: dl/xronos_2026-11-24.json
+  fetched: 2026-11-24
+  size_kb: 602468
+  rows: 329970
+  sha256: 8e18c8d194030e95641e736f38e052948d7a0975542dea856bcc62ad35468af5
+  terms: each source dataset keeps its own licence (CC BY 3.0 and 4.0 among them); cite Roe et al. 2025, JCAA
+- name: CIMA human, animal and plant tables (Compendium Isotoporum Medii Aevi, 29 May 2021 release), saved by the author past Pandora's bot check
+  url: https://doi.org/10.48493/s9nf-1q80
+  file: out/hand/cima-humans-29.05.2021-csv.csv
+  fetched: 2026-11-24
+  size_kb: 100989
+  rows: 17756
+  sha256: e91647be713f006197857953643e4646b3de8bad26fb2222e25b3a8fef316618
+  terms: Pandora dataset licence; cite Cocozza et al. 2022, Scientific Data. The animal table (cima-animals-29.05.2021-csv.csv, sha256 abc22fa14216f0eb…) holds the fauna baselines
+- name: IsoArcH v3 whole-database export, standard format (explorer Export, no filters), saved by the author
+  url: https://explorer.isoarch.org
+  file: out/hand/isoarch-export-standard.zip
+  fetched: 2026-11-24
+  size_kb: 10425
+  sha256: 900b1ac4f1a32250635379ad87c3f7fb9fe8878edd5dc5e6a755af267b4fd3f5
+  terms: each dataset keeps its own licence, listed in the export's Datasets sheet; the export is dated 2026-11-14 inside
+- name: MAIA animal, human and plant tables (Mediterranean Archive of Isotopic dAta), saved by the author past Pandora's bot check
+  url: https://doi.org/10.48493/55v1-xg54
+  file: out/hand/maia_animal.csv
+  fetched: 2026-11-24
+  size_kb: 9696
+  rows: 12218
+  sha256: f0e277d17425376436865fa94caeb9505aa11239bdb62aa5efdaa96f67bfc4ae
+  terms: Pandora dataset licence; cite Farese et al. 2023, Scientific Data (doi:10.1038/s41597-023-02783-y). Beside it maia_human.csv (11,453 rows, sha256 15c5ff87ef646c10…), maia_plant.csv (2,837 rows, 286e8f3dd60dcb04…), the xlsx copies and maia-dataset_structure.xlsx
+- name: CIMA 30.06.2025 release (animals, humans, plants, bibliography, removed entries), saved by the author from Pandora
+  url: https://doi.org/10.48493/s9nf-1q80
+  file: out/hand/cima-animals-30.06.2025.xlsx
+  fetched: 2026-11-24
+  size_kb: 1648
+  rows: 7168
+  sha256: c9d602ee5aea8142334d3b0af3ffee2ab8dd1eaebb7e3ca560b8a718a95cff54
+  terms: Pandora dataset licence; cite Cocozza et al. 2022, Scientific Data. Used only in herbivore_table_coverage.py's count; the frozen flags stay on the 29.05.2021 release. Humans table cima-humans-30.06.2025.xlsx sha256 1dd6bbe44fb250db…
+- name: Isotòpia animal, human and plant tables (A Stable Isotope Database for Classical Antiquity, 2024 release), saved by the author past Pandora's bot check
+  url: https://doi.org/10.48493/m0m0-b436
+  file: out/hand/isotopia-animals-2024.xlsx
+  fetched: 2026-11-25
+  size_kb: 1719
+  rows: 5345
+  sha256: ad66748c7b80362a8f2b3dce063dbb74b35eb4bc71054daf678d2f652eb2a6aa
+  terms: Pandora dataset licence (CC BY). Used only in herbivore_table_coverage.py's count. Beside it the csv copies, isotopia-humans-2024.xlsx (sha256 dfb0242bf6fde8ef…) and isotopa-plants-2024.xlsx (c020e21f26134dfb…)
+- name: Natural Earth 1:50m land polygons, v5.1.2, the figure's basemap
+  url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_land.geojson
+  file: dl/ne_50m_land.geojson
+  fetched: 2026-11-29
+  size_kb: 1598
+  sha256: e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b
+  terms: public domain
+- name: IntCal20 Northern Hemisphere calibration curve (Reimer et al. 2020)
+  url: https://intcal.org/curves/intcal20.14c
+  file: dl/intcal20.14c
+  fetched: 2026-11-30
+  size_kb: 216
+  rows: 9501
+  sha256: 974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e
+  terms: open; cite Reimer et al. 2020, Radiocarbon 62(4)
