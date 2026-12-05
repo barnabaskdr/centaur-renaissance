@@ -4,7 +4,7 @@ Model studies predict that large offshore wind farms change rain downwind and on
 
 ## Method
 
-Each test's rule was frozen, dated, in the probe record before it ran; each script's docstring names its rule. Post hoc checks are kept apart in `referee_checks.py` and are labelled exploratory in the note.
+Each test's rule was frozen, dated, before it ran; each script's docstring names its rule. Post hoc checks are kept apart in `referee_checks.py` and are labelled exploratory in the note.
 
 | Script | What it gives |
 |---|---|

@@ -4,7 +4,7 @@ Sunquakes, the helioseismic waves some solar flares launch, are catalogued from 
 
 ## Method
 
-Each held-out test's rule was frozen, dated, in the probe record before its windows were fetched; each script's docstring names its rule. Method development and the detector retune ran only on spent development windows, and the post hoc checks are kept apart in `referee_checks.py` and labelled exploratory in the note.
+Each held-out test's rule was frozen, dated, before its windows were fetched; each script's docstring names its rule. Method development and the detector retune ran only on spent development windows, and the post hoc checks are kept apart in `referee_checks.py` and labelled exploratory in the note.
 
 | Script | What it gives |
 |---|---|
@@ -46,7 +46,7 @@ From this folder, with [uv](https://docs.astral.sh/uv/):
 ```sh
 uv sync --frozen
 uv run python -m sunquake_census.method.reproduce_2017_flare
-uv run python -m sunquake_census.heldout.weak_flare_test score data/data/h1/weak_plan.yaml OUT_DIR
+uv run python -m sunquake_census.heldout.weak_flare_test score data/h1/weak_plan.yaml OUT_DIR
 uv run python -m sunquake_census.figures
 ```
 

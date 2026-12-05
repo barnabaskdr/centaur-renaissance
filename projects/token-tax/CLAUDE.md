@@ -24,4 +24,3 @@ Each output records measurement date, model/tokeniser revision SHAs, price date 
 - `PROTOCOL.md` changes only under `## Deviations` once registered.
 - Corpora live in `refdata/sources/` and outputs in `work/`, both gitignored. Step 01's `manifest.sha256` is registered, so never rebuild it with a changed seed, source or selection rule after registration.
 - API keys come only from the environment: `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GEMINI_API_KEY`, `OPENROUTER_API_KEY`. A closed model without its key is recorded as absent.
-- Never `git add -A`, since this repository is public or becomes public.
