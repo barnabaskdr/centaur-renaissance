@@ -1,0 +1,67 @@
+- name: IPUMS USA extract 1, 1880 100% database (us1880e, revised November 2023), person-level CSV of the variables in src/sibling_sex/ipums_extract.py plus IPUMS's preselected ones
+  url: https://api.ipums.org/extracts/1?collection=usa&version=2 (download links behind the account's API key)
+  file: dl/usa_00001.csv.gz
+  fetched: 2026-11-24
+  size_kb: 1477126
+  rows: 50140482
+  sha256: b49c3fd6feccb49e42898e1d7d632cbe765af4013bcb8bdd9e374c0719b2b39c
+  terms: IPUMS full-count terms; research use only, no redistribution of records, only aggregates leave this machine
+- name: IPUMS USA extract 1 basic codebook
+  file: dl/usa_00001.cbk
+  fetched: 2026-11-24
+  size_kb: 20
+  sha256: bfd897e61fc24cc902a83b733a083b894e9f3a1f6147f9afa838acb752a46241
+- name: IPUMS USA extract 2, 1910 100% database (us1910m), person-level CSV of the variables in src/sibling_sex/ipums_extract.py plus IPUMS's preselected ones
+  url: https://api.ipums.org/extracts/2?collection=usa&version=2 (download links behind the account's API key)
+  file: dl/usa_00002.csv.gz
+  fetched: 2026-11-24
+  size_kb: 2716947
+  rows: 92043618
+  sha256: 2bb8104095640c384212d13df36f31e73d7690852915136badc7b47dc9fd1336
+  terms: IPUMS full-count terms; research use only, no redistribution of records, only aggregates leave this machine
+- name: IPUMS USA extract 2 basic codebook
+  file: dl/usa_00002.cbk
+  fetched: 2026-11-24
+  size_kb: 20
+  sha256: 8f23aeaf425ac98711cbbc1988643262f8739d065b7ddf30c49a152fbd08c273
+- name: IPUMS USA extracts 3 and 4, the 1880 (us1880e) and 1910 (us1910m) full counts again with QSEX, QAGE and ENUMDIST
+  url: https://api.ipums.org/extracts/3 and /4?collection=usa&version=2 (download links behind the account's API key)
+  file: dl/usa_00003.csv.gz, dl/usa_00004.csv.gz
+  fetched: 2026-11-24
+  size_kb: 1479240, 2728511
+  sha256: 2bb0769dc0a76a47510ae2b28ebde32b49eee561d0bda0c35dc451fd0a2df658, 8678e1ea044a2e56973df1eae92fb26813794da6770f07aa648add1de4674d02
+  terms: IPUMS full-count terms; research use only, no redistribution of records, only aggregates leave this machine
+- name: IPUMS USA extracts 5, 9, 7 and 8, the 1900 (us1900m), 1920 (us1920c), 1930 (us1930d) and 1940 (us1940b) full counts with QSEX, QAGE and ENUMDIST
+  url: https://api.ipums.org/extracts/<n>?collection=usa&version=2 (download links behind the account's API key)
+  file: dl/usa_00005.csv.gz, dl/usa_00009.csv.gz, dl/usa_00007.csv.gz, dl/usa_00008.csv.gz
+  fetched: 2026-11-24
+  size_kb: 2242405, 3124792, 3623825, 3892760
+  sha256: 075c49890bc9447f4bf118021342e20bb4fd0cc9fbe70cb4b82b6c09a09b9596, 3eb0df3c84bbddc460bdebc8e9308ac131da7096f23a5592f4e7a5642f0d35ec, c73cdaecb65543f4d25f7ec44cfcd314ae337a9d50adb3e4b7a028e2b6bfd9b3, 01e6b7ef4fb8b67a55847d9d91461548efbed9fb11a1934bb48f0cfd7db52e7c
+  terms: IPUMS full-count terms; research use only, no redistribution of records, only aggregates leave this machine
+- name: IPUMS USA extracts 11, 12 and 13, the 1850 (us1850c), 1860 (us1860c) and 1870 (us1870c) full counts with QSEX, QAGE and COUNTYICP
+  url: https://api.ipums.org/extracts/<n>?collection=usa&version=2 (download links behind the account's API key)
+  file: dl/usa_00011.csv.gz, dl/usa_00012.csv.gz, dl/usa_00013.csv.gz
+  fetched: 2026-11-24
+  size_kb: 585501, 803538, 1128771
+  sha256: 9739a60c0f562008e871409677e056283f71965b26045fbd53b373d82bff0e56, f194c0b5ea676bcccf6fe646329088f23772f5210ae5727506882a21b34fc281, 593587a67422b69ffd4af922c6bf5de5073b31f6fcb7d254b852c5c6f19286f9
+  terms: IPUMS full-count terms; research use only, no redistribution of records, only aggregates leave this machine
+- name: IPUMS USA extract 14, the 1900 full count (us1900m) as extract 5 plus the mother's CHBORN and CHSURV
+  url: https://api.ipums.org/extracts/14?collection=usa&version=2 (download link behind the account's API key)
+  file: dl/usa_00014.csv.gz
+  fetched: 2026-11-29
+  size_kb: 2289692
+  sha256: fbb66d61ff2c97a60298a66afc7a28cefe66a0e429ffd5817a0d9cd1ae1a884f
+  terms: IPUMS full-count terms; research use only, no redistribution of records, only aggregates leave this machine
+- name: IPUMS USA basic codebooks of the later extracts (6 and 10 have none on disk)
+  fetched: 2026-11-24 to 2026-11-29
+  sha256:
+    usa_00003.cbk: 9894d679439736bf7bd99a2f55ae3feb1e1d71333e0a6188b25bf7fd8141a358
+    usa_00004.cbk: 2b22f7b278950d12cdebfadddd848d78e988b7b79bed0cf87f67b0caa91921ae
+    usa_00005.cbk: fe96e426d9498098e5f3266df90f3e2603d3ea7342cf1cd84286e3c948aee935
+    usa_00007.cbk: e92309f8dacf844be1102a04e2f8587b68d5399c4a72b9e621fbfaa5eb2ff767
+    usa_00008.cbk: c66d67152f11600fa53f2c29580a982411598273729d4c925935e0c9c5113fd3
+    usa_00009.cbk: 793f3ae35b7263dc679d232a73cc8a2a577ee231392e9d2ea6a2eb1e6803f1bc
+    usa_00011.cbk: f742f61d6a2aa9556017537818bc770feea6d22bbbcdb15cbb0b859286f38f62
+    usa_00012.cbk: a4aa7978dadbbafb512bb64579887ab61b8f5066f93767d4780b335634d58c03
+    usa_00013.cbk: cc7a1c37b1f2153b772c643326d65609c1236fbdd0f3ef6d3c46ebff12dce6c1
+    usa_00014.cbk: 9631b68c4d67a4bd8c19a4e838fc8aadd0e3f376d85cf1450d9ba13848ff8b7c

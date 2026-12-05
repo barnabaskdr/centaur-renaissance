@@ -1,0 +1,90 @@
+- name: Verbunt and van Gent 2012, Ptolemaios star catalogue (VizieR J/A+A/544/A31/ptolema)
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A+A/544/A31/ptolema&-out.max=unlimited&-out.all
+  file: dl/ptolema.tsv
+  fetched: 2026-11-24
+  size_kb: 118
+  sha256: 78bbd30f50bf7dfa438878b2650f93924241b0da7fb12b198cb0c10d658a5a18
+- name: Verbunt and van Gent 2012, Ulugh Beg star catalogue (VizieR J/A+A/544/A31/ulughbeg)
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A+A/544/A31/ulughbeg&-out.max=unlimited&-out.all
+  file: dl/ulughbeg.tsv
+  fetched: 2026-11-24
+  size_kb: 126
+  sha256: 377bbb89a093dc34e4272ebb62ccced3a835da1628cdc43b6e49cce53f140fa1
+- name: Verbunt and van Gent 2010, Tycho Brahe star catalogue, Kepler 1627 emended (VizieR J/A+A/516/A28/Tycho-Brahe)
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A+A/516/A28/Tycho-Brahe&-out.max=unlimited&-out.all
+  file: dl/Tycho-Brahe.tsv
+  fetched: 2026-11-24
+  size_kb: 204
+  sha256: 7132a52a05b27eade8446388dc2c30eedcdf89d70eafe8e47996618d64b9d5ef
+- name: Hipparcos main catalogue HIP, Vmag and B-V columns (VizieR I/239/hip_main)
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I/239/hip_main&-out=HIP&-out=Vmag&-out=B-V&-out.max=unlimited
+  file: dl/hip_bv.tsv
+  fetched: 2026-11-24
+  size_kb: 2303
+  sha256: 6ce172456bdb91c65ca3ef5747310e934ebb494290ad3bfe5bf4b64f7d00503a
+- name: Hevelius 1690 star catalogue, Verbunt and van Gent 2010 (VizieR J/A+A/516/A29, table hevelius)
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A+A/516/A29/hevelius&-out.max=unlimited&-out.all
+  file: dl/hevelius.tsv
+  fetched: 2026-11-24
+  size_kb: 192
+  sha256: d17425f7a4d2c7a4db6cd03698ededd66a0490f8238f779b31755dea72940930
+- name: Wilhelm IV star catalogue, Verbunt and van Gent 2021 (VizieR J/A+A/649/A112, table wilhiv)
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A+A/649/A112/wilhiv&-out.max=unlimited&-out.all
+  file: dl/wilhiv.tsv
+  fetched: 2026-11-24
+  size_kb: 80
+  sha256: a6b8da3316381e83c46813cfdeeb2b529a4020183774f9c6df7ddf45a30c8295
+- name: Hipparcos main catalogue HIP, HvarType, MultFlag and CCDM columns (VizieR I/239/hip_main)
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I/239/hip_main&-out=HIP&-out=HvarType&-out=MultFlag&-out=CCDM&-out.max=unlimited
+  file: dl/hip_flags.tsv
+  fetched: 2026-11-24
+  size_kb: 2112
+  sha256: 82b901b48b5c9b8e9928a31c9833174984cd92e9067a5e609068b3c626633397
+- name: Hafez 2010, Abd al-Rahman al-Sufi and his book of the fixed stars, PhD thesis, James Cook University (Table 31, al-Sufi magnitudes with HR numbers)
+  url: https://researchonline.jcu.edu.au/28854/14/JCU_28854_Hafez_2010_thesis.pdf
+  file: dl/hafez2010.pdf
+  fetched: 2026-11-24
+  size_kb: 13582
+  sha256: 3b08111e90d0b63fb36dc80bc8a77d41c8e0f67c535bba61e0c8ac1f9161ca22
+- name: Gould 1879, Uranometria Argentina (VizieR V/135A catalog.dat, notes.dat, ReadMe; July 2013 fixes)
+  url: https://vizier.cfa.harvard.edu/ftp/cats/5/135A/catalog.dat
+  file: dl/ua_catalog.dat
+  fetched: 2026-11-24
+  rows: 8471
+  sha256: 13ba06c0c10d5ab02c5adcbd0068db748b8ec217bde57544f8623ff91b60cff0
+- name: Hipparcos main catalogue, full fixed-width file (VizieR I/239 hip_main.dat), for the HD column; the asu-tsv database was unreachable
+  url: https://vizier.cfa.harvard.edu/ftp/cats/1/239/hip_main.dat
+  file: dl/hip_main.dat
+  fetched: 2026-11-24
+  size_kb: 52066
+  sha256: 58ceabb104d647160d9437ce6e513a02a036bb4ad9f8879a5a22fd52943616e0
+- name: Yale Bright Star Catalogue HR to HD cross-index (VizieR V/50/catalog), to place al-Sufi's HR numbers on Hipparcos
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V/50/catalog&-out=HR,HD&-out.max=unlimited
+  file: dl/bsc_hr_hd.tsv
+  fetched: 2026-11-30
+  size_kb: 108
+  sha256: 4fa61040dfcd09f01bf369137cd104919b730b57c307ff5b173e9230148a1039
+- name: Pritchard 1885, Uranometria Nova Oxoniensis, Internet Archive word-box OCR (uranometrianovao00prituoft), parsed by src/star_fading/modern/pritchard_ocr_magnitudes.py into dl/pritchard1885.tsv (sha256 79e0d741922418519e8ee000c72f843d95baaa523e7986227c697d0771b73a52)
+  url: https://archive.org/details/uranometrianovao00prituoft
+  file: dl/pritchard1885_hocr.html
+  fetched: 2026-11-25
+  size_kb: 14212
+  sha256: 5d994e68abc8dd964a3ef09f7e1fed31b8282b72b62e880d2b1c77cc2df03c4d
+- name: Baily 1835, An Account of the Revd. John Flamsteed, Internet Archive OCR text (anaccountrevdjo00bailgoog); its magnitude column is garbled, so the Flamsteed magnitudes were read by eye from leaves 505, 512 and 576
+  url: https://archive.org/details/anaccountrevdjo00bailgoog
+  file: dl/baily1835_djvu.txt
+  fetched: 2026-11-24
+  size_kb: 2638
+  sha256: 45cf63cec71a76e59d214dcc996895d4722936f41f98cf03d85ac00e648c2ea3
+- name: Gould 1879, Uranometria Argentina notes (VizieR V/135A notes.dat)
+  url: https://vizier.cfa.harvard.edu/ftp/cats/5/135A/notes.dat
+  file: dl/ua_notes.dat
+  fetched: 2026-11-24
+  size_kb: 214
+  sha256: e1e7d9ab8249a744cdc1da8b8b78487322681929724b5874f127bf5edbb4a981
+- name: Gould 1879, Uranometria Argentina ReadMe (VizieR V/135A ReadMe)
+  url: https://vizier.cfa.harvard.edu/ftp/cats/5/135A/ReadMe
+  file: dl/ua_ReadMe
+  fetched: 2026-11-24
+  size_kb: 15
+  sha256: c12ed54f4d6031dada129d1c9598844209bff8ca8f652c7047290deeb85131bd

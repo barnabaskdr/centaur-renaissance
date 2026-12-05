@@ -1,0 +1,132 @@
+- probe: baby-sex-coin-flip
+  id: 10.1126/sciadv.adu7402
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Wang et al. 2025 find offspring sex in 58,007 US nurses fits a beta-binomial better than a binomial; the abstract gives no dispersion value
+  role: precedent
+- probe: baby-sex-coin-flip
+  id: 10.1111/j.1469-1809.1958.tb01437.x
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Edwards 1958 fits Skellam's beta-binomial to Geissler's Saxon family data; p varies between families with variance about 0.0025
+  role: precedent
+- probe: baby-sex-coin-flip
+  id: 10.1093/humrep/14.12.3120
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Jacobsen, Møller and Mouritsen 1999 find no effect of the preceding siblings' sexes on sex at birth in 815,891 Danish births of 1980-1993
+  role: limit
+- probe: baby-sex-coin-flip
+  id: 10.1098/rspb.2019.2849
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Zietsch et al. 2020 find no genetic contribution to offspring sex ratio in 4.7 million Swedish births
+  role: limit
+- probe: baby-sex-coin-flip
+  id: 10.1007/s10519-026-10266-0
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Harper et al. 2026 find no evidence of a genetic basis to offspring sex ratio variation
+  role: limit
+- probe: baby-sex-coin-flip
+  id: 10.1080/09332480.2001.10542293
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Rodgers and Doughty 2001 ask whether having boys or girls runs in families, in US survey data
+  role: precedent
+- probe: baby-sex-coin-flip
+  id: 10.2307/1884631
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Variation in the probability of a boy by earlier children's sex in US families"
+  role: competitor
+- probe: baby-sex-coin-flip
+  id: 10.1017/S0021932008003106
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Sex ratio at birth rises with earlier boys and falls with earlier girls in DHS histories"
+  role: competitor
+- probe: baby-sex-coin-flip
+  id: 10.1101/031344
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Same-sex sibships commoner than chance in DHS"
+  role: competitor
+- probe: baby-sex-coin-flip
+  id: 2604.09660
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Geissler reanalysis with successive-sibling dependence"
+  role: competitor
+- probe: baby-sex-coin-flip
+  id: 10.1111/j.1471-0528.1997.tb12065.x
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Scottish linked births: no dependence on preceding siblings' sex"
+  role: precedent
+- probe: baby-sex-coin-flip
+  id: 10.1016/0024-3205(84)90670-2
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Older brothers lower the chance of a later boy in US students' families"
+  role: precedent
+- probe: baby-sex-coin-flip
+  id: 10.1111/1467-9876.00103
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Geissler overdispersion grows with family size"
+  role: precedent
+- probe: baby-sex-coin-flip
+  id: 2508.10240
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Mixed-sex stopping preference produces same-sex excess under coin-toss sex"
+  role: limit
+- probe: baby-sex-coin-flip
+  id: 10.1007/s00148-023-00957-x
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Gender preference traced in the same full counts"
+  role: precedent
+- probe: baby-sex-coin-flip
+  id: 10.4054/DemRes.2025.52.10
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Child sex ratios in the full counts carry infant mortality"
+  role: limit
+- probe: baby-sex-coin-flip
+  id: 10.1080/01615440.2025.2485464
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "IPUMS 1900-1930 full-count creation and editing"
+  role: method
+- probe: baby-sex-coin-flip
+  id: 10.1080/01615440.2025.2527129
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "IPUMS 1850-1880 full-count creation"
+  role: method
+- probe: baby-sex-coin-flip
+  id: 10.18128/D010.V16.0
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "IPUMS USA v16"
+  role: method
+- probe: baby-sex-coin-flip
+  id: 10.2307/3001666
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Cochran's Q"
+  role: method
+- probe: baby-sex-coin-flip
+  id: 10.1016/j.cmpb.2006.04.006
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Poisson bootstrap"
+  role: method
+- probe: baby-sex-coin-flip
+  id: 10.18128/D014.V4.0
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Ruggles, S., Nelson, M.A., Sobek, M., Fitch, C.A., Goeken, R., Hacker, J.D., Roberts, E., and Warren, J.R. (2024). IPUMS Ancestry full count data: Version 4.0 [dataset]. Minneapoli"
+  role: data

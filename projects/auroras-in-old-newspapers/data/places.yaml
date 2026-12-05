@@ -1,0 +1,118 @@
+# Town centres for data/sightings.yaml, read from Wikipedia coordinates on 2026-12-01 (wiki: the article title).
+Sepsiszentgyörgy:
+  wiki: Sfântu Gheorghe
+  lat: 45.86
+  lon: 25.79
+Kécske:
+  wiki: Tiszakécske
+  lat: 46.93
+  lon: 20.1
+Hódmezővásárhely:
+  wiki: Hódmezővásárhely
+  lat: 46.43
+  lon: 20.32
+Sárospatak:
+  wiki: Sárospatak
+  lat: 48.32
+  lon: 21.57
+Sátoraljaújhely:
+  wiki: Sátoraljaújhely
+  lat: 48.4
+  lon: 21.67
+Szeged:
+  wiki: Szeged
+  lat: 46.26
+  lon: 20.14
+Siklós:
+  wiki: Siklós
+  lat: 45.85
+  lon: 18.3
+Liptószentmiklós:
+  wiki: Liptovský Mikuláš
+  lat: 49.08
+  lon: 19.6
+Vác:
+  wiki: Vác
+  lat: 47.78
+  lon: 19.13
+Kalocsa:
+  wiki: Kalocsa
+  lat: 46.53
+  lon: 18.99
+Debrecen:
+  wiki: Debrecen
+  lat: 47.53
+  lon: 21.62
+Körmend:
+  wiki: Körmend
+  lat: 47.01
+  lon: 16.61
+Ötömös:
+  wiki: Öttömös
+  lat: 46.28
+  lon: 19.68
+  note: period spelling; modern Öttömös
+Berettyóújfalu:
+  wiki: Berettyóújfalu
+  lat: 47.22
+  lon: 21.55
+Ungvár:
+  wiki: Uzhhorod
+  lat: 48.62
+  lon: 22.3
+Eperjes:
+  wiki: Prešov
+  lat: 49.0
+  lon: 21.24
+Rimaszombat:
+  wiki: Rimavská Sobota
+  lat: 48.38
+  lon: 20.01
+Losonc:
+  wiki: Lučenec
+  lat: 48.33
+  lon: 19.67
+Esztergom:
+  wiki: Esztergom
+  lat: 47.79
+  lon: 18.74
+Léva:
+  wiki: Levice
+  lat: 48.22
+  lon: 18.61
+Kecskemét:
+  wiki: Kecskemét
+  lat: 46.91
+  lon: 19.69
+Pápa:
+  wiki: Pápa
+  lat: 47.32
+  lon: 17.47
+Zsombolya:
+  wiki: Jimbolia
+  lat: 45.79
+  lon: 20.74
+Brassó:
+  wiki: Brașov
+  lat: 45.67
+  lon: 25.62
+Lugos:
+  wiki: Lugoj
+  lat: 45.71
+  lon: 21.93
+Ógyalla:
+  wiki: Hurbanovo
+  lat: 47.88
+  lon: 18.19
+Kolozsvár:
+  wiki: Cluj-Napoca
+  lat: 46.77
+  lon: 23.58
+Sopron:
+  wiki: Sopron
+  lat: 47.68
+  lon: 16.58
+Tolcsva:
+  wiki: Tolcsva
+  lat: 48.28
+  lon: 21.45

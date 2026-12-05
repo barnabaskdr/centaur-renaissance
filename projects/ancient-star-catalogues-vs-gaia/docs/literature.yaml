@@ -1,0 +1,120 @@
+- probe: ancient-star-catalogues-vs-gaia
+  id: arXiv:2606.30748
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: Waisberg and Katz find θ Eridani's discrepancy (ΔV about 2.7) the largest among about 1,000 Almagest stars and read it as a millenary stellar transient seen by Hipparchus, Ptolemy and al-Sufi
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1051/0004-6361:20031730
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Seven old catalogues on one modern scale; per-catalogue sigma, Gaussian and independent errors; no named candidates"
+  role: competitor
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1002/asna.202013803
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Ptolemy, al-Sufi, Tycho fitted on Hipparcos V with colour, extinction and Milky Way terms; Ptolemy and al-Sufi errors correlated"
+  role: competitor
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1017/S1539299600020967
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Almagest supergiants show no secular change"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1038/097341a0
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "1916 debate on Ptolemy's catalogue magnitudes"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1038/097479d0
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "1916 note on the magnitude of theta Eridani"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1177/002182861304400103
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Ptolemy, al-Sufi and Tycho magnitudes corrected for extinction; copying between catalogues"
+  role: method
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1051/0004-6361/201116795
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Machine-readable de Houtman and Halley southern catalogues with HIP ids"
+  role: limit
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1177/002182860303400207
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Dependence between the ancient catalogues"
+  role: limit
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1177/00218286221128289
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Hipparchus's catalogue from palimpsest coordinates"
+  role: limit
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1007/978-1-4612-4468-4
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Ptolemy's catalogue and Hipparchus"
+  role: limit
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1007/978-1-4419-8161-5_7
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Published summary of Hafez's al-Sufi thesis"
+  role: method
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.3724/sp.j.1440-2807.2005.01.04
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Old catalogue magnitudes follow a near-Pogson scale"
+  role: method
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1093/mnras/stac1969
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Historical records trace Betelgeuse and Antares colour change"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1051/aas:2000169
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "VizieR"
+  role: method
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1051/0004-6361/201219596
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: F. Verbunt and R. H. van Gent, \"The Star Catalogues of Ptolemaios and Ulugh Beg,\" *Astronomy & Astrophysics* 544 (2012): A31,"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1051/0004-6361/201014002
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: F. Verbunt and R. H. van Gent, \"Three Editions of the Star Catalogue of Tycho Brahe,\" *Astronomy & Astrophysics* 516 (2010): A28,"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1051/0004-6361/201014003
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: F. Verbunt and R. H. van Gent, \"The Star Catalogue of Hevelius,\" *Astronomy & Astrophysics* 516 (2010): A29,"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1051/0004-6361/202140332
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Frank Verbunt and Andreas Schrimpf, \"The Star Catalogue of Wilhelm IV, Landgraf von Hessen-Kassel,\" *Astronomy & Astrophysics* 649 (2021): A112,"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: "10.26093/cds/vizier"
+  retrieved: 2026-12-01
+  depth: metadata
+  claim: "VizieR catalogue access tool, CDS; the DOI its acknowledgement asks for"
+  role: data

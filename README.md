@@ -8,6 +8,9 @@ Research projects I do with LLM agents. The agents do most of the searching, cod
 <!-- records: generated from records.json by .github/scripts/records.py -->
 | Project | Question | Record |
 |---|---|---|
+| [ancient-star-catalogues-vs-gaia](projects/ancient-star-catalogues-vs-gaia/) | Whether any bright star was seen brighter in the old naked-eye catalogues than its modern magnitude predicts |  |
+| [auroras-in-old-newspapers](projects/auroras-in-old-newspapers/) | How many aurora sites the Hungarian press adds to the catalogue for the largest storms of 1873–1918 |  |
+| [baby-sex-coin-flip](projects/baby-sex-coin-flip/) | Whether a child's sex tracks its older siblings' in nine US full-count censuses, 1850–1940 |  |
 | [dualist-hungary-electoral-violence](projects/dualist-hungary-electoral-violence/) | Where electoral violence was reported at Hungary's 1896 and 1905 elections, district by district, and what it tracked |  |
 | [freshwater-radiocarbon-offsets](projects/freshwater-radiocarbon-offsets/) | Whether bone nitrogen isotopes can flag medieval European radiocarbon dates skewed old by a fish diet |  |
 | [generational-amnesia-weather](projects/generational-amnesia-weather/) | Whether quiet spells of weather made Central Europe's hot summers look hotter in the record, 1500–1854 |  |

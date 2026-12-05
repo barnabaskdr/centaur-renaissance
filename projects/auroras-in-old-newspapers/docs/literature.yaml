@@ -1,0 +1,310 @@
+- probe: hungarian-newspaper-auroras
+  id: 10.1007/s11207-021-01811-7
+  retrieved: 2026-10-19
+  depth: full
+  claim: 78 Transylvanian aurorae 1500-1800 from chronicles, 23 missing from Réthly-Berkes; no newspapers used
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.3390/atmos15080941
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: historical aurora counts should not be used as a solar-activity index
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.3847/1538-4357/acc6cc
+  retrieved: 2026-10-19
+  depth: full
+  claim: 1872 storm compilation used Austrian meteorological journal but newspapers only from India, Australia, Iberia, Azores, Bermuda, USA
+  role: competitor
+- probe: hungarian-newspaper-auroras
+  id: 10.3847/2041-8213/ab6a18
+  retrieved: 2026-10-19
+  depth: full
+  claim: '1903 storm: aurorae not significantly reported in Europe; Hungarian records supplied by Besser'
+  role: competitor
+- probe: hungarian-newspaper-auroras
+  id: 10.3847/1538-4357/aae47c
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: 1859 low-latitude aurora boundary reconstruction by Hayakawa group
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.1038/s41598-026-70388-7
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Petrovay, Magyar, Hayakawa reconstruct 1560-1640 cycles from auroral records (Budapest-Nagoya link)
+  role: competitor
+- probe: hungarian-newspaper-auroras
+  id: 10.1002/asna.20220078
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: auroral oval reconstruction from ground sightings for nine storms 1716-1882
+  role: method
+- probe: hungarian-newspaper-auroras
+  id: 10.5194/angeo-41-355-2023
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: May 1921 Ogyalla magnetogram digitised; oval near European mid-latitude observatories on 15 May morning
+  role: method
+- probe: hungarian-newspaper-auroras
+  id: 10.1111/maps.13469
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: 1888 meteorite death found in Ottoman manuscripts
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.17605/osf.io/39yq6
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Pre-registered held-out 1872 test of a fine-tuned classifier with LLM checkers finding aurora reports in US newspapers (American Stories); code MIT on GitHub
+  role: competitor
+- probe: hungarian-newspaper-auroras
+  id: 10.1093/mnras/staf827
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 223,916 northern-hemisphere auroral records 1650–2024; 1872 February 4 is the most extensive event
+  role: competitor
+- probe: hungarian-newspaper-auroras
+  id: 10.1029/2024sw004286
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Compilation of lowest-latitude discrete aurorae for the 1859, 1872 and 1921 superstorms
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.1029/2026sw005239
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Contemporary records re-date an early telegraph space-weather event from 1841 to 1848
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.5194/hgss-16-13-2025
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 31 aurora articles in one Spanish newspaper, 1923–2017
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.1002/2017sw001795
+  retrieved: 2026-11-13
+  depth: full
+  claim: 'November 1882: in Europe aurorae were seen as far south as Rome (Ommanney 1882)'
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.1093/mnras/sty3196
+  retrieved: 2026-11-13
+  depth: full
+  claim: 'September 1909: aurora table limited to |MLAT| < 40, no European site; Kalocsa used only for sunspot drawings'
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.1029/2018sw002079
+  retrieved: 2026-11-13
+  depth: full
+  claim: 'September 1909 intensity paper: low-latitude aurorae cited from Silverman 1995 and Hayakawa 2019, no European site named'
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.1016/0021-9169(94)e0012-c
+  retrieved: 2026-11-13
+  depth: abstract
+  claim: 'Silverman 1995, low-latitude aurorae of 25 September 1909; text behind a ScienceDirect bot check, not read'
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.1029/2002ja009335
+  retrieved: 2026-11-13
+  depth: full
+  claim: 'Silverman 2003, sporadic auroras: 54 quiet-time low-latitude cases of 1880–1940, all but one from the United States; no European site, so no use for the edge test'
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.1016/0021-9169(94)E0012-C
+  retrieved: 2026-11-16
+  depth: full
+  # Love sent the PDF on request; its Table 1 lists every location, sighting and non-sighting alike.
+  claim: Its lowest European-sector aurora sighting of 25 September 1909 is Bagneres-de-Bigorre at 43.07N, with Pic du Midi clouded out
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.31577/congeo.2024.54.1.2
+  retrieved: 2026-12-01
+  depth: full
+  # Set aside on 2026-10-19 on its title; the full text was read in the paper's citation audit, after the edge test.
+  claim: "Aurora at Ogyalla observatory (47.88N 18.19E) on 9 Sep 1898 and 31 Oct 1903; for 1898 also Prague and Moravian towns, all further north. Konkoly founded Ogyalla; regular geomagnetic readings from June 1893 in Ogyalla mean time; handed to the state 30 Sep 1900"
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.1029/92rg01571
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Visual aurora observations as a long-term proxy compiled over the past 500 years
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.1016/j.asr.2005.12.021
+  retrieved: 2026-12-01
+  depth: title
+  claim: Eyewitness reports of the 1859 storm, cited for its subject only
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.1029/ja077i034p06870
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Defines the 100-year aa index series
+  role: method
+- probe: hungarian-newspaper-auroras
+  id: 10.1029/2019gl086524
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: aa characterises extreme geomagnetic activity over 14 solar cycles
+  role: method
+- probe: hungarian-newspaper-auroras
+  id: 10.1051/swsc/2018038
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Classic aa drifts from station inter-calibration and secular field change; a homogenised aa corrects it
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.1080/08003831.2012.732309
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Viennese press coverage of the aurora around the 1874 and 1883 Austro-Hungarian expeditions
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.1007/s11207-013-0413-6
+  retrieved: 2026-12-01
+  depth: title
+  claim: European aurora events of 1700-1905 mapped in space and time, cited for its subject only
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.5281/zenodo.24188007
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Nightly aurora index from 326,123 US newspaper articles, 1800-1963
+  role: competitor
+- probe: hungarian-newspaper-auroras
+  id: https://www.ngdc.noaa.gov/stp/space-weather/aurora-airglow/aurorae.dat
+  retrieved: 2026-12-01
+  depth: full
+  # Krivsky and Pejml 1988 with Krivsky's 1996 supplement; dates and source codes only, no places.
+  # Readme_aurorae.txt: P = Pejml and Krivsky (Bohemia), S = Seydl 1955, Sc2 = Schroder 1966.
+  claim: Lists 1882-11-17 (P), 1892-02-13/14 (Sc2, S), 1892-08-12 (S) and 1898-09-09/10 (S); ends in 1900
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 'https://real-eod.mtak.hu/14374/'
+  retrieved: 2026-10-19
+  depth: full
+  claim: 'Catalogue entries 162-175 for 1873-1918; entry 166 (1898-09) Fokszabadi, Maramarossziget, Ogyalla, Szepesseg; 169 (1905-11) 17 places'
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 'Seydl 1955, Travaux Inst. Geophys. Acad. Tchecosl. 17'
+  retrieved: 2026-12-01
+  depth: title
+  claim: 'Bohemian, Moravian and Slovak aurora list, known only as cited in Rethly-Berkes and the NGDC readme; not consulted'
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 'Schroder 1966, Gerlands Beitr. Geophys. 75'
+  retrieved: 2026-12-01
+  depth: title
+  claim: 'German aurora catalogue 1882-1956, known only as cited in the NGDC readme; not consulted'
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 'https://spdf.gsfc.nasa.gov/pub/data/aaa_special-purpose-datasets/aaa_historical_aurora/'
+  retrieved: 2026-12-01
+  depth: full
+  claim: "Silverman's catalogue gives place and country without coordinates; lowest European entries per storm in site_catalogue.py"
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 'https://www.ngdc.noaa.gov/stp/space-weather/geomagnetic-data/AASTAR/aastar.lst.v12'
+  retrieved: 2026-10-27
+  depth: full
+  claim: '278 aa* storms began in 1873-1918; ranks 1-40 run from 372 nT (1882-11-16) to 115 nT (1874-10-03)'
+  role: method
+- probe: hungarian-newspaper-auroras
+  id: 'https://adt.arcanum.com/'
+  retrieved: 2026-10-27
+  depth: full
+  claim: 'Full-text Hungarian press; terms bar scripted downloading'
+  role: method
+- probe: hungarian-newspaper-auroras
+  id: '10.1038/s41598-026-70388-7'
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: 'Low-latitude aurora records used to reconstruct solar cycles before and around the Maunder Minimum'
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: '10.17605/osf.io/39yq6'
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: 'Preregistered machine reading of US newspaper aurora reports, February 1872 holdout'
+  role: competitor
+- probe: hungarian-newspaper-auroras
+  id: 10.3847/1538-4357/ac7c74
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: Astropy v5 core package, used for the moon and sun positions in src/press_auroras/analysis/moon_and_aa_at_sightings.py
+  role: method
+- probe: hungarian-newspaper-auroras
+  id: 10.4467/0023589XKHNT.21.019.14180
+  retrieved: 2026-12-02
+  depth: full
+  claim: Austria-Hungary's railways adopted CET from the winter timetable of 1 October 1891, for passengers and station clocks too; before it three railway times, one Budapest's (pp. 67, 75)
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.1177/002182860203300306
+  retrieved: 2026-12-02
+  depth: full
+  claim: Haynald Observatory at Kalocsa founded 1878 by Cardinal Haynald, solar and meteorological observations (full text read in the authors' NOAA copy)
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: https://real-eod.mtak.hu/16270/
+  retrieved: 2026-12-02
+  depth: full
+  claim: provincial papers grew fast from the 1870s; county news came from unpaid local correspondents paid with a free subscription (pp. 36, 56)
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: https://met.hu/en/rolunk/tortenet/
+  retrieved: 2026-12-02
+  depth: full
+  claim: Royal Hungarian Central Institute of Meteorology and Earth Magnetism founded 1870; Időjárás volume 1 is 1897 (volume list page)
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.1029/2017SW001789
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: Low-latitude red aurora of September 1859 placed in Mexico from contemporary reports
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.3724/sp.j.1440-2807.2026.01.10
+  retrieved: 2026-12-02
+  depth: title
+  claim: A JAHH study of Mars in the Australian press, 1875-1899 (title only; Crossref abstract is a mismatched text)
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.1109/MCSE.2007.55
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: Matplotlib, the plotting library that draws Fig. 1
+  role: method
+- probe: hungarian-newspaper-auroras
+  id: 10.1007/BF03325482
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: Reviews early aurora research in Hungary 1768-1910, emphasising Konkoly-Thege's spectroscopic research at Ogyalla
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: 10.25577/9z05-v751
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: EOST's aa index data set, cited as ISGI asks (Mayaud, Menvielle and Chambodut 2023), with ISGI's acknowledgement template 2
+  role: method
+- probe: hungarian-newspaper-auroras
+  id: 10.1002/asna.201713390
+  retrieved: 2026-12-02
+  depth: abstract
+  claim: Keyword searches of digitised historical texts return mostly known or dubious aurorae that refer to other phenomena
+  role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.1016/j.pss.2013.01.005
+  retrieved: 2026-12-02
+  depth: title
+  claim: The Hungarian aurora record 1523-1960 (Rethly-Berkes) analysed for planetary harmonics, i.e. used as a solar-activity series
+  role: precedent
+- probe: hungarian-newspaper-auroras
+  id: https://mek.oszk.hu/03100/03157/
+  retrieved: 2026-12-02
+  depth: full
+  claim: Buzinkay 1993 (Haza es Haladas Alapitvany); Leopold Gyula's lithographed Altalanos Tudosito from 1896 gave Budapest journalists' articles free to provincial papers; county news still came from volunteer correspondents
+  role: limit

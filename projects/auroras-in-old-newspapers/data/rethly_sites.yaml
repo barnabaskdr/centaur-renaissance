@@ -1,0 +1,26 @@
+# Réthly and Berkes (1963) aurora places on the counted storms' nights, entries 164-169 (pp. 99-103), plotted in Fig. 1.
+# Coordinates from Wikipedia on 2026-12-02 (wiki: lang:title); null for a region or an ambiguous name.
+- {storm: 1882-10-01, entry: 164, place: Buda, wiki: "en:Buda", lat: 47.47, lon: 19.05}
+- {storm: 1882-10-01, entry: 164, place: Veszprém, wiki: "hu:Veszprém", lat: 47.1, lon: 17.92}
+- {storm: 1892-08-11, entry: 165, place: Budapest, wiki: "en:Budapest", lat: 47.49, lon: 19.05}
+- {storm: 1898-09-08, entry: 166, place: Fokszabadi, wiki: "hu:Fokszabadi, now Balatonszabadi", lat: 46.89, lon: 18.14}
+- {storm: 1898-09-08, entry: 166, place: Máramarossziget, wiki: "hu:Máramarossziget", lat: 47.93, lon: 23.89}
+- {storm: 1898-09-08, entry: 166, place: Ógyalla, wiki: "hu:Ógyalla", lat: 47.87, lon: 18.19}
+- {storm: 1898-09-08, entry: 166, place: Szepesség, wiki: "a county, not a town", lat: null, lon: null}
+- {storm: 1903-10-30, entry: 168, place: Ógyalla, wiki: "hu:Ógyalla", lat: 47.87, lon: 18.19}
+- {storm: 1905-11-14, entry: 169, place: Bátyok, wiki: "hu:Bátyok", lat: 48.78, lon: 21.43}
+- {storm: 1905-11-14, entry: 169, place: Bodófalva, wiki: "the Krassó-Szörény village has no article; hu:Bodófalva is in Turóc", lat: null, lon: null}
+- {storm: 1905-11-14, entry: 169, place: Csökmő, wiki: "hu:Csökmő", lat: 47.03, lon: 21.3}
+- {storm: 1905-11-14, entry: 169, place: Élesd, wiki: "hu:Élesd", lat: 47.06, lon: 22.4}
+- {storm: 1905-11-14, entry: 169, place: Franzfeld, wiki: "hu:Ferenchalom (German Franzfeld)", lat: 44.97, lon: 20.69}
+- {storm: 1905-11-14, entry: 169, place: Igló, wiki: "hu:Igló", lat: 48.95, lon: 20.57}
+- {storm: 1905-11-14, entry: 169, place: Kassa, wiki: "hu:Kassa", lat: 48.72, lon: 21.25}
+- {storm: 1905-11-14, entry: 169, place: Kolozsvár, wiki: "hu:Kolozsvár", lat: 46.77, lon: 23.59}
+- {storm: 1905-11-14, entry: 169, place: Körmöcbánya, wiki: "hu:Körmöcbánya", lat: 48.7, lon: 18.92}
+- {storm: 1905-11-14, entry: 169, place: Léva, wiki: "hu:Léva", lat: 48.21, lon: 18.61}
+- {storm: 1905-11-14, entry: 169, place: Námesztó, wiki: "hu:Námesztó", lat: 49.41, lon: 19.48}
+- {storm: 1905-11-14, entry: 169, place: Nyírvaja, wiki: "hu:Nyírvaja, redirecting to Vaja", lat: 48.0, lon: 22.17}
+- {storm: 1905-11-14, entry: 169, place: Podhrágy, wiki: "en:Zemianske Podhradie", lat: 48.85, lon: 17.83}
+- {storm: 1905-11-14, entry: 169, place: Pohorella-Vasgyár, wiki: "sk:Pohorelská Maša", lat: 48.85, lon: 20.03}
+- {storm: 1905-11-14, entry: 169, place: Szentandrás, wiki: "ambiguous: several villages of the name", lat: null, lon: null}
+- {storm: 1905-11-14, entry: 169, place: Szelistye, wiki: "en:Săliște (German Großdorf, as the entry gives)", lat: 45.79, lon: 23.89}
