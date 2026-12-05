@@ -1,6 +1,11 @@
 {
   "projects": [
     {
+      "folder": "generational-amnesia-weather",
+      "question": "Whether quiet spells of weather made Central Europe's hot summers look hotter in the record, 1500–1854",
+      "outputs": []
+    },
+    {
       "folder": "offshore-wind-coastal-rain",
       "question": "Whether offshore wind farms change rainfall on the coast beside them",
       "outputs": []

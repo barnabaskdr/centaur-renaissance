@@ -8,6 +8,7 @@ Research projects I do with LLM agents. The agents do most of the searching, cod
 <!-- records: generated from records.json by .github/scripts/records.py -->
 | Project | Question | Record |
 |---|---|---|
+| [generational-amnesia-weather](generational-amnesia-weather/) | Whether quiet spells of weather made Central Europe's hot summers look hotter in the record, 1500–1854 |  |
 | [offshore-wind-coastal-rain](offshore-wind-coastal-rain/) | Whether offshore wind farms change rainfall on the coast beside them |  |
 | [sunquakes-per-flare](sunquakes-per-flare/) | Whether automated detectors can find the sunquakes some solar flares launch |  |
 | [token-tax](token-tax/) | What the same content costs in tokens in each of the 24 EU official languages, at input and output | [![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2F5E9UJ-blue)](https://doi.org/10.17605/OSF.IO/5E9UJ) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24784052-1682d4)](https://doi.org/10.5281/zenodo.24784052) |
