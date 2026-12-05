@@ -3,7 +3,7 @@
 [![ci](https://github.com/barnabaskdr/centaur-renaissance/actions/workflows/ci.yml/badge.svg)](https://github.com/barnabaskdr/centaur-renaissance/actions/workflows/ci.yml)
 [![licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 
-Research projects I do with LLM agents. The agents do most of the searching, coding and running, and I choose the questions, make the judgement calls and sign off every result. A project is added here when its result is ready, and a preregistered one links its registration.
+Research projects I do with LLM agents. The agents do most of the searching, coding and running, and I choose the questions, make the judgement calls and sign off every result. A project is added here when its result is ready. Its Record links the preregistration, where there is one, and the archived release, and stays blank until that release is deposited.
 
 <!-- records: generated from records.json by .github/scripts/records.py -->
 | Project | Question | Record |
@@ -37,18 +37,6 @@ projects/common/     probe_common, small helpers the projects share
 ```
 
 Run every command from inside the project folder, as its README's Reproduce section shows. Large data never enters git, and each project's README says where it is deposited.
-
-## Moved
-
-Projects sat at the repository root until 5 December 2026, the first released ones one level deeper, and the shared helpers were `kit/`. GitHub does not redirect a moved folder, so an older link to `main` maps as follows. The tagged releases keep their original paths.
-
-| Old path | New path |
-|---|---|
-| `<project>/` at the root | `projects/<project>/` |
-| `common/` | [`projects/common/`](projects/common/) |
-| `boreal-forest-rings/boreal-forest-ring-map/` | [`projects/quebec-boreal-forest-ring-map/`](projects/quebec-boreal-forest-ring-map/) |
-| `exoplanet-collision-afterglows/neowise-collisions/` | [`projects/neowise-collision-afterglow-search/`](projects/neowise-collision-afterglow-search/) |
-| `kit/` (package `research_kit`) | [`projects/common/`](projects/common/) (package `probe_common`) |
 
 ## AI use
 
