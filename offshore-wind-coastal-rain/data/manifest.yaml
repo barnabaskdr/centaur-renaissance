@@ -1,0 +1,61 @@
+- name: EMODnet Human Activities offshore wind farm polygons (WFS emodnet:windfarmspoly)
+  url: https://ows.emodnet-humanactivities.eu/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=emodnet:windfarmspoly&outputFormat=application/json
+  file: dl/windfarmspoly.json
+  fetched: 2026-11-24
+  size_kb: 1799
+  sha256: d2930ea435a2cf43e6e69d9fd09e2452b01cae8fe58a2b5183ee72d419eb3383
+- name: EMODnet Human Activities offshore wind farm points (WFS emodnet:windfarms), not used
+  url: https://ows.emodnet-humanactivities.eu/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=emodnet:windfarms&outputFormat=application/json
+  file: dl/windfarms.json
+  fetched: 2026-11-24
+  size_kb: 205
+  sha256: 08a73895fdda7ef447d7a84217c4523b18b3b93733dd7274f4ddee5a9947e87d
+- name: E-OBS v33.0e daily precipitation, ensemble mean, 0.1 degree regular grid
+  url: https://knmi-ecad-assets-prd.s3.amazonaws.com/ensembles/data/Grid_0.1deg_reg_ensemble/rr_ens_mean_0.1deg_reg_v33.0e.nc
+  file: dl/rr_ens_mean_0.1deg_reg_v33.0e.nc
+  version: 33.0e (Last-Modified 2026-05-20)
+  fetched: 2026-11-24
+  size_kb: 3089090
+  sha256: 053ada85a200880debfcea04b21f7e2b44830b29e101ec3579830124aaa8b58b
+- name: E-OBS v33.0e ensemble-mean daily sea-level pressure, 0.1° regular grid
+  url: https://knmi-ecad-assets-prd.s3.amazonaws.com/ensembles/data/Grid_0.1deg_reg_ensemble/pp_ens_mean_0.1deg_reg_v33.0e.nc
+  file: dl/pp_ens_mean_0.1deg_reg_v33.0e.nc
+  version: v33.0e
+  fetched: 2026-11-24
+  size_kb: 2125685
+  sha256: 00fe817ec57bec1d66e7fa40e70096b5aa171fcb6f6754baa260b40494dbf1a1
+- name: EURADCLIM 2.0, OPERA radar 24-hour rainfall accumulation, 2 km, 2013-2022 (KNMI data platform)
+  url: https://api.dataplatform.knmi.nl/open-data/v1/datasets/RAD_OPERA_24H_RAINFALL_ACCUMULATION_EURADCLIM/versions/2.0
+  file: dl/euradclim/YYYYMM.npz (sums ending 00 UTC, cropped, from the 120 monthly zips by range requests)
+  version: "2.0"
+  fetched: 2026-11-25
+  size_kb: 359900000
+  sha256: none; the upstream zips (344 GB in all) are read in part and never stored
+- name: DWD RADOLAN daily radar rain (SF product), German Bight crop, October 2006 to 2024
+  url: https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/radolan/historical/bin
+  file: dl/radolan/sf_YYYY.npz (one reduced crop per year)
+  fetched: 2026-11-30
+  size_kb: 435940
+  sha256: a413503b0f3782e2724a5232a653610c5d7d94c96eb4578ea1510cd0d866e896
+  note: the sha256 is of out/radolan_sha256.txt, which lists each yearly crop's own; the raw archive files are not kept
+- name: KNMI gauge-adjusted 24-hour radar rain climatology (rad_nl25_rac_mfbs_24h v2.0), 2008 onward
+  url: https://api.dataplatform.knmi.nl/open-data/v1/datasets/rad_nl25_rac_mfbs_24h/versions/2.0/files
+  file: dl/knmi/days_YYYY.npz (one reduced crop per year)
+  fetched: 2026-11-30
+  size_kb: 225924
+  sha256: c714261827cbdf2ceefe354d45a4c3e3895cd98996fb1c8e7f986fa293e189d3
+  note: the sha256 is of out/knmi_sha256.txt, which lists each yearly crop's own
+- name: NASA GPM IMERG Final daily rain V07 (GPM_3IMERGDF, CMR C2723754864-GES_DISC), 0.1 degree, 2001-2024
+  url: https://harmony.earthdata.nasa.gov (subset of https://doi.org/10.5067/GPM/IMERGDF/DAY/07)
+  file: dl/imerg/YYYY.npz (one reduced crop per year)
+  fetched: 2026-11-30
+  size_kb: 265536
+  sha256: 3af0da4671e75a0d78278f064b1e7fbec68d65199e8fee87c8c3a37c8202ce5c
+  note: the sha256 is of out/imerg_sha256.txt, which lists each yearly crop's own
+- name: KNMI daily station data (etmgeg) for stations 209, 252, 285, 320 and 321
+  url: https://cdn.knmi.nl/knmi/map/page/klimatologie/gegevens/daggegevens/etmgeg_{stn}.zip
+  file: dl/etmgeg_{stn}.zip
+  fetched: 2026-11-29
+  size_kb: 2012
+  sha256: 74160aa50e31a53b55b3a084ffb6bad8d4377e2f6629e6a650b402b7b004955e
+  note: the sha256 is of out/etmgeg_sha256.txt, which lists each zip's own; the files grow daily, so a refetch differs

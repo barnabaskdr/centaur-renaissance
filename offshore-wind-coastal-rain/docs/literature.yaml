@@ -1,0 +1,96 @@
+- probe: offshore-wind-coastal-rain
+  id: 10.1038/s43247-026-03852-x
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Akhtar et al. 2026, a post-2050 North Sea build-out cuts coastal rain 10–12% and raises it over farm areas in a regional climate model
+  role: precedent
+- probe: offshore-wind-coastal-rain
+  id: 10.1029/2017jd028200
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Cornes et al. 2018, the E-OBS ensemble gridded gauge data set
+  role: method
+- probe: offshore-wind-coastal-rain
+  id: 10.1088/1748-9326/6/4/045101
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Fiedler and Bukovsky 2011, rain change from a giant US wind farm in a regional model
+  role: precedent
+- probe: offshore-wind-coastal-rain
+  id: 10.1007/s10546-021-00652-y
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Fischereit et al. 2022, review of how wind-farm wakes and lifting enter mesoscale models
+  role: method
+- probe: offshore-wind-coastal-rain
+  id: 10.5067/gpm/imergdf/day/07
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Huffman et al. 2023, GPM IMERG Final daily V07 data set
+  role: method
+- probe: offshore-wind-coastal-rain
+  id: 10.5194/essd-15-1441-2023
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Overeem et al. 2023, EURADCLIM gauge-adjusted European radar rain
+  role: method
+- probe: offshore-wind-coastal-rain
+  id: 10.1038/s41598-018-20389-y
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Platis et al. 2018, offshore wind-farm wakes measured tens of kilometres downstream
+  role: precedent
+- probe: offshore-wind-coastal-rain
+  id: 10.1038/s41598-019-57371-1
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Pryor et al. 2020, little regional climate change from a large US wind build-out
+  role: precedent
+- probe: offshore-wind-coastal-rain
+  id: 10.1088/1748-9326/aaea0b
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Siedersleben et al. 2018, aircraft and model evidence of offshore wind-farm wake effects
+  role: precedent
+- probe: offshore-wind-coastal-rain
+  id: 10.1038/ncomms4196
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: Vautard et al. 2014, limited regional climate change from operational and planned European farms
+  role: precedent
+- probe: offshore-wind-coastal-rain
+  id: 10.1088/1742-6596/3224/2/022033
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: Ivanova et al. 2026, 1 km WRF runs over the Southern Bight give more rain over and around arrays, less downstream, near-zero domain mean
+  role: precedent
+- probe: offshore-wind-coastal-rain
+  id: 10.3390/en6020696
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: Hasager et al. 2013, satellite and SCADA observation of one wake-fog case at Horns Rev 1
+  role: precedent
+- probe: offshore-wind-coastal-rain
+  id: 10.3390/en15072603
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: Adkins and Sescu 2022, review of observed and modelled humidity change near wind farms
+  role: precedent
+- probe: offshore-wind-coastal-rain
+  id: 10.1002/qj.3803
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: Hersbach et al. 2020, the ERA5 reanalysis
+  role: method
+- probe: offshore-wind-coastal-rain
+  id: 10.1029/2020gl089188
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: Ghimire and Krajewski 2020, wind-farm clutter propagates into radar rainfall estimates
+  role: limit
+- probe: offshore-wind-coastal-rain
+  id: 10.24381/cds.bd0915c6
+  retrieved: 2026-12-03
+  depth: abstract
+  claim: ERA5 hourly data on pressure levels, Copernicus Climate Data Store; the 850 hPa wind for the sea reruns
+  role: method
