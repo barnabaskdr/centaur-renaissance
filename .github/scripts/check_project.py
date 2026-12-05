@@ -16,6 +16,8 @@ PROJECT_FILES = frozenset(
 )
 PROJECT_DIRS = frozenset({"docs", "data", "src", "steps", "tests"})
 HEADINGS = ("## Method", "## Layout", "## Reproduce", "## Data and licence", "## AI use", "## Citation")
+# records.py fills the Record section between these markers from records.json.
+RECORD = "<!-- records: generated from records.json by .github/scripts/records.py -->"
 # Loaded by path: `python3 -I` leaves this folder off sys.path.
 _SPEC = importlib.util.spec_from_file_location("code_rules", Path(__file__).with_name("code_rules.py"))
 if _SPEC is None or _SPEC.loader is None:
@@ -69,12 +71,13 @@ def layout_problems(files: list[PurePosixPath]) -> list[str]:
 
 
 def readme_problems(*, project: PurePosixPath, readme: PurePosixPath, names: set[str]) -> list[str]:
-    """Return the README's missing required headings."""
+    """Return the README's missing required headings and Record block."""
     if "README.md" not in names:
         return []
     text = open(readme, encoding="utf-8").read()
     present = {line.strip() for line in text.splitlines() if line.startswith("## ")}
-    return [f"{project}/README.md: no `{h}` section" for h in HEADINGS if h not in present]
+    missing = [f"{project}/README.md: no `{h}` section" for h in HEADINGS if h not in present]
+    return missing + ([] if RECORD in text else [f"{project}/README.md: no Record block opened by {RECORD}"])
 
 
 def main() -> int:

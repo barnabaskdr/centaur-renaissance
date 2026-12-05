@@ -1,6 +1,11 @@
 {
   "projects": [
     {
+      "folder": "offshore-wind-coastal-rain",
+      "question": "Whether offshore wind farms change rainfall on the coast beside them",
+      "outputs": []
+    },
+    {
       "folder": "token-tax",
       "question": "What the same content costs in tokens in each of the 24 EU official languages, at input and output",
       "outputs": [

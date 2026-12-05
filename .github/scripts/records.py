@@ -48,6 +48,8 @@ def table(projects: list[dict]) -> str:
 
 def record(project: dict) -> str:
     """Return a project README's Record section: every public output, oldest first, and the latest code version."""
+    if not project["outputs"]:
+        return "## Record\n\nThe Zenodo deposit of this release is to follow."
     rows = ["## Record", "", "| Output | Version | Public since | Link |", "|---|---|---|---|"]
     for o in project["outputs"]:
         rows.append(f"| {KIND[o['kind']]} | {o.get('version', '')} | {o['date']} | [{_label(o['url'])}]({o['url']}) |")

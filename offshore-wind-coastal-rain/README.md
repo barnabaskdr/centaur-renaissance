@@ -49,6 +49,12 @@ uv run --group plots python -m offshore_wind_rain.figures
 
 The fetch needs a KNMI Data Platform key (`KNMI_KEY`), a NASA Earthdata token (`EARTHDATA_BEARER_TOKEN`) and a Copernicus CDS token; each script's docstring gives its usage. EMODnet and the KNMI station files are live services, so a fresh fetch can differ from the logged one.
 
+<!-- records: generated from records.json by .github/scripts/records.py -->
+## Record
+
+The Zenodo deposit of this release is to follow.
+<!-- /records -->
+
 ## Citation
 
 Kádár, B. (2026). *Code, frozen rules and logs for: No sea rain change detected beside eight offshore wind farms* (1.0.0). Zenodo. DOI to follow.

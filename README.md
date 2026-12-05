@@ -8,6 +8,7 @@ Research projects I do with LLM agents. The agents do most of the searching, cod
 <!-- records: generated from records.json by .github/scripts/records.py -->
 | Project | Question | Record |
 |---|---|---|
+| [offshore-wind-coastal-rain](offshore-wind-coastal-rain/) | Whether offshore wind farms change rainfall on the coast beside them |  |
 | [token-tax](token-tax/) | What the same content costs in tokens in each of the 24 EU official languages, at input and output | [![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2F5E9UJ-blue)](https://doi.org/10.17605/OSF.IO/5E9UJ) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24784052-1682d4)](https://doi.org/10.5281/zenodo.24784052) |
 | [neowise-collision-afterglow-search](neowise-collision-afterglow-search/) | Whether planetary collisions show as lasting infrared brightenings of Sun-like stars in NEOWISE | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24780128-1682d4)](https://doi.org/10.5281/zenodo.24780128) |
 | [quebec-boreal-forest-ring-map](quebec-boreal-forest-ring-map/) | Where Quebec's boreal forest rings sit, what ground lies under them and whether detectors can find them | [![OSF](https://img.shields.io/badge/OSF-osf.io%2Fywrp3-blue)](https://osf.io/ywrp3) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24842059-1682d4)](https://doi.org/10.5281/zenodo.24842059) |
