@@ -1,0 +1,129 @@
+- name: CODE global ionosphere maps, daily IONEX, 1997-11-01 to 2022-12-31
+  url: ftp://gssc.esa.int/gnss/products/ionex/ (codg, then corg); https://download.aiub.unibe.ch/CODE/ (CODG, 213 days of 1997-98 and one of 2020)
+  fetched: 2026-11-06
+  files: 9192
+  size_kb: 1885516
+  sha256: c67842b2f5a3016b495b83f275a13741fd2f60b8bfd6d8ea88353f91d1fcaa03
+  note: the sha256 is of out/gim_sha256.txt, which lists every file's own sha256; out/gim_fetch.tsv gives each day's source
+- name: GFZ Kp, ap, Ap, SN and F10.7 since 1932
+  url: https://kp.gfz.de/app/files/Kp_ap_Ap_SN_F107_since_1932.txt
+  fetched: 2026-11-06
+  size_kb: 5383
+  sha256: af01278a905944bc55a9ea4dbd00942566b56a8e9e7361e2a55808268e7bced8
+  note: lines for 1997-2022 are identical to the discovery run's copy in refdata/ionosphere-precursor-test/data/kp.txt
+- name: USGS ComCat M7+ earthquakes, 1997-09-01 to 2023-02-01, depth unrestricted
+  url: https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=1997-09-01&endtime=2023-02-01&minmagnitude=7&eventtype=earthquake&orderby=time-asc
+  fetched: 2026-11-06
+  size_kb: 65
+  sha256: e4e2d2df3cc3bbd8573ff58c54a53881c69c1eb5c1dc1c71b850286774f77f5b
+  note: the months outside 1998-2022 only feed the control rule's near list; those events are never scored
+- name: USUD GNSS daily RINEX 3 (30 s) with CODE final orbits and hourly maps, 2022-11-15 to 2024-12-31
+  url: https://igs.bkg.bund.de/root_ftp/IGS/obs/ (USUD00JPN); https://download.aiub.unibe.ch/CODE/ (COD0OPSFIN 05M_ORB.SP3, 01H_GIM.INX)
+  fetched: 2026-11-15
+  files: 2308
+  size_kb: 3459832
+  sha256: 4ced5b9b6435453aa97ce873e187f48e5900477d0f3106b0030fe52ed772758b
+  note: the sha256 is of out/i_usud_sha256.txt, which lists every file's own; 2 RINEX days (2023 days 146-147) and CODE finals before 2022-11-27 return 404
+- name: GFZ Kp, ap, Ap, SN and F10.7 since 1932, refetched for 2023-2024
+  url: https://kp.gfz.de/app/files/Kp_ap_Ap_SN_F107_since_1932.txt
+  fetched: 2026-11-15
+  size_kb: 5576
+  sha256: 7a708135c1ef8ecf6129e1f506dc94852e9971777f654d28961323aad51af4a2
+- name: Kyoto WDC provisional hourly Dst, 2022-11 to 2024-12
+  url: https://wdc.kugi.kyoto-u.ac.jp/dst_provisional/YYYYMM/dstYYMM.for.request
+  fetched: 2026-11-15
+  files: 26
+  size_kb: 104
+  sha256: dbfb60fc13b64fe5b2e3ae30bbd82893453ae328567d62dc8527214080a5b122
+  note: the sha256 is of the 26 monthly files concatenated in name order
+- name: MERS GNSS daily RINEX 3 (30 s) with CODE final orbits and hourly maps, 2022-11-27 to 2023-12-31
+  url: https://igs.bkg.bund.de/root_ftp/IGS/obs/ (MERS00TUR); https://download.aiub.unibe.ch/CODE/ (COD0OPSFIN 05M_ORB.SP3, 01H_GIM.INX)
+  fetched: 2026-11-15
+  files: 1200
+  size_kb: 1007288
+  sha256: e5d54e79a1975980aef3d6975f02947542666f765120f8f4ca6dce0aba54347c
+  note: the sha256 is of out/i_mers_sha256.txt, which lists every file's own
+- name: JOG2 GNSS daily RINEX 3 (30 s) with CODE final orbits and hourly maps, 2022-11-27 to 2023-10-31
+  url: https://igs.bkg.bund.de/root_ftp/IGS/obs/ (JOG200IDN); https://download.aiub.unibe.ch/CODE/ (COD0OPSFIN 05M_ORB.SP3, 01H_GIM.INX)
+  fetched: 2026-11-15
+  files: 1017
+  size_kb: 1290128
+  sha256: de3ad5a41b34cbdf8509d0020c64f87dab9eaadb00141080369a979bb0830ec8
+  note: the sha256 is of out/j_jog2_sha256.txt, which lists every file's own
+- name: TWTF GNSS daily RINEX 3 (30 s) with CODE final orbits and hourly maps, 2023-10-01 to 2024-10-31
+  url: https://igs.bkg.bund.de/root_ftp/IGS/obs/ (TWTF00TWN); https://download.aiub.unibe.ch/CODE/ (COD0OPSFIN 05M_ORB.SP3, 01H_GIM.INX)
+  fetched: 2026-11-15
+  files: 1187
+  size_kb: 1187708
+  sha256: 92193c4d7d1c15176dea897b81df67a4c607c9fba4d8907c0464a4bc2df3fad7
+  note: the sha256 is of out/j_twtf_sha256.txt, which lists every file's own
+- name: AIRA GNSS daily RINEX 3 (30 s) with CODE final orbits and hourly maps, 2024-01-15 to 2024-12-31
+  url: https://igs.bkg.bund.de/root_ftp/IGS/obs/ (AIRA00JPN); https://download.aiub.unibe.ch/CODE/ (COD0OPSFIN 05M_ORB.SP3, 01H_GIM.INX)
+  fetched: 2026-11-15
+  files: 1056
+  size_kb: 1034852
+  sha256: 7bb5d69a2454b5f5d4b79816b827c1a0bd1fedad7f09bdd071aebc1b903af38d
+  note: the sha256 is of out/j_aira_sha256.txt, which lists every file's own
+- name: MSSA GNSS daily RINEX 3 (30 s) with CODE final orbits and hourly maps, 2023-07-01 to 2024-06-30
+  url: https://igs.bkg.bund.de/root_ftp/IGS/obs/ (MSSA00JPN); https://download.aiub.unibe.ch/CODE/ (COD0OPSFIN 05M_ORB.SP3, 01H_GIM.INX)
+  fetched: 2026-11-15
+  files: 1092
+  size_kb: 1090232
+  sha256: 46f88e3772b9efbf1d493e9ec431fc50b286a883f6d44e7443e2b52594d51598
+  note: the sha256 is of out/j_mssa_sha256.txt, which lists every file's own
+- name: Feng et al. 2025, Hualien 2024 ionospheric anomalies (full-text PDF, gold open access)
+  url: https://doi.org/10.1080/19475705.2025.2565410
+  fetched: 2026-11-20
+  files: 1
+  size_kb: 10978
+  sha256: c282d3718e5ead889e465569ea77df786e58c9ab8b2718a1253a4e43cc8b730e
+  note: downloaded by the author in a browser, since Taylor & Francis returns 403 to scripts; kept in results/
+- name: UPC UQRG 15-minute global ionospheric maps, 2006-07-01 to 2022-12-31
+  url: ftp://gssc.esa.int/gnss/products/ionex/ (uqrg); https://chapman.upc.es/tomion/rapid/ (746 days GSSC lacks)
+  fetched: 2026-11-20
+  files: 6024
+  size_kb: 1362680
+  sha256: 18263f08653c22c839f45e0e376b468e4e139329551d4036dda5473321c643ef
+  note: the sha256 is of out/l_uqrg_sha256.txt, which lists every staged file's own; per-day sources in out/l_uqrg_fetch.tsv and out/l_uqrg_fill.tsv
+- name: Noto-window GNSS daily RINEX 3 for CCJ2, CHOF, GMSD, ISHI, MCIL, MIZU, STK2, TSK2 and TSKB
+  url: https://igs.bkg.bund.de/root_ftp/IGS/obs/
+  fetched: 2026-11-15
+  files: 6954
+  size_kb: 1430672
+  sha256: e5b7a7a7d8fc40c37d4660c9e24660e123991f88e6f95700291c4f9ba500c652
+  note: the sha256 is of out/k_spatial_sha256.txt, which lists every file's own; CCJ2 was refetched 2026-12-01 with CODE's orbits and maps, and its spatial_test.py series reproduces out/spatial/ccj2.npz exactly
+- name: ERA5 surface latent heat flux, hourly point time series at each epicentre, 1997-2022, reduced to UTC daily means
+  url: https://cds.climate.copernicus.eu/ (reanalysis-era5-single-levels-timeseries)
+  fetched: 2026-11-20
+  files: 1
+  size_kb: 59518
+  sha256: 8e1b6de5947622e9acc8b77e1ee3208be11d9417f236757b61cb06cf8be2bdae
+  note: data/era5_slhf_daily.jsonl, one row per epicentre; CC BY 4.0 under the Copernicus licence
+- name: GFZ Hp30 and ap30 geomagnetic indices, complete series (Hpo V. 3.0)
+  url: https://doi.org/10.5880/Hpo.0003
+  fetched: 2026-11-20
+  files: 1
+  size_kb: 43028
+  sha256: 11fdea997c57dad91a18a4093f56a5b0a2b3cc9168a194106ee16038fab10fa9
+  note: data/hp30.txt; CC BY 4.0
+- name: USGS ComCat M7+ earthquakes, 2023-01-01 to 2025-12-31, depth unrestricted
+  url: https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv
+  fetched: 2026-11-11
+  files: 1
+  size_kb: 9
+  sha256: 40538a57267d39e4abf8b253167a6ae913fc81b14790bd0035cb6f4a81f3e85a
+  note: data/usgs_m7_2023_2025.csv, read by adaboost_placebo.py
+- name: NOAA PSL interpolated daily OLR
+  url: https://downloads.psl.noaa.gov/Datasets/interp_OLR/olr.day.mean.nc
+  fetched: 2026-12-01
+  files: 1
+  size_kb: 340822
+  sha256: 2e092498dde2d71d9130ded1496a2a82db83474607f64bb434fa51915a95a024
+  note: data/olr.day.mean.nc, read by dtsf_agreement_rule.py; refetched 2026-12-01 (server copy last modified 2025-03-14) and dtsf_agreement_rule.py's deciding log reproduces unchanged
+- name: OMNI2 hourly solar wind and Dst, yearly files
+  url: https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/
+  fetched: 2026-12-01
+  files: 28
+  size_kb: 79656
+  sha256: c8f5858976b492664a68c4ec22061bc63c33f27a7601e75a87b3275865e95a22
+  note: data/omni/omni2_{y}.dat for 1998-2025, read by dst_ae_filters.py, mexico_rule.py, dtsf_agreement_rule.py and dtsf_frequency_step.py; the sha256 is of out/omni_sha256.txt, which lists every file's own; refetched 2026-12-01 and all four logs reproduce unchanged

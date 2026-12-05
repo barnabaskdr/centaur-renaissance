@@ -1,0 +1,378 @@
+- probe: ionosphere-earthquake-warning
+  id: 10.1029/2011gl047908
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Heki 2011, total electron content rise before the Tohoku earthquake
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.1002/jgra.50118
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: The reply attributing the precursor to the choice of reference curve
+  role: limit
+- probe: ionosphere-earthquake-warning
+  id: "10.1186/s40623-026-02446-3"
+  retrieved: 2026-10-20
+  depth: full
+  claim: "Koyama and Kaneko 2026: apparent pre-quake TEC signals match travelling disturbances; similar patterns on about 23% of quiet days"
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: "10.1029/2020JA028733"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "Eisenbeis and Occhipinti 2021: the pre-seismic TEC enhancement is an artefact"
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: "10.1029/2021JA030151"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "Ikuta and Oba 2022: credibility test of TEC-based earthquake predictions"
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: "2401.01773"
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: "Cullen et al.: no consistent global TEC anomaly over 2000 to 2020; regional anomalies hours before quakes"
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: 10.2205/2026es001127
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 'Bondur et al. 2026: TEC decrease over months before the 2025 Mw 8.8 Kamchatka quake; an uncontrolled case study'
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.3390/rs15215175
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Sliding-IQR rule on CODE GIM flags TEC anomalies 16, 10, 2 and 1 days before Kahramanmaraş 2023
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.1080/19475705.2025.2565410
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 27-day IQR background flags >20 TECU increases 12 and 4 days before Hualien 2024
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.3390/atmos15121492
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Negative anomalies >5 TECU 22-23 days before Noto 2024 at USUD
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.1088/1402-4896/ae5eb0
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: IQR, difference and band-pass methods on GIM all report pre-seismic disturbances for Aksu and Noto 2024
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.5194/egusphere-2026-2310
+  retrieved: 2026-10-20
+  depth: full
+  claim: 'DTSF criterion: anomaly beyond ±1.4σ of a 15-day rolling baseline; positive TEC anomalies through January before the 6 Feb 2023 Turkey doublet'
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.3390/atmos15080887
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 27-day sliding IQR on Japan Mw6.5+ 2011-22 links TEC anomaly amplitude to magnitude, without random controls
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.3390/rs18101450
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Mainland China Ms6+ 2012-22 statistics of anomaly frequency, without random controls
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.3390/geosciences13050150
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Tens of thousands of rule settings tuned on about 20 years of Italian TEC; the parameter freedom an audit must fix in advance
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.3390/geomatics6040074
+  retrieved: 2026-12-01
+  depth: full
+  claim: "Supplementary S2 matrix of 56 AI-TEC studies: 0 report Molchan or probability gain, 10 use non-event control periods (2 partial), 4 report false alarms (9 partial), 21 a holdout or cross-validation (14 partial)"
+  role: limit
+- probe: ionosphere-earthquake-warning
+  id: 10.3389/fspas.2026.1791135
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 'Myanmar 2025: 1.5×IQR with control days found dTEC within limits before the quake'
+  role: limit
+- probe: ionosphere-earthquake-warning
+  id: 10.21205/deufmd.2026288314
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Station FFT analysis reports anomalies 2-3 days before Kahramanmaraş 2023
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.17482/uumfd.1660580
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: DROT rises 48-72 h before Kahramanmaraş 2023 at 15 stations
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.5800/gt-2025-16-4-0837
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: TEC changes before Kamchatka 2016 and 2024 M7 quakes correlated with crustal resistivity
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.3390/rs17244032
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: 47.2% of 41 Mw5.5+ quakes had detectable TEC anomalies, without random controls
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.17605/osf.io/h5md2
+  retrieved: 2026-11-19
+  depth: abstract
+  claim: 'OSF registration, 2026-11-10: a pseudo-prospective CSEP-Japan test of whether a TEC predictor adds information gain over a seismicity benchmark, 2016-2023; no result yet'
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: 10.21203/rs.3.rs-11373711/v1
+  retrieved: 2026-11-19
+  depth: abstract
+  claim: 'Hayakawa et al. preprint: atmospheric chemical potential and VLF anomalies 5-6 days before the 28 July 2026 Kumamoto Mj 7.1 quake; a case study without random controls'
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.3390/atmos17080750
+  retrieved: 2026-11-20
+  depth: full
+  claim: 'Li et al. 2026: CODE GIM TEC over the Mexico 2022 epicentre, 27-day sliding median +-1.5 IQR at the same hour; a TEC anomaly on day -10 while SSN, F10.7, Dst and Hp30 show none is called seismic; no random-date controls'
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.1016/j.jastp.2026.106978
+  retrieved: 2026-11-20
+  depth: abstract
+  claim: 'Song, Hattori, Liu et al. 2026: pre-earthquake ionospheric anomalies on 20-21 July 2025 within 1000 km (near field) and 3000 km (far field) of the Kamchatka M8.8 epicentre, after excluding geomagnetic and solar activity; a case study'
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: "10.5194/angeo-22-1585-2004"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Liu et al. 2004: GPS TEC anomalies before Taiwan earthquakes, the origin of the median-and-IQR rule"
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: "10.1029/2005ja011333"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Liu et al. 2006: statistical study of pre-earthquake TEC anomalies over Taiwan quakes"
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: "10.1029/2006jb004447"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Dautermann et al. 2007: no consistent TEC precursor before southern California earthquakes 2003-2004"
+  role: limit
+- probe: ionosphere-earthquake-warning
+  id: "10.1029/2010ja015781"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Le, Liu & Liu 2011: statistical analysis of TEC anomalies before 736 M6.0+ earthquakes 2002-2010"
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: "10.1002/2014ja020822"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Masci et al. 2015: the 40-minute Tohoku TEC precursor is an artefact of the reference curve"
+  role: limit
+- probe: ionosphere-earthquake-warning
+  id: "10.1016/0040-1951(91)90336-q"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Molchan 1991: error diagram of miss rate against alarm fraction for judging prediction strategies"
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.1002/2016JA023652
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Global GIM-TEC test on the 2.5x5 grid cell of 1,279 declustered M6+ quakes 2000-2014 found no significant pre-quake change."
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: 10.1029/2020JA027899
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Applied to all visible satellites, the Heki-Enomoto AIC enhancement is frequent enough to explain all reported pre-quake enhancements by chance."
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: arXiv:2401.01773
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "No consistent global TEC anomaly in the 24 h before earthquakes 2000-2020; regional anomalies in Japan and South America."
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: 10.1080/19475705.2026.2649447
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Reports positive and negative GIM-TEC anomalies 3 and 7 days before 2,707 M6+ earthquakes."
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: 10.1007/s10712-023-09807-7
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "GIM TEC increases frequently on days 14-6 before earthquakes in the Iran-Iraq area statistical analysis."
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: 10.1016/j.jog.2020.101721
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Global analysis of TEC anomalies for Mw6+ earthquakes 2000-2019 by magnitude."
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.1002/jgra.50578
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Defends the Tohoku pre-seismic TEC enhancement against artefact critiques."
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.1002/2015JA021353
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "AIC break detection without reference curves finds enhancements 25-80 min before eight Mw8.2-9.2 quakes."
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.5194/nhess-17-1461-2017
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "The reported DTEC hump before L'Aquila 2009 is explained by ordinary diurnal variation."
+  role: limit
+- probe: ionosphere-earthquake-warning
+  id: 10.1111/j.1365-246X.2007.03676.x
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Testing framework for alarm-based earthquake predictions on the Molchan diagram."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.1080/19475705.2026.2717817
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Microwave radiation enhancement claimed before the 2025 Myanmar M7.7 earthquake."
+  role: precedent
+- probe: ionosphere-earthquake-warning
+  id: 10.5066/F7MS3QZH
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "USGS ANSS ComCat dataset DOI."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.1029/2020SW002641
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Kp index definition."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.5880/Kp.0001
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Kp dataset DOI at GFZ."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.1002/swe.20064
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "F10.7 solar radio flux reference."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.17593/14515-74000
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Dst index dataset DOI, WDC Kyoto."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.1007/s00190-008-0266-1
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "IGS VTEC maps including UPC product."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.1007/978-3-319-42928-1_33
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "International GNSS Service reference."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.1002/qj.3803
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "ERA5 reanalysis reference."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.24381/1cf1ad76
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "ERA5 single-level time-series dataset DOI."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.1006/jcss.1997.1504
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "AdaBoost reference."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.1029/2007RS003785
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "IONOLAB single-station receiver bias estimation."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.1080/01621459.1927.10502953
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Wilson score interval."
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: 10.1016/j.asr.2026.11.027
+  retrieved: 2026-12-02
+  depth: full
+  claim: "One generic rule (Tukey fences Q1 − 1.5 IQR / Q3 + 1.5 IQR over the same 15-min epoch of the 15 preceding days, JPL GIM 1°×15 min, 31×31 bins of ±15°, a run of ≥ 8 epochs, Dst > −30 nT, Kp < 3, F10.7 < 100 sfu) on 8,028 declustered Mw ≥ 5.0 quakes of 2013-2022 with |lat| ≤ 70°, window ±1 day: anomaly in the day before 35.66% (Table 1) against 35.54/35.21/36.24% for three shuffled-time catalogues (Table 5); the abstract's 47.15% vs 46.70% counts either side of the quake; no formal test; no published rule rerun"
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: 10.1038/s44304-026-00281-w
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Chen, C. H., Sun, Y. Y., Yisimayili, A., Zhang, X., Gao, Y., Hu, J., et al. (2026). Seismo-ripples. *npj Natural Hazards"
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: 10.48550/arXiv.2401.01773
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Cullen, L., Smith, A. W., Galib, A. H., Varshney, D., Brown, E. J. E., Chi, P. J., et al. (2024). A global analysis of pre-earthquake ionospheric anomalies. arXiv:2401.01773"
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: 10.7892/boris.75876.4
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Dach, R., Schaer, S., Arnold, D., Kalarus, M. S., Prange, L., & Stebler, P. (2024). CODE final product series for the IGS [Dataset]. University of Bern"
+  role: data
+- probe: ionosphere-earthquake-warning
+  id: 10.1007/s12145-026-02109-7
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Karatay, S., Mantaroglu, Z., & Serbetli, E. N. (2026b). AdaBoost-powered multi-class classification of pre-earthquake ionospheric anomalies using GNSS network in Türkiye: A compari"
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: 10.3390/rs18152574
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Nayak, K., & Colonna, R. (2026). Spatial correspondence between seismic b-value stress localization and pre-earthquake GNSS-TEC anomalies in southern California and northern Baja C"
+  role: competitor
+- probe: ionosphere-earthquake-warning
+  id: "10.1002/(SICI)1097-0258(19980430)17:8<873::AID-SIM779>3.0.CO;2-I"
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Newcombe, R. G. (1998). Interval estimation for the difference between independent proportions: Comparison of eleven methods. *Statistics in Medicine*, 17(8), 873–890"
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: "10.1029/2004JA010649"
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: "OMNI's hourly solar-wind and index set, cited as OMNIWeb's requested reference for the OMNI2 Dst behind the Li et al. rule and the Dst and AE filters"
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: "10.5880/Hpo.0003"
+  retrieved: 2026-12-01
+  depth: abstract
+  claim: "GFZ's Hpo dataset (V3.0), source of the half-hourly Hp30 index the Li et al. rule screens on, CC BY 4.0"
+  role: method

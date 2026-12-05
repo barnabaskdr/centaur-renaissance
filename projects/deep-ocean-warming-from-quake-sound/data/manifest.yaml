@@ -1,0 +1,103 @@
+- name: Roemmich–Gilson Argo climatology, 2004–2018 mean and monthly temperature anomalies from 2019
+  url: https://sio-argo.ucsd.edu/pub/www-argo/RG/
+  file: argo/
+  fetched: 2026-11-18, re-fetched 2026-11-29 for the record check
+  terms: free use; acknowledge the International Argo Program and GOOS (https://argo.ucsd.edu/data/acknowledging-argo/)
+  files:
+    RG_ArgoClim_201901_2019.nc: {sha256: f38ab0f5af3c93196cc1c2794c61da2930cf892b2c9ee02636245410664753f8, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_201902_2019.nc: {sha256: 1c270fc980b74b6e702f3abf25a461e84de05d25df3377b84a95b7b5eb0fd2fc, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_201903_2019.nc: {sha256: 3389f4827a1cc1419a82649e8d5d4d42445c184e56bd09a3b8a83069046adfcd, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_201904_2019.nc: {sha256: e619aa1a0fdd33ae2a635af31156e083e40a3f9b2a842d5521f62235a9bb4398, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_201905_2019.nc: {sha256: 3fda52a6ddc4668710615039375662d56e33cd6ce5448d7769437b2526e56c6c, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_201906_2019.nc: {sha256: 5c273c8fa7f5ee16012e735dab4fb130ffe209ad36e46d221dec1a098a282188, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_201907_2019.nc: {sha256: 559ac9a657e81b7e2376088d30f0d9d27336cdb2123df6d98eeace779b698611, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_201908_2019.nc: {sha256: dfa4d62400c64ade8b2982c6caffaa8c7e4b337472507c6f3535f2dee42726cc, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_201909_2019.nc: {sha256: f3df8f4d43bca19c26ef6442cb59592319f7a8ca3f0e52a9d4dbb6f3939dc23f, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_201910_2019.nc: {sha256: 817cc32ea66924ddc2080f61ed553809aa6dec8d4995469f99abf535c8a3c713, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_201911_2019.nc: {sha256: c544d49e756e01f5f893e1c69e904daff10c4df6eb7591c7c8b9b02041eea1f2, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_201912_2019.nc: {sha256: 3a52cd58b5c9f65136daaa0ab31060047de9d83b1adbc7966fdb1c775c318208, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202001_2019.nc: {sha256: eccd12773de2e507872e5f2a473f69ba03ad73dca8f87813d0b08b8c8c39742d, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202002_2019.nc: {sha256: 26dd5c91b2521c92f37fe0d0498498c296f770acc0ab0da8be33fcb1975beb04, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202003_2019.nc: {sha256: bf7765c9013e5af47a486dabfb3337505fb4355f065c99f9376d926565d4ef1c, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202004_2019.nc: {sha256: ae162d5b92fa95aef08dd4d287584af257103b0193bf3ad6a6a1aed6c215ff4f, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202005_2019.nc: {sha256: 75986d2de190082abc38cb35a3720ea699d1063e143fdbb8c5cd9aefac6b44c7, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202006_2019.nc: {sha256: 4f4d9fed29b68dcc0033a6702c58d96ea1e0c2f6af9aeca423555f7ada049a4c, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202007_2019.nc: {sha256: 19c457fec35175f6f61e29b75de1d074b1f09028d102c64c9360d412bcda39e5, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202008_2019.nc: {sha256: 9966bebfd75cf96e23e2a24111c599102e2efd51849eff7a18d86b1b288e47ac, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202009_2019.nc: {sha256: a360a995eb2a1c8488e54fe4caafbcc9aff052bb8ab4b9642e0f037abd0e49a8, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202010_2019.nc: {sha256: 48c2cef2b2eb359f05d25ef2b1343d71506968800c877ef1c6b41de3c8ba7ea9, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202011_2019.nc: {sha256: 4b63a513509fb765198fab46d25d056e795743f48e87ebd23587eab412e2d4e4, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202012_2019.nc: {sha256: af836e41071b7793842df75202a38485ecc1325280d9b8cc7d3653506ac6c9f5, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202101_2019.nc: {sha256: 32719c4910ac9d3a853c0e1e57b5dea639c6cc64244e1720446aeeae9985ad28, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202102_2019.nc: {sha256: 60f1b412f04dc94fad5b99c1256d257bbea490cc77f3cbf63782317e8b4a1435, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202103_2019.nc: {sha256: 59b672582026c432a39aac9572b98a25330a01f778dec360baff55f729443608, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202104_2019.nc: {sha256: 774abf4a0061a58466c2b0b1bb45b84b914bda99a82926253e98254c12155236, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202105_2019.nc: {sha256: db5abe379db16cb6e8b999017968824ff7d9af773d5847923b9c233febb0bd7d, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202106_2019.nc: {sha256: 7634f8949c65b9e01792bda34281f4a08f2205106c3f7d6277999e8aacf3c87a, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202107_2019.nc: {sha256: 9e7325b0434cdf712b48019d269a40793eaaa88e9580fcad425cb655b20da20b, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202108_2019.nc: {sha256: 443b08757fab39e8c0a7bd004ccb3271419043139b45fd49792b9e777f8eba5e, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202109_2019.nc: {sha256: 83ddec86dff527f2d72506dfa9732a4f1406bdbe6c7bc93ff85703bbbb84ff1b, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202110_2019.nc: {sha256: f954629a049437fb6e29813ed0bbfba582d9ad82fa5ee8874ed939f44eb9f51f, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202111_2019.nc: {sha256: 21df5baf8148aafa755f1eaaa67549ebd2e6d3b5d7e5e6b8b1ece5cb2f850e71, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202112_2019.nc: {sha256: 5f10e604ccb433e9f87dde1b9f97c9edc3c747ca955b03babb35d5b482693c0a, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202201_2019.nc: {sha256: 6b88077315e3c7e0d0dd3ba79fd2e8ef97ff487ba3ef2fe0776945632ea02a60, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202202_2019.nc: {sha256: 50ec3df71eb5811c2c87978593a04ca62a09aef7f83bc9a99a15292d2b79b68d, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202203_2019.nc: {sha256: 0a35dfc2786d7a90e2706d3dd6f8ca8de276d0a4b75b1c35742fd2c63e5b314a, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202204_2019.nc: {sha256: 5d85e6ab9897cd28d7e899a272f12828a6c029aada28744d50d03adf927f858c, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202205_2019.nc: {sha256: 18101c08a67e093bf69090bb904f9c699029b2b5f20d0b5b04fdbc46cf721f1d, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202206_2019.nc: {sha256: 95b8262d25a2adb9316efb3bae830222f17264b8b6c925ed065cb0cc2d5fa399, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202207_2019.nc: {sha256: e90d1378d5626840a5a48a283a646a58f4ce8348b5cfd65bf0036ea079976d1d, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202208_2019.nc: {sha256: c470d13e00e08f23b92966b546e255a51ca5591d717e60536c38d47fbd37012d, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202209_2019.nc: {sha256: a421729da4cc70739d6d223b75d6b26279f3fe7a0ad5fc71cdbf7baa35c02996, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202210_2019.nc: {sha256: ffdb59994b42ab04eb45ef24d765060c98326359544c422eeaaeab8f14b7f25a, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202211_2019.nc: {sha256: 743034629f2ea97e902d6f52ee7a363348280bba75dd195a2380f42ebe5f0415, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202212_2019.nc: {sha256: 4ef439fb8394814fc796580067f70b03dfeb09c6a1bd47ab7f35bbf4eaeaca75, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202301_2019.nc: {sha256: bce0fcf719d81b77ef1f72b6d114ca140c8bff616597f1ff151a3118c6d4ccd5, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202302_2019.nc: {sha256: d31bcf51f66a4fc05fb819d357fc12581c2c3c900fa197849a247819dd357988, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202303_2019.nc: {sha256: be3e7ec11f58ab65708ab574eb4f8f43218545790232f84adc1a03d7d9ae09ae, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202304_2019.nc: {sha256: dcfb23c1f42249f039786881dbc383a0508a59e97baeb44db73a14b101f1c97f, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202305_2019.nc: {sha256: bec67b6e2dff5222bd0beb6cca69f8277b6630fc4c11a05765e33645f840aa9c, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202306_2019.nc: {sha256: d75126bf50facfbe60379522e3115a9290fb41ab20bd6082c4edfd86fbd8d9a0, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202307_2019.nc: {sha256: e216e4aba06191620a2bdf34935326f45236feed5b6eb0d247ed1aca23b58abc, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202308_2019.nc: {sha256: 60971766f34864fbc45d5e6439dc3c1ca333bc8198d5d3f6fa08015ebaca3cae, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202309_2019.nc: {sha256: 73e0ba9db3abf993ea5599f76a2f61f16dfe8affb96c7c4b29bba87b2bd78aec, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202310_2019.nc: {sha256: e200789e17e231b3eb0af6c013cb694530eadd7eb134fa62376d7589979bd22a, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202311_2019.nc: {sha256: a16b5cd1e087e78e2f008a57e23ed137ae72ca8801725380f3f940d36aa5ba04, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202312_2019.nc: {sha256: 02f30588d498a30d0d2e60dce090cff5b310a7e28288d31602c3cdf440552723, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202401_2019.nc: {sha256: ed7d6301d89b95e29f1d9c6930c15252c22de9509c24b88736cc38248b9ba35f, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202402_2019.nc: {sha256: c460ceaa8d74a277b73daff8d17a6febd8f071e735fe201a36cdc6644af067fc, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202403_2019.nc: {sha256: 43ab00976f95fd4d257afbdaec7229606ba580063adc94fed961d26c21e9cb8d, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202404_2019.nc: {sha256: f2266847beeee3a0ec41ff23970e65870d12043d606328725e0c00ad34275243, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202405_2019.nc: {sha256: c4510836b6f337438dbf4b78e11625239d31c9f3a237fa917e08ec6156283753, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202406_2019.nc: {sha256: 3c8f937bf3b32ee310fa597349816ae405ce6b7ed487475e0063421f42631162, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202407_2019.nc: {sha256: 403fba649680c467e71c088375f6f46f6b83cf44535b7e65d6828700527062b5, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202408_2019.nc: {sha256: bb4865aa986f2c8b8c15a180681e8074d954ce25258e8d06e45d98468b630d95, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202409_2019.nc: {sha256: 7cbb18173674bc8163dd90227a6d937201d1d793c0d016627471cdec10b6bacb, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202410_2019.nc: {sha256: bb3355bdd70405be15e92c4cdeeed9de06797b0241adc649afb624c282312d97, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202411_2019.nc: {sha256: 9b7e90901aa68fc422e832762e545b19d771f32c02c3f2dcc76db65bd499e7bd, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202412_2019.nc: {sha256: 3dadac51aeaf117fdebaad498cd99118dea43424c436406db88fe206de993b45, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202501_2019.nc: {sha256: 6d29f33bf85842f1274852b634d33548ea3b86b927fc87e5e40df904e9350999, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202502_2019.nc: {sha256: de901c4d1ea5e2b669ce89922557d87ae1a6d99ec843251a0e45ffe5a8d4023e, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202503_2019.nc: {sha256: 986e0331ecd02cc824bed5a86442f5b2ee689719412fbf3eab6d05d23e5ca90f, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202504_2019.nc: {sha256: 96969767c69f7c30b6eff8487798adfbd9177b4c7e9e3957ce2365665e572448, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202505_2019.nc: {sha256: 20bfea37de66d2301877c0d6f0050d4379fab458ca848d13445fb3a6facda734, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202506_2019.nc: {sha256: 7b1222df07557a0f67fd727fb3d4b593e13ee10c6832d51e441247efe5bc26db, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202507_2019.nc: {sha256: e83f0b20f35984a0d4310fb2a564d0b25030f188de59862619902b55ef46ac05, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202508_2019.nc: {sha256: 8de6336d457bfb7542f6b08e550a22cedd3dffcaf5d648c46e708fb7e3d24f6b, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202509_2019.nc: {sha256: 778a9319deacba7b7fbe5592ef55d834fda6320b08f9d1cacd9dede4673d842b, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202510_2019.nc: {sha256: 2bc56f93ab82cd21c9ad795bd3e1677422cf4d041dc1e6361525e98925236b90, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202511_2019.nc: {sha256: e5cce7f2bf908c11c51a3adfa4c8c6982c99b8f2a4719d75c407fd2933324a69, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_202512_2019.nc: {sha256: daffc9bba337566ca41cf720d4035baa746a65f6e04dabaf219416d8c33aee78, bytes: 24224252, modified: 2026-11-29}
+    RG_ArgoClim_Temperature_2019.nc: {sha256: 89e75f8e891cfca338e55b39633a6213071ff6be910caba62983e31e4af34481, bytes: 2216207772, modified: 2026-11-29}
+- name: ANSS ComCat events, M4.0+ Nias region and M4.5+ South Sandwich, 2015–2025, CSV
+  url: https://earthquake.usgs.gov/fdsnws/event/1/query (parameters in src/hydrophone_warming/pairs/catalogue_pair_cc.py)
+  file: results/check-2026-10-29/
+  fetched: 2026-10-29
+  terms: U.S. Geological Survey, public domain
+  files:
+    comcat_nias_m40.csv: {sha256: f7b07fba7ca9f02cf3ba4e51d08a2c4d327767d60d427c5175d287b49ae1f8bb, bytes: 151818, modified: 2026-10-29}
+    comcat_ssand_m45.csv: {sha256: dccdca856f51cf762c49ff1557133504d0d2e53733590d847272ddf73f02ad60, bytes: 553723, modified: 2026-10-29}
+- name: Waveform windows of IM.H08S1–S3 (EarthScope) and GE stations (GEOFON)
+  url: FDSN dataselect at EarthScope (IRIS) and GEOFON, through ObsPy's Client in src/hydrophone_warming/warming/template_matching.py and src/hydrophone_warming/pairs/catalogue_pair_cc.py
+  fetched: 2026-10-29 to 2026-11-18, streamed per event window and not kept, so no hash; a rerun refetches the same windows
+  terms: IM, open (https://www.fdsn.org/networks/detail/IM/); GE, GEOFON citation rules (https://geofon.gfz.de/citation/)

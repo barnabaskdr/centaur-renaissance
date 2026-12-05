@@ -1,0 +1,211 @@
+- probe: ocean-warming-hydrophones
+  id: 10.1126/science.abb9519
+  retrieved: 2026-10-19
+  depth: full
+  claim: SOT method; East Indian 2005-2016 via DGAR; 1.5-2.5 Hz; P CC>=0.9, T CC>=0.6; catalogue pairs prefiltered at <=60 km; T speed 1.51 km/s (supplement); SM Table S1 (re-read 2026-11-17) gives a T-wave trend of 0.044 +- 0.002 K per decade on the central path, ECCO 0.039 +- 0.001
+  role: competitor
+- probe: ocean-warming-hydrophones
+  id: 10.1029/2023jb026687
+  retrieved: 2026-10-19
+  depth: full
+  claim: H08/H01 hydrophones allow M<4; 2,047 pairs from about 4,000 ISC events in Wu 2020; 4,704 pairs with template matching; hydrophone data via vDEC under a confidentiality agreement; H08 timing errors
+    2010-2012; sensitivity -5.46 s/K at H08 for 2 Hz (used in template_matching.py)
+  role: precedent
+- probe: ocean-warming-hydrophones
+  id: 10.1029/2023gl102881
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: vertical-slice tomography, Sumatra to H08 and H01
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.1029/2023jc020636
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Kuroshio Extension SOT, Japan Trench to Wake, record back to 1997
+  role: precedent
+- probe: ocean-warming-hydrophones
+  id: 10.1098/rspa.2024.0494
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: 'Wake SOT plus Argo: 11.8 +/- 5.0 mK/yr from 2008 to 2021'
+  role: precedent
+- probe: ocean-warming-hydrophones
+  id: 10.1175/jpo-d-24-0107.1
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Yanai waves observed with T waves at Diego Garcia
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.1029/2024jc021518
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: repeatable abyssal T waves from Romanche/Chain repeaters, flagged for Equatorial Atlantic warming
+  role: competitor
+- probe: ocean-warming-hydrophones
+  id: 10.1029/2023jb027799
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: ocean-bottom DAS off Oregon supports SOT down to M3.5
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.1029/2022jc018451
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: travel-time trend from repeated Monowai volcano signals, 3-6 and 6-12 Hz, code public
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.1121/10.0037200
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: H10 inter-array travel time -0.002 s/yr, about 0.007 C/yr at about 900 m over two decades
+  role: competitor
+- probe: ocean-warming-hydrophones
+  id: 10.1121/10.0041805
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: eddies shape T waveforms; multipath can improve resolution
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.1785/0220240418
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: IMS hydrophone T-phase detection 2001-2024, global coverage
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.3389/fmars.2022.1009013
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: megameter T-wave propagation from Kermadec to IMS hydrophones
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.1121/1.5136883
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: CTBT sources of opportunity for historical thermometry at Diego Garcia
+  role: precedent
+- probe: ocean-warming-hydrophones
+  id: 10.1121/10.0038971
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Kauai Beacon (since March 2023) received at 8 of 11 OOI hydrophones, 4 suitable for travel-time tracking
+  role: limit
+- probe: ocean-warming-hydrophones
+  id: 10.1785/bssa0470030251
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Bermuda has been a T-phase recording site since the 1950s (title-level only)
+  role: precedent
+- probe: ocean-warming-hydrophones
+  id: 2603.14844
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: DAS deep-learning catalogue detects distant-earthquake T waves; no temperature measurement
+  role: limit
+- probe: ocean-warming-hydrophones
+  id: "10.1016/0198-0149(79)90073-6"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "Munk and Wunsch 1979: ocean acoustic tomography with controlled sources, the forerunner of seismic ocean thermometry"
+  role: precedent
+- probe: ocean-warming-hydrophones
+  id: "10.1785/gssrl.81.3.530"
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: "ObsPy, the toolbox used for FDSN access, filtering and travel times"
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.1016/j.pocean.2009.03.004
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Roemmich-Gilson Argo 1-degree monthly temperature grid, the float series compared with the seismic fit"
+  role: data
+- probe: ocean-warming-hydrophones
+  id: 10.14470/TR560404
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "GEOFON (GE) network DOI, for the Sumatran stations GSI, LHMI, BKNI and MNAI"
+  role: data
+- probe: ocean-warming-hydrophones
+  id: 10.1785/0220200394
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Review of station timing accuracy across the Global Seismographic Network; timing errors documented"
+  role: caveat
+- probe: ocean-warming-hydrophones
+  id: 10.1785/0220210232
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Timing accuracy of global and regional seismic stations evaluated; errors found"
+  role: caveat
+- probe: ocean-warming-hydrophones
+  id: 10.1016/S0065-2687(07)49001-X
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Review of how earthquakes generate T waves"
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.1126/science.281.5381.1327
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "ATOC: acoustic tomography compared with altimetry and models for ocean climate change"
+  role: precedent
+- probe: ocean-warming-hydrophones
+  id: 10.1126/science.abe0960
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Perspective on seismic ocean thermometry as an advance in global ocean acoustics"
+  role: precedent
+- probe: ocean-warming-hydrophones
+  id: 10.1029/2021GL092815
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "High waveform similarity does not by itself establish colocated repeating earthquakes"
+  role: caveat
+- probe: ocean-warming-hydrophones
+  id: 10.1111/j.1365-246X.2006.02865.x
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Array-based waveform correlation (template matching) detects low-magnitude events"
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.7914/vefq-vh75
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "IM network (International Miscellaneous Stations) FDSN citation"
+  role: data
+- probe: ocean-warming-hydrophones
+  id: 10.5066/F7MS3QZH
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "ANSS Comprehensive Catalog (ComCat) dataset DOI"
+  role: data
+- probe: ocean-warming-hydrophones
+  id: 10.17882/42182
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Argo GDAC float data and metadata DOI"
+  role: data
+- probe: ocean-warming-hydrophones
+  id: 10.2307/1913610
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Newey-West HAC covariance estimator"
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.3368/jhr.50.2.317
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Practitioner's guide to cluster-robust inference; few clusters and cross-cluster correlation"
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.1038/s41586-020-2649-2
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "NumPy"
+  role: method
+- probe: ocean-warming-hydrophones
+  id: 10.1038/s41592-019-0686-2
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "SciPy 1.0"
+  role: method
