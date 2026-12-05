@@ -1,6 +1,6 @@
 """Print the CI matrix: every project folder (one holding pyproject.toml, nested ones too) touched since BASE, as JSON.
 
-A common/ change, an unknown base or a workflow change routes every project. Each entry carries its `[tool.centaur] ci`.
+A projects/common/ change, an unknown base or a workflow change routes every project. Each entry carries its `[tool.centaur] ci`.
 """
 
 import json
@@ -27,7 +27,7 @@ def main() -> None:
     if not every:
         diff = subprocess.run(["git", "diff", "--name-only", base, "HEAD"], capture_output=True, text=True)
         changed = diff.stdout.split() if diff.returncode == 0 else []
-        every = diff.returncode != 0 or any(c.startswith(("common/", ".github/")) for c in changed)
+        every = diff.returncode != 0 or any(c.startswith(("projects/common/", ".github/")) for c in changed)
     rows = []
     for folder in projects():
         if every or any(c.startswith(f"{folder}/") for c in changed):

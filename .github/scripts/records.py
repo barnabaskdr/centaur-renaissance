@@ -42,7 +42,7 @@ def table(projects: list[dict]) -> str:
     rows = ["| Project | Question | Record |", "|---|---|---|"]
     for p in projects:
         latest = [o for kind in BADGE if (o := _latest(p["outputs"], kind))]
-        rows.append(f"| [{p['folder']}]({p['folder']}/) | {p['question']} | {' '.join(map(_badge, latest))} |")
+        rows.append(f"| [{p['folder']}](projects/{p['folder']}/) | {p['question']} | {' '.join(map(_badge, latest))} |")
     return "\n".join(rows)
 
 
@@ -71,7 +71,7 @@ def main() -> None:
     args = ap.parse_args()
     projects = json.loads((ROOT / "records.json").read_text())["projects"]
     targets = [(ROOT / "README.md", table(projects))]
-    targets += [(ROOT / p["folder"] / "README.md", record(p)) for p in projects]
+    targets += [(ROOT / "projects" / p["folder"] / "README.md", record(p)) for p in projects]
     stale = []
     for path, body in targets:
         old, new = _render(path, body)

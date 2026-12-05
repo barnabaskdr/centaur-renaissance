@@ -26,8 +26,9 @@ def main() -> int:
     per_project: dict[str, int] = {}
     for path in files:
         size = path.stat().st_size
-        if len(path.parts) > 1:
-            per_project[path.parts[0]] = per_project.get(path.parts[0], 0) + size
+        if len(path.parts) > 2 and path.parts[0] == "projects":
+            key = "/".join(path.parts[:2])
+            per_project[key] = per_project.get(key, 0) + size
         if size > MAX_FILE:
             problems.append(f"{path}: {size // 1024} KB, over 5 MB")
         if path.suffix.lower() in HEAVY and "fig" not in path.parts:

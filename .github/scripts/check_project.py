@@ -9,7 +9,8 @@ import subprocess
 import sys
 from pathlib import Path, PurePosixPath
 
-NOT_PROJECTS = frozenset({".github", "common"})
+PROJECTS = PurePosixPath("projects")
+TOP_DIRS = frozenset({".github", "projects"})
 ROOT_FILES = frozenset({"README.md", "CLAUDE.md", "CITATION.cff", "LICENSE", ".gitignore", "records.json"})
 PROJECT_FILES = frozenset(
     {"README.md", "CLAUDE.md", "PROTOCOL.md", "pyproject.toml", "uv.lock", ".python-version", "params.yaml"}
@@ -33,11 +34,12 @@ def tracked() -> list[PurePosixPath]:
 
 
 def project_roots(files: list[PurePosixPath]) -> list[PurePosixPath]:
-    """Return every project folder: a top-level folder holding files, or each subfolder of one holding only folders."""
-    tops = {f.parts[0] for f in files if len(f.parts) > 1 and f.parts[0] not in NOT_PROJECTS}
-    flat = {f.parts[0] for f in files if len(f.parts) == 2}
-    nested = {PurePosixPath(*f.parts[:2]) for f in files if f.parts[0] in tops - flat}
-    return sorted({PurePosixPath(t) for t in tops & flat} | nested)
+    """Return every project folder: a projects/ folder holding files, or each subfolder of one holding only folders."""
+    inner = [f.relative_to(PROJECTS) for f in files if f.is_relative_to(PROJECTS)]
+    tops = {f.parts[0] for f in inner if len(f.parts) > 1 and f.parts[0] != "common"}
+    flat = {f.parts[0] for f in inner if len(f.parts) == 2}
+    nested = {PurePosixPath(*f.parts[:2]) for f in inner if f.parts[0] in tops - flat}
+    return sorted(PROJECTS / r for r in {PurePosixPath(t) for t in tops & flat} | nested)
 
 
 def layout_problems(files: list[PurePosixPath]) -> list[str]:
@@ -46,8 +48,11 @@ def layout_problems(files: list[PurePosixPath]) -> list[str]:
     roots = project_roots(files)
     problems += [f"{f}: the repository root holds only {sorted(ROOT_FILES)}" for f in files
                  if len(f.parts) == 1 and f.name not in ROOT_FILES]  # fmt: skip
+    problems += [f"{f}: every folder but .github/ lives under projects/" for f in files
+                 if len(f.parts) > 1 and f.parts[0] not in TOP_DIRS]  # fmt: skip
+    problems += [f"{f}: projects/ holds only folders" for f in files if f.parent == PROJECTS]
     # An outcome nests its approaches only once it holds two; a lone one is the outcome's folder itself.
-    outcomes = [r.parts[0] for r in roots if len(r.parts) == 2]
+    outcomes = [str(r.parent) for r in roots if len(r.parts) == 3]
     problems += [
         f"{o}/: one nested project; move it up to {o}/" for o in sorted(set(outcomes)) if outcomes.count(o) == 1
     ]
