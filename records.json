@@ -1,6 +1,11 @@
 {
   "projects": [
     {
+      "folder": "dualist-hungary-electoral-violence",
+      "question": "Where electoral violence was reported at Hungary's 1896 and 1905 elections, district by district, and what it tracked",
+      "outputs": []
+    },
+    {
       "folder": "freshwater-radiocarbon-offsets",
       "question": "Whether bone nitrogen isotopes can flag medieval European radiocarbon dates skewed old by a fish diet",
       "outputs": []

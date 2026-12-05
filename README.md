@@ -8,6 +8,7 @@ Research projects I do with LLM agents. The agents do most of the searching, cod
 <!-- records: generated from records.json by .github/scripts/records.py -->
 | Project | Question | Record |
 |---|---|---|
+| [dualist-hungary-electoral-violence](dualist-hungary-electoral-violence/) | Where electoral violence was reported at Hungary's 1896 and 1905 elections, district by district, and what it tracked |  |
 | [freshwater-radiocarbon-offsets](freshwater-radiocarbon-offsets/) | Whether bone nitrogen isotopes can flag medieval European radiocarbon dates skewed old by a fish diet |  |
 | [generational-amnesia-weather](generational-amnesia-weather/) | Whether quiet spells of weather made Central Europe's hot summers look hotter in the record, 1500–1854 |  |
 | [offshore-wind-coastal-rain](offshore-wind-coastal-rain/) | Whether offshore wind farms change rainfall on the coast beside them |  |
