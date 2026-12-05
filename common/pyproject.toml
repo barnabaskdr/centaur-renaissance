@@ -1,8 +1,8 @@
 [project]
 name = "probe-common"
 version = "1.0.0"
-description = "Helpers shared by the projects in this repository: zip-sharded file stores and the figure style"
-requires-python = ">=3.13"
+description = "Small helpers the projects in this repository share"
+requires-python = "==3.14.*"
 dependencies = []
 
 [project.optional-dependencies]
