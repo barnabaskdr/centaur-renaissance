@@ -47,7 +47,7 @@ From this folder, with [uv](https://docs.astral.sh/uv/):
 uv sync --frozen
 uv run python -m sunquake_census.method.reproduce_2017_flare
 uv run python -m sunquake_census.heldout.weak_flare_test score data/data/h1/weak_plan.yaml OUT_DIR
-uv run --group plots python -m sunquake_census.figures
+uv run python -m sunquake_census.figures
 ```
 
 Each script's docstring gives its usage. A held-out window is two hours of full-disk Dopplergrams, so the window runs stream rows from JSOC on many cores (`heldout/run_on_host.sh`) and take hours; scoring and figures run on a laptop from their saved scores.

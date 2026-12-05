@@ -44,7 +44,7 @@ From this folder, with [uv](https://docs.astral.sh/uv/):
 uv sync --frozen
 uv run python -m offshore_wind_rain.sources.fetch
 uv run python -m offshore_wind_rain.tests.imerg_event_study run
-uv run --group plots python -m offshore_wind_rain.figures
+uv run python -m offshore_wind_rain.figures
 ```
 
 The fetch needs a KNMI Data Platform key (`KNMI_KEY`), a NASA Earthdata token (`EARTHDATA_BEARER_TOKEN`) and a Copernicus CDS token; each script's docstring gives its usage. EMODnet and the KNMI station files are live services, so a fresh fetch can differ from the logged one.
