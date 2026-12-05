@@ -1,0 +1,14 @@
+- name: Ballabás, Pap and Pál, Az országgyűlés tagjainak archontológiája (Eger, 2020), the House's members by district and term
+  url: https://real.mtak.hu/188771/1/Kepviselokesforendek.pdf
+  fetched: 2026-11-22
+  size_kb: 3167
+  sha256: f431048d5d01a19d5c8b3b38901b300a37f286409e7cb3c21acd3423c0c38ada
+  licence: REAL repository copy; only winners' names and parties per pilot district are derived, by src/ballot_violence/sources/house_archontology.py
+- name: A Magyar Szent Korona országainak 1910. évi népszámlálása, vol. 1 (Magyar Statisztikai Közlemények, új sorozat 42, 1912), mother tongue by settlement and district
+  url: null
+  fetched: null
+  licence: public domain (1912); read in the browser and not downloaded, so no sha256; Hungaricana's terms unread (403 on 2026-11-30)
+- name: Arcanum Digitheca newspaper pages, read through adt.arcanum.com under a personal subscription
+  url: https://adt.arcanum.com
+  fetched: 2026-11-21 to 2026-11-29
+  licence: Arcanum's terms (note's [^arcterms]); read in the browser and not downloaded; the deposit lists each item read, not its text

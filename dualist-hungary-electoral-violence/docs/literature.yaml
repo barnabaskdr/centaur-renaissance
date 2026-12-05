@@ -1,0 +1,234 @@
+- probe: dualist-hungary-electoral-violence
+  id: 'https://real-eod.mtak.hu/5033/'
+  retrieved: 2026-11-29
+  depth: full
+  claim: 'Tatárjárás (1897, attrib. Bonitz): People''s Party catalogue of 1896 abuses by kind, ch. XII results table of 72 elections; 15 fall in the sample'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://archive.org/details/corruptionreform00setouoft'
+  retrieved: 2026-11-29
+  depth: full
+  claim: 'Seton-Watson 1911, p. 10 and n. 21: 32 killed and over 70 wounded in 1896; NFP list of places where troops intervened'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://archive.org/details/racialproblemsin00setouoft'
+  retrieved: 2026-11-29
+  depth: full
+  claim: 'Seton-Watson 1908, ch. XIII pp. 249-73: distant polling places burden voters who are in the main non-Magyars; troops and cordons'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://forumhistoriae.sk/sites/default/files/cieger11.pdf'
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: 'Cieger 2011, Forum Historiae 5(2): 38-59, forms of electoral corruption, no district counts'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://real.mtak.hu/127139/'
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: 'Cieger 2011, Politikai korrupció a Monarchia Magyarországán (Napvilág), the study the Forum Historiae article draws on'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://epa.hu/00800/00861/00108/pdf/EPA00861_aetas_1988_02.pdf'
+  retrieved: 2026-11-29
+  depth: full
+  claim: 'Pikó 1988, Aetas 2: 144-46, review of Gerő''s Az elsöprő kisebbség (Gondolat 1988, 293 pp.); no open copy of the book found'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.1017/S0090599200008126
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: 'Swanson 1998 review of Gerő, The Hungarian Parliament (1997), East European Monographs 470'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://publikacio.uni-eszterhazy.hu/5304/1/141_159_Pap.pdf'
+  retrieved: 2026-11-29
+  depth: full
+  claim: 'Pap 2009 on Heves elections, pp. 141-59, in the Nagy József festschrift (Eger: EKF Líceum)'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://publikacio.uni-eszterhazy.hu/6946/'
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: 'Pap 2014, Tanulmányok (Akadémiai), author not editor'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://epa.hu/01500/01536/00012/pdf/UJ_1982_1983_149-168.pdf'
+  retrieved: 2026-11-29
+  depth: full
+  claim: 'Ruszoly, Ungarn-Jahrbuch 12 (1982-83): 149-68, electoral jurisdiction'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://tti.abtk.hu/images/kiadvanyok/folyoiratok/tsz/tsz1989_1-2/zsuppan.pdf'
+  retrieved: 2026-11-29
+  depth: full
+  claim: 'Zsuppán 1989, Történelmi Szemle 1-2: 49-59, troops at elections per election and corps, not per district'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://real.mtak.hu/188771/'
+  retrieved: 2026-11-29
+  depth: full
+  claim: 'Ballabás, Pap and Pál 2020 archontology, winners by district'
+  role: method
+- probe: dualist-hungary-electoral-violence
+  id: 'https://www.digitale-sammlungen.de/de/view/bsb00088651'
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: 'Toth 1973, Parteien und Reichstagswahlen in Ungarn 1848-1892 (Oldenbourg), DNB record IDN 740252208; ends 1892'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://real-eod.mtak.hu/16270/'
+  retrieved: 2026-11-29
+  depth: full
+  claim: 'A magyar sajtó története II/2 (1985), provincial press chapters by party pp. 45-58, 86, 109, 267; series stops at 1892'
+  role: limit
+- probe: dualist-hungary-electoral-violence
+  id: 'https://www.nacr.cz/wp-content/uploads/2025/12/PH_33-2-2025-282-299-Halasz.pdf'
+  retrieved: 2026-11-29
+  depth: full
+  claim: 'Halász 2025, Paginae Historiae 33(2): 282-99, manipulation in Slovak districts, no counts'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://ceeol.com/search/article-detail?id=164137'
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: 'Petraș 2005, Arad 1906 elections, corruption and local administrative pressure, no counts'
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 'https://web.archive.org/web/20260430181322/https://www.arcanum.com/en/adt/terms-and-conditions/'
+  retrieved: 2026-11-29
+  depth: full
+  claim: 'Arcanum terms: no bot/script enabling automatic downloading, no substantial part; silent on other reading; undated'
+  role: limit
+- probe: dualist-hungary-electoral-violence
+  id: 10.71065/LK.2025.11
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Treating at Csongrád and Dés in 1901 built local camps; more than bribery"
+  role: limit
+- probe: dualist-hungary-electoral-violence
+  id: 10.46438/ECEHS.2023.1.31
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Romanian voters a smaller share of electors than of population; corruption and violence unmeasured"
+  role: limit
+- probe: dualist-hungary-electoral-violence
+  id: 10.46438/ECEHS.2025.2.215
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Local elites' electoral distortions limited nationality representation"
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.1515/9780691229539
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Electoral misconduct and petitions in Imperial Germany"
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.1017/S0067237822000042
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Calls for systematic study of election violence in Habsburg Austria 1896-1914"
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.1146/annurev.soc.30.012703.110603
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Selection and description bias in newspaper event data"
+  role: limit
+- probe: dualist-hungary-electoral-violence
+  id: 2306.00176
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "LLM annotation accuracy varies by task; must be validated"
+  role: limit
+- probe: dualist-hungary-electoral-violence
+  id: 10.1073/pnas.2305016120
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "LLM annotation can match crowd workers"
+  role: method
+- probe: dualist-hungary-electoral-violence
+  id: 10.23943/princeton/9780691240022.001.0001
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "How first-wave democracies ended electoral corruption"
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.1080/01621459.1927.10502953
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Wilson score interval"
+  role: method
+- probe: dualist-hungary-electoral-violence
+  id: 10.1002/(SICI)1097-0258(19980430)17:8<873::AID-SIM779>3.0.CO;2-I
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Newcombe interval for a difference of proportions"
+  role: method
+- probe: dualist-hungary-electoral-violence
+  id: 10.1093/jnci/22.4.719
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Mantel-Haenszel stratified estimate"
+  role: method
+- probe: dualist-hungary-electoral-violence
+  id: https://real-j.mtak.hu/19513/
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "23 Curia cases for 1905-10, none unseated; files MNL OL K 2 A.III.2 boxes 369-373"
+  role: competitor
+- probe: dualist-hungary-electoral-violence
+  id: https://real-phd.mtak.hu/2227/
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "1905 Kőszeg campaign as an example of election violence (revolver incident)"
+  role: limit
+- probe: dualist-hungary-electoral-violence
+  id: 10.1177/0022343319889657
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Birch, Sarah, Ursula Daxecker, and Kristine Höglund. \"Electoral Violence: An Introduction.\" *Journal of Peace Research* 57, no. 1 (2020): 3–14"
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.1093/pastj/gtae017
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Blaxill, Luke, Gidon Cohen, Gary Hutchison, Patrick M. Kuhn, and Nick Vivyan. \"Electoral Violence in England and Wales, 1832–1914.\" *Past & Present* 267, no. 1 (2025): 154–210"
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.1017/pan.2016.13
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Cook, Scott J., Betsabe Blas, Raymond J. Carroll, and Samiran Sinha. \"Two Wrongs Make a Right: Addressing Underreporting in Binary Data from Multiple Sources.\" *Political Analysis*"
+  role: method
+- probe: dualist-hungary-electoral-violence
+  id: 10.1017/CBO9781316178539
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Mares, Isabela. *From Open Secrets to Secret Voting: Democratic Electoral Reforms and Voter Autonomy*. Cambridge: Cambridge University Press, 2015"
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.3726/b14439
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Pál, Judit, and Vlad Popovici, eds. *Parliamentary Elections in Eastern Hungary and Transylvania (1865–1918)*. Berlin: Peter Lang, 2018"
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.3726/b10829
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Pap, József. *Parliamentary Representatives and Parliamentary Representation in Hungary (1848–1918)*. Frankfurt am Main: Peter Lang, 2017"
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.4000/chs.2903
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Piahanau, Aliaksandr. \"The Hungarian Royal Gendarmerie and Political Violence in 'Happy Peaceful Times' (1881–1914).\" *Crime, Histoire & Sociétés / Crime, History & Societies* 25, "
+  role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.1017/S0003055409090042
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: Ziblatt, Daniel. \"Shaping Democratic Practice and the Causes of Electoral Fraud: The Case of Nineteenth-Century Germany.\" *American Political Science Review* 103, no. 1 (2009): 1–2"
+  role: precedent
