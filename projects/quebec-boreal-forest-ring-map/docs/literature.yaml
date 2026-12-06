@@ -103,6 +103,6 @@
 - probe: boreal-forest-ring-map
   id: OGS OFR 6032 ch. 47
   retrieved: 2026-12-06
-  depth: title
-  claim: 'Hamilton and Cranston 2000, known only from OFR 6145 ch. 21 (its OGS link opens OFR 6145): the 1999-2000 Bean drilling found carbonate depleted up to 95% and iron enriched up to 400% in C-horizon soil at the ring edge, the source of the carbonate-dissolution trough model'
+  depth: full
+  claim: 'Hamilton and Cranston 2000: 8 rings surveyed, all chemically reduced inside; Bean, Thorn North and Thorn South augered and drilled to rock. At Bean, carbonate and the calcite/dolomite ratio drop at the edge, with CO2, temperature and iron up and pH and the clay surface down there, the source of the carbonate-dissolution trough model; its methane bubbles from the centre wells. Thorn North and South have no identified source, an esker crosses both, and drilling found shear zones and pyritic porphyry, so the authors place their source in bedrock. No coordinates or digital data'
   role: precedent
