@@ -106,3 +106,21 @@
   depth: full
   claim: 'Hamilton and Cranston 2000: 8 rings surveyed, all chemically reduced inside; Bean, Thorn North and Thorn South augered and drilled to rock. At Bean, carbonate and the calcite/dolomite ratio drop at the edge, with CO2, temperature and iron up and pH and the clay surface down there, the source of the carbonate-dissolution trough model; its methane bubbles from the centre wells. Thorn North and South have no identified source, an esker crosses both, and drilling found shear zones and pyritic porphyry, so the authors place their source in bedrock. No coordinates or digital data'
   role: precedent
+- probe: boreal-forest-ring-map
+  id: OGS OFR 6226 ch. 28
+  retrieved: 2026-12-06
+  depth: full
+  claim: 'Brauneder, Hamilton, Hattori and Southam 2008: transects across the edges of the Road, Bean (methane) and Thorn North (H2S) rings. At Thorn North, August ice in the peat just inside the visible edge raises the peat slightly, the sand surface drops very slightly and the clay barely, against clay depressions on four other edges; the edge is colder to 6.5 m and leads the seasonal cycle by about a month, read as higher thermal conductivity. The Road ring edge is also colder. Puts over 85% of rings on shallow methane. No coordinates'
+  role: precedent
+- probe: boreal-forest-ring-map
+  id: OGS OFR 6172 ch. 19
+  retrieved: 2026-12-06
+  depth: full
+  claim: 'Hamilton, Hattori and Clark 2005: open-path laser methane higher inside than outside on 9 of 11 rings; methane from one ring has low δ13C (microbial CO2 reduction); rings six times as common over shallow glaciomarine sediments as over the study area; R9 possibly a deeper bedrock source, R4 coal-bed methane by hearsay. Piezometer isotope sampling of 13 rings, results not in this report'
+  role: precedent
+- probe: boreal-forest-ring-map
+  id: OGS OFR 6070 ch. 42
+  retrieved: 2026-12-06
+  depth: full
+  claim: 'Hamilton and Cranston 2001: status note; 2001 work at Bean, Thorn North and Thorn South was well repair, levels, surveying, down-hole SP and temperature, results deferred to a final report. No data'
+  role: precedent
