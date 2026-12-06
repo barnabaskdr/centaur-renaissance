@@ -2,36 +2,43 @@
   "projects": [
     {
       "folder": "dualist-hungary-electoral-violence",
+      "field": "📜 History",
       "question": "Where electoral violence was reported at Hungary's 1896 and 1905 elections, district by district, and what it tracked",
       "outputs": []
     },
     {
       "folder": "freshwater-radiocarbon-offsets",
+      "field": "📜 History",
       "question": "Whether bone nitrogen isotopes can flag medieval European radiocarbon dates skewed old by a fish diet",
       "outputs": []
     },
     {
       "folder": "generational-amnesia-weather",
+      "field": "📜 History",
       "question": "Whether quiet spells of weather made Central Europe's hot summers look hotter in the record, 1500–1854",
       "outputs": []
     },
     {
       "folder": "hungary-fireballs-meteorite-falls",
+      "field": "📜 History",
       "question": "Which fireballs the Hungarian press reported, 1870–1939, and whether witnesses' bearings place their end points",
       "outputs": []
     },
     {
       "folder": "offshore-wind-coastal-rain",
+      "field": "🌍 Earth",
       "question": "Whether offshore wind farms change rainfall on the coast beside them",
       "outputs": []
     },
     {
       "folder": "sunquakes-per-flare",
+      "field": "🔭 Space",
       "question": "Whether automated detectors can find the sunquakes some solar flares launch",
       "outputs": []
     },
     {
       "folder": "token-tax",
+      "field": "🤖 AI",
       "question": "What the same content costs in tokens in each of the 24 EU official languages, at input and output",
       "outputs": [
         {
@@ -49,6 +56,7 @@
     },
     {
       "folder": "neowise-collision-afterglow-search",
+      "field": "🔭 Space",
       "question": "Whether planetary collisions show as lasting infrared brightenings of Sun-like stars in NEOWISE",
       "outputs": [
         {
@@ -61,6 +69,7 @@
     },
     {
       "folder": "quebec-boreal-forest-ring-map",
+      "field": "🌍 Earth",
       "question": "Where Quebec's boreal forest rings sit, what ground lies under them and whether detectors can find them",
       "outputs": [
         {
@@ -84,6 +93,7 @@
     },
     {
       "folder": "ancient-star-catalogues-vs-gaia",
+      "field": "🔭 Space",
       "question": "Whether any bright star was seen brighter in the old naked-eye catalogues than its modern magnitude predicts",
       "outputs": [
         {
@@ -96,6 +106,7 @@
     },
     {
       "folder": "auroras-in-old-newspapers",
+      "field": "📜 History",
       "question": "How many aurora sites the Hungarian press adds to the catalogue for the largest storms of 1873–1918",
       "outputs": [
         {
@@ -108,6 +119,7 @@
     },
     {
       "folder": "baby-sex-coin-flip",
+      "field": "📜 History",
       "question": "Whether a child's sex tracks its older siblings' in nine US full-count censuses, 1850–1940",
       "outputs": [
         {
@@ -120,6 +132,7 @@
     },
     {
       "folder": "deep-ocean-warming-from-quake-sound",
+      "field": "🌍 Earth",
       "question": "Whether repeating-earthquake sound at Diego Garcia resolves the Indian Ocean's yearly cycle and warming, 2015–2025",
       "outputs": [
         {
@@ -132,6 +145,7 @@
     },
     {
       "folder": "hungary-phd-brain-drain",
+      "field": "🏛️ Society",
       "question": "What share of Hungary's doctoral graduates of 2000–2024 work abroad, from public ORCID records",
       "outputs": [
         {
@@ -144,6 +158,7 @@
     },
     {
       "folder": "ionosphere-earthquake-warning",
+      "field": "🌍 Earth",
       "question": "Whether published ionospheric earthquake-precursor rules fire more often before M7+ earthquakes than at random times",
       "outputs": [
         {
@@ -156,6 +171,7 @@
     },
     {
       "folder": "kepler-false-positive-sources",
+      "field": "🔭 Space",
       "question": "Which nearby star causes each Kepler false positive flagged for a displaced dip",
       "outputs": [
         {
@@ -168,6 +184,7 @@
     },
     {
       "folder": "volcanic-skies-in-paintings",
+      "field": "📜 History",
       "question": "Whether painted sunset skies turn redder after large volcanic eruptions in 9,936 dated landscapes",
       "outputs": [
         {

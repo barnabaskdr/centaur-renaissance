@@ -1,8 +1,8 @@
 """Render records.json into the root README's project table and each project README's Record section.
 
-records.json lists every project with its question and its public outputs (preregistration, code release, preprint,
-paper, post), each dated the day it went public. The generated text sits between `<!-- records -->` markers;
-`--check` fails when a README differs from what this script would write. Stdlib only.
+records.json lists every project with its field label, its question and its public outputs (preregistration, code
+release, preprint, paper, post), each dated the day it went public. The generated text sits between `<!-- records -->`
+markers; `--check` fails when a README differs from what this script would write. Stdlib only.
 """
 
 import argparse
@@ -38,11 +38,12 @@ def _badge(output: dict) -> str:
 
 
 def table(projects: list[dict]) -> str:
-    """Return the root README's table: each project, its question and badges for its latest outputs."""
-    rows = ["| Project | Question | Record |", "|---|---|---|"]
+    """Return the root README's table: each project's field, folder, question and badges for its latest outputs."""
+    rows = ["| Field | Project | Question | Record |", "|---|---|---|---|"]
     for p in projects:
         latest = [o for kind in BADGE if (o := _latest(p["outputs"], kind))]
-        rows.append(f"| [{p['folder']}](projects/{p['folder']}/) | {p['question']} | {' '.join(map(_badge, latest))} |")
+        badges = " ".join(map(_badge, latest))
+        rows.append(f"| {p['field']} | [{p['folder']}](projects/{p['folder']}/) | {p['question']} | {badges} |")
     return "\n".join(rows)
 
 
