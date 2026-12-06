@@ -56,7 +56,11 @@ Rerunning the searches needs a subscription to Arcanum Ujsagok, whose terms allo
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
 
-The Zenodo deposit of this release is to follow.
+| Output | Version | Public since | Link |
+|---|---|---|---|
+| Code release | 1.0.0 | 2026-12-06 | [10.5281/zenodo.24732760](https://doi.org/10.5281/zenodo.24732760) |
+
+The latest code release is 1.0.0, [10.5281/zenodo.24732760](https://doi.org/10.5281/zenodo.24732760).
 <!-- /records -->
 
 ## Citation

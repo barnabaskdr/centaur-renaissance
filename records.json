@@ -1,11 +1,6 @@
 {
   "projects": [
     {
-      "folder": "auroras-in-old-newspapers",
-      "question": "How many aurora sites the Hungarian press adds to the catalogue for the largest storms of 1873–1918",
-      "outputs": []
-    },
-    {
       "folder": "dualist-hungary-electoral-violence",
       "question": "Where electoral violence was reported at Hungary's 1896 and 1905 elections, district by district, and what it tracked",
       "outputs": []
@@ -96,6 +91,18 @@
           "version": "1.0.0",
           "date": "2026-12-06",
           "url": "https://doi.org/10.5281/zenodo.24881125"
+        }
+      ]
+    },
+    {
+      "folder": "auroras-in-old-newspapers",
+      "question": "How many aurora sites the Hungarian press adds to the catalogue for the largest storms of 1873–1918",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24732760"
         }
       ]
     },
