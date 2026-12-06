@@ -124,3 +124,9 @@
   depth: full
   claim: 'Hamilton and Cranston 2001: status note; 2001 work at Bean, Thorn North and Thorn South was well repair, levels, surveying, down-hole SP and temperature, results deferred to a final report. No data'
   role: precedent
+- probe: boreal-forest-ring-map
+  id: 10.20381/ruor-3188
+  retrieved: 2026-12-06
+  depth: full
+  claim: 'Brauneder 2012, uOttawa MSc thesis: Bean 430 m and Thorn North 560 m across, edges positioned by corrected GPS in UTM 17N. Appendix 2 gives Thorn North ground surveyed to the cm with peat thickness per station: at the west edge the mineral surface drops about 2 m and peat 1.4-1.7 m thick fills it with no dip in the ground surface; the north and east edges dip a few decimetres at most, and the south edge lies in peat 1.35-1.65 m thick on both sides. Bean ground only to whole metres'
+  role: precedent
