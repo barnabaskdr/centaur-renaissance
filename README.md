@@ -8,23 +8,23 @@ Research projects I do with LLM agents. The agents do most of the searching, cod
 <!-- records: generated from records.json by .github/scripts/records.py -->
 | Project | Question | Record |
 |---|---|---|
-| [ancient-star-catalogues-vs-gaia](projects/ancient-star-catalogues-vs-gaia/) | Whether any bright star was seen brighter in the old naked-eye catalogues than its modern magnitude predicts |  |
 | [auroras-in-old-newspapers](projects/auroras-in-old-newspapers/) | How many aurora sites the Hungarian press adds to the catalogue for the largest storms of 1873–1918 |  |
-| [baby-sex-coin-flip](projects/baby-sex-coin-flip/) | Whether a child's sex tracks its older siblings' in nine US full-count censuses, 1850–1940 |  |
-| [deep-ocean-warming-from-quake-sound](projects/deep-ocean-warming-from-quake-sound/) | Whether repeating-earthquake sound at Diego Garcia resolves the Indian Ocean's yearly cycle and warming, 2015–2025 |  |
 | [dualist-hungary-electoral-violence](projects/dualist-hungary-electoral-violence/) | Where electoral violence was reported at Hungary's 1896 and 1905 elections, district by district, and what it tracked |  |
 | [freshwater-radiocarbon-offsets](projects/freshwater-radiocarbon-offsets/) | Whether bone nitrogen isotopes can flag medieval European radiocarbon dates skewed old by a fish diet |  |
 | [generational-amnesia-weather](projects/generational-amnesia-weather/) | Whether quiet spells of weather made Central Europe's hot summers look hotter in the record, 1500–1854 |  |
 | [hungary-fireballs-meteorite-falls](projects/hungary-fireballs-meteorite-falls/) | Which fireballs the Hungarian press reported, 1870–1939, and whether witnesses' bearings place their end points |  |
-| [hungary-phd-brain-drain](projects/hungary-phd-brain-drain/) | What share of Hungary's doctoral graduates of 2000–2024 work abroad, from public ORCID records |  |
-| [ionosphere-earthquake-warning](projects/ionosphere-earthquake-warning/) | Whether published ionospheric earthquake-precursor rules fire more often before M7+ earthquakes than at random times |  |
-| [kepler-false-positive-sources](projects/kepler-false-positive-sources/) | Which nearby star causes each Kepler false positive flagged for a displaced dip |  |
 | [offshore-wind-coastal-rain](projects/offshore-wind-coastal-rain/) | Whether offshore wind farms change rainfall on the coast beside them |  |
 | [sunquakes-per-flare](projects/sunquakes-per-flare/) | Whether automated detectors can find the sunquakes some solar flares launch |  |
-| [volcanic-skies-in-paintings](projects/volcanic-skies-in-paintings/) | Whether painted sunset skies turn redder after large volcanic eruptions in 9,936 dated landscapes |  |
 | [token-tax](projects/token-tax/) | What the same content costs in tokens in each of the 24 EU official languages, at input and output | [![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2F5E9UJ-blue)](https://doi.org/10.17605/OSF.IO/5E9UJ) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24784052-1682d4)](https://doi.org/10.5281/zenodo.24784052) |
 | [neowise-collision-afterglow-search](projects/neowise-collision-afterglow-search/) | Whether planetary collisions show as lasting infrared brightenings of Sun-like stars in NEOWISE | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24780128-1682d4)](https://doi.org/10.5281/zenodo.24780128) |
 | [quebec-boreal-forest-ring-map](projects/quebec-boreal-forest-ring-map/) | Where Quebec's boreal forest rings sit, what ground lies under them and whether detectors can find them | [![OSF](https://img.shields.io/badge/OSF-osf.io%2Fywrp3-blue)](https://osf.io/ywrp3) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24842059-1682d4)](https://doi.org/10.5281/zenodo.24842059) |
+| [ancient-star-catalogues-vs-gaia](projects/ancient-star-catalogues-vs-gaia/) | Whether any bright star was seen brighter in the old naked-eye catalogues than its modern magnitude predicts | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24881125-1682d4)](https://doi.org/10.5281/zenodo.24881125) |
+| [baby-sex-coin-flip](projects/baby-sex-coin-flip/) | Whether a child's sex tracks its older siblings' in nine US full-count censuses, 1850–1940 | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24881133-1682d4)](https://doi.org/10.5281/zenodo.24881133) |
+| [deep-ocean-warming-from-quake-sound](projects/deep-ocean-warming-from-quake-sound/) | Whether repeating-earthquake sound at Diego Garcia resolves the Indian Ocean's yearly cycle and warming, 2015–2025 | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24881139-1682d4)](https://doi.org/10.5281/zenodo.24881139) |
+| [hungary-phd-brain-drain](projects/hungary-phd-brain-drain/) | What share of Hungary's doctoral graduates of 2000–2024 work abroad, from public ORCID records | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24881153-1682d4)](https://doi.org/10.5281/zenodo.24881153) |
+| [ionosphere-earthquake-warning](projects/ionosphere-earthquake-warning/) | Whether published ionospheric earthquake-precursor rules fire more often before M7+ earthquakes than at random times | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24881157-1682d4)](https://doi.org/10.5281/zenodo.24881157) |
+| [kepler-false-positive-sources](projects/kepler-false-positive-sources/) | Which nearby star causes each Kepler false positive flagged for a displaced dip | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24881174-1682d4)](https://doi.org/10.5281/zenodo.24881174) |
+| [volcanic-skies-in-paintings](projects/volcanic-skies-in-paintings/) | Whether painted sunset skies turn redder after large volcanic eruptions in 9,936 dated landscapes | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24881178-1682d4)](https://doi.org/10.5281/zenodo.24881178) |
 <!-- /records -->
 
 ## Repository layout

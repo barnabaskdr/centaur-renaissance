@@ -1,23 +1,8 @@
 {
   "projects": [
     {
-      "folder": "ancient-star-catalogues-vs-gaia",
-      "question": "Whether any bright star was seen brighter in the old naked-eye catalogues than its modern magnitude predicts",
-      "outputs": []
-    },
-    {
       "folder": "auroras-in-old-newspapers",
       "question": "How many aurora sites the Hungarian press adds to the catalogue for the largest storms of 1873–1918",
-      "outputs": []
-    },
-    {
-      "folder": "baby-sex-coin-flip",
-      "question": "Whether a child's sex tracks its older siblings' in nine US full-count censuses, 1850–1940",
-      "outputs": []
-    },
-    {
-      "folder": "deep-ocean-warming-from-quake-sound",
-      "question": "Whether repeating-earthquake sound at Diego Garcia resolves the Indian Ocean's yearly cycle and warming, 2015–2025",
       "outputs": []
     },
     {
@@ -41,21 +26,6 @@
       "outputs": []
     },
     {
-      "folder": "hungary-phd-brain-drain",
-      "question": "What share of Hungary's doctoral graduates of 2000–2024 work abroad, from public ORCID records",
-      "outputs": []
-    },
-    {
-      "folder": "ionosphere-earthquake-warning",
-      "question": "Whether published ionospheric earthquake-precursor rules fire more often before M7+ earthquakes than at random times",
-      "outputs": []
-    },
-    {
-      "folder": "kepler-false-positive-sources",
-      "question": "Which nearby star causes each Kepler false positive flagged for a displaced dip",
-      "outputs": []
-    },
-    {
       "folder": "offshore-wind-coastal-rain",
       "question": "Whether offshore wind farms change rainfall on the coast beside them",
       "outputs": []
@@ -63,11 +33,6 @@
     {
       "folder": "sunquakes-per-flare",
       "question": "Whether automated detectors can find the sunquakes some solar flares launch",
-      "outputs": []
-    },
-    {
-      "folder": "volcanic-skies-in-paintings",
-      "question": "Whether painted sunset skies turn redder after large volcanic eruptions in 9,936 dated landscapes",
       "outputs": []
     },
     {
@@ -119,6 +84,90 @@
           "kind": "prereg",
           "date": "2026-12-04",
           "url": "https://osf.io/ywrp3"
+        }
+      ]
+    },
+    {
+      "folder": "ancient-star-catalogues-vs-gaia",
+      "question": "Whether any bright star was seen brighter in the old naked-eye catalogues than its modern magnitude predicts",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24881125"
+        }
+      ]
+    },
+    {
+      "folder": "baby-sex-coin-flip",
+      "question": "Whether a child's sex tracks its older siblings' in nine US full-count censuses, 1850–1940",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24881133"
+        }
+      ]
+    },
+    {
+      "folder": "deep-ocean-warming-from-quake-sound",
+      "question": "Whether repeating-earthquake sound at Diego Garcia resolves the Indian Ocean's yearly cycle and warming, 2015–2025",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24881139"
+        }
+      ]
+    },
+    {
+      "folder": "hungary-phd-brain-drain",
+      "question": "What share of Hungary's doctoral graduates of 2000–2024 work abroad, from public ORCID records",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24881153"
+        }
+      ]
+    },
+    {
+      "folder": "ionosphere-earthquake-warning",
+      "question": "Whether published ionospheric earthquake-precursor rules fire more often before M7+ earthquakes than at random times",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24881157"
+        }
+      ]
+    },
+    {
+      "folder": "kepler-false-positive-sources",
+      "question": "Which nearby star causes each Kepler false positive flagged for a displaced dip",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24881174"
+        }
+      ]
+    },
+    {
+      "folder": "volcanic-skies-in-paintings",
+      "question": "Whether painted sunset skies turn redder after large volcanic eruptions in 9,936 dated landscapes",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24881178"
         }
       ]
     }
