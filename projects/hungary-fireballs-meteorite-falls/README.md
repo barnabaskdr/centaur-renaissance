@@ -13,7 +13,7 @@ Each decade's coding rule was written down, dated, in `docs/`, most of them befo
 | `triangulate_paths.py` | Each best-seen event's overlap of vanishing sectors, track and path verdict, from the coded station bearings |
 | `coder_agreement.py` | A seeded sample for blind human recoding, and the human–model agreement |
 | `cold_read_checks.py` | Post hoc checks: the random-bearing null, the per-decade table and supplementary catalogue, bearing consistency, each path without its contested report |
-| `figures.py`, `post_figures.py` | The paper's end-point figure and the post's figures, from the logged results |
+| `figures.py` | The paper's end-point figure, from the logged results |
 
 ## Layout
 

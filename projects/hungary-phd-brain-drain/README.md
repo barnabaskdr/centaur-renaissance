@@ -13,7 +13,7 @@ The doctorate rule, the latest-employer rule, the training-origin split with its
 | `training_split` | The share split by pre-doctoral training (Hungary, abroad, unlisted) and reweighted to the national counts, the headline estimate |
 | `recent_and_field_cuts` | The Hungarian-trained share on recent employment records only, and by doctoral field |
 | `referee_checks` | Post hoc checks: stricter definitions of abroad, how a record was reachable, field mix, record update date, records naming a university only in text, a seeded audit sample |
-| `figures` | The paper's figure and the post's figures, from the logged results |
+| `figures` | The paper's figure, from the logged results |
 
 ## Layout
 

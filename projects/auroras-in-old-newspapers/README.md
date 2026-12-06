@@ -13,7 +13,6 @@ The reading rules for the ten largest storms, for ranks 11-40 and for the visibi
 | `analysis.storm_rerank_aah` | The 278 aa* storms of 1873-1918 reranked by the homogenised aa, and which cross the cuts |
 | `analysis.label_tally`, `analysis.press_against_aa` | Scoping tallies: hand labels per storm, and daily ANNO (Austrian newspaper) hit counts against daily aa |
 | `search.*` | Scoping queries against the Arcanum and ANNO search pages, with their pacing |
-| `post.figures` | The figures for the accompanying post |
 
 ## Layout
 
@@ -21,7 +20,6 @@ The reading rules for the ten largest storms, for ranks 11-40 and for the visibi
 src/press_auroras/
   analysis/  counts, map, moonlight, aa reranking, scoping tallies
   search/    Arcanum and ANNO search and snippet fetches
-  post/      the post's figures
 data/
   sightings.yaml       every first-hand report read in full, with page and wording
   places.yaml          town centres used for the map and edge test

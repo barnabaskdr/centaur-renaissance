@@ -1,7 +1,6 @@
 """Draw the note's figures into out/fig/. Figure 1: the Nias-box pairs' path-mean warming against the years between
 events, net of the yearly cycle, with the seismic and Argo trends, and both yearly cycles. Figure 2: a map of the pairs
-and the path to H08, and one pair's T waves. The post_* PNGs add the cycles alone, Argo's cycle by depth and the trend's
-variants (out/referee_*.log). Run from the probe folder: python -m hydrophone_warming.figures"""
+and the path to H08, and one pair's T waves. Run from the probe folder: python -m hydrophone_warming.figures"""
 
 import io
 import os
@@ -19,14 +18,8 @@ from hydrophone_warming.warming.template_matching import OUT as TM
 
 OUT = "out/fig"
 INK, INK2, BLUE, ORANGE = "#191919", "#666666", "#257de0", "#f47230"
-GREEN, SKY, TAN = "#009E73", "#56B4E9", "#c9b48a"
 ARGO = re.compile(r"trend \+([\d.]+) .*annual amplitude ([\d.]+) mK, warmest month ([\d.]+)")
 SEISMIC = re.compile(r"annual ([\d.]+) mK, warmest ([\d.]+)")
-CYCLE = re.compile(r"^Nias box: .*cycle ([\d.]+) mK \(cluster bootstrap 95% ([\d.]+) to ([\d.]+)\)", re.M)
-BAND = re.compile(r"^(\d+-\d+) dbar: Argo .*cycle ([\d.]+) mK peaking", re.M)
-VARIANT = re.compile(
-    r"^(.+?): (\d+) rows, \d+ clusters: ([+-][\d.]+) \+- [\d.]+ mK/yr \(95% ([+-][\d.]+) to ([+-][\d.]+)\)", re.M
-)
 
 
 def warming() -> None:
@@ -138,114 +131,7 @@ def setting() -> None:
     plt.close(fig)
 
 
-def _save(fig, *, name: str) -> None:
-    os.makedirs(OUT, exist_ok=True)
-    fig.savefig(f"{OUT}/{name}.png")
-    plt.close(fig)
-
-
-def explainer() -> None:
-    """Draw the post's sketch of the method: twin quakes, their sound across the ocean and its arrival shift."""
-    fig, (sea, arr) = plt.subplots(1, 2, figsize=(7.0, 3.2), constrained_layout=True, width_ratios=(2.4, 1))
-    sea.set(xlim=(0, 10), ylim=(-0.3, 5.4))
-    sea.axis("off")
-    x = np.linspace(0, 10, 400)
-    floor = np.interp(x, [0, 0.9, 2.0, 9.0, 9.35, 9.6, 10], [4.6, 4.6, 0.6, 0.6, 4.0, 4.3, 4.3])
-    floor += 0.1 * np.sin(3 * x) * ((x > 2.0) & (x < 9.0))
-    sea.fill_between(x, floor, 4.0, where=floor < 4.0, color=SKY, alpha=0.18, lw=0)
-    sea.fill_between(x, -0.3, floor, color=TAN, alpha=0.35, lw=0)
-    sea.plot(x, floor, color=INK2, lw=0.8)
-    sea.text(0.1, 3.7, "Sumatra", color=INK, fontsize=7.5, va="top")
-    sea.text(9.95, 4.45, "Diego Garcia", color=INK, fontsize=7.5, ha="right", va="bottom")
-    sea.plot([2.15, 2.35], [0.25, 0.25], "*", color=ORANGE, ms=9)
-    sea.text(2.25, 0.0, "two quakes in one spot, years apart", color=ORANGE, fontsize=7.5, va="top", ha="left")
-    sea.plot([0.75], [4.68], "v", color=INK, ms=5)
-    sea.plot([0.8, 2.15], [4.55, 0.35], color=INK2, lw=0.7, ls=(0, (2, 2)))
-    sea.text(0.15, 5.25, "land stations check the quakes are twins", color=INK, fontsize=7.5, va="top")
-    wave = np.linspace(2.6, 8.5, 300)
-    sea.plot([2.25, 2.6], [0.35, 2.5], color=BLUE, lw=1.2)
-    sea.plot(wave, 2.5 + 0.12 * np.sin(9 * wave), color=BLUE, lw=1.2)
-    sea.text(
-        5.4,
-        2.8,
-        "the sound crosses the ocean,\nfaster where the water is warmer",
-        color=BLUE,
-        fontsize=7.5,
-        ha="center",
-        va="bottom",
-    )
-    sea.plot([8.65, 8.65], [0.6, 2.5], color=INK2, lw=0.7)
-    sea.plot([8.65], [2.5], "o", color=INK, ms=5)
-    sea.text(8.5, 1.9, "hydrophone\n(underwater\nmicrophone)", color=INK, fontsize=7.5, ha="right", va="top")
-    sea.plot([3.6, 3.6], [1.2, 2.1], color=GREEN, lw=0.7, ls=(0, (2, 2)))
-    sea.plot([3.6], [1.15], "s", color=GREEN, ms=4)
-    sea.text(3.75, 1.15, "Argo float measures\ntemperature directly", color=GREEN, fontsize=7.5, va="center")
-    t = np.linspace(-3, 6, 400)
-    for off, shift, colour, label in ((1.4, 0.0, INK2, "quake A"), (0.0, -1.0, BLUE, "quake B, warmer ocean")):
-        env = np.exp(-((t - shift - 1.2) ** 2) / 1.2) * (t > shift - 0.5)
-        arr.plot(t, off + 0.5 * env * np.sin(7 * (t - shift)), color=colour, lw=0.9)
-        arr.text(-3, off + 0.62, label, color=colour, fontsize=7.5, va="bottom")
-        arr.plot([1.2 + shift] * 2, [off - 0.55, off + 0.55], color=colour, lw=0.6, ls=(0, (2, 2)))
-    arr.annotate("", (0.2, -0.85), xytext=(1.2, -0.85), arrowprops={"arrowstyle": "->", "color": BLUE, "lw": 0.9})
-    arr.text(0.7, -1.05, "arrives a little sooner", color=BLUE, fontsize=7.5, ha="center", va="top")
-    arr.set(xlim=(-3, 6), ylim=(-1.6, 2.4), yticks=[], xticks=[])
-    arr.spines[["left", "bottom"]].set_visible(False)
-    arr.set_title("What the hydrophone records", color=INK)
-    _save(fig, name="post_explainer")
-
-
-def post() -> None:
-    """Draw the post's single-panel figures into out/fig/."""
-    log = open("out/argo.log").read()
-    _, a_amp, a_peak = (float(x) for x in ARGO.findall(log)[0])
-    s_amp, s_peak = (float(x) for x in SEISMIC.findall(log)[0])
-    m = np.linspace(0, 12, 200)
-    fig, ax = plt.subplots(figsize=(5.0, 2.8), constrained_layout=True)
-    ax.plot(m, s_amp * np.cos(2 * np.pi * (m - s_peak) / 12), color=BLUE, lw=1.6)
-    ax.plot(m, a_amp * np.cos(2 * np.pi * (m - a_peak) / 12), color=ORANGE, lw=1.6, ls="--")
-    figstyle.label_at(ax, x=s_peak + 0.3, y=s_amp + 3, text="earthquake sound", colour=BLUE)
-    figstyle.label_at(ax, x=0.3, y=-47, text="Argo floats, 500–1500 m", colour=ORANGE)
-    ax.axhline(0, color=INK2, lw=0.5)
-    ax.set_xticks([0.5, 3.5, 6.5, 9.5], labels=["Jan", "Apr", "Jul", "Oct"])
-    ax.set(xlim=(0, 12), ylim=(-50, 50), ylabel="Path-mean temperature (mK)")
-    _save(fig, name="post_cycle")
-    ref = open("out/referee_argo.log").read()
-    bands = [(b, float(a)) for b, a in BAND.findall(ref) if b != "500-1500"]
-    amp, lo, hi = (float(x) for x in CYCLE.findall(open("out/referee_cycle.log").read())[0])
-    fig, ax = plt.subplots(figsize=(4.6, 2.8), constrained_layout=True)
-    ax.barh([f"{b} m" for b, _ in bands], [a for _, a in bands], color=ORANGE, height=0.55)
-    ax.axvspan(lo, hi, color=BLUE, alpha=0.15, lw=0)
-    ax.axvline(amp, color=BLUE, lw=1.4)
-    figstyle.label_at(ax, x=amp + 1.5, y=3.3, text="earthquake sound", colour=BLUE)
-    ax.invert_yaxis()
-    ax.set_xlabel("Size of the yearly cycle (mK)")
-    _save(fig, name="post_depth")
-    rows = VARIANT.findall(open("out/referee_pairs.log").read())
-    rows = [
-        r for i, r in enumerate(rows) if r[1:] not in [q[1:] for q in rows[:i]]
-    ]  # two outlier cuts drop the same pairs
-    names = {
-        "frozen fit, median over elements": "As fitted",
-        "joint fit, every element a row, clusters over events": "Every hydrophone a row",
-        "T CC >= 0.5": "Sound match ≥ 0.5",
-        "T CC >= 0.7": "Sound match ≥ 0.7",
-        "T CC >= 0.8": "Sound match ≥ 0.8",
-        "both events in ComCat (own locations)": "Both quakes catalogued",
-    }
-    fig, ax = plt.subplots(figsize=(5.0, 3.0), constrained_layout=True)
-    for i, (_name, _n, t, a, b) in enumerate(rows):
-        ax.plot([float(a), float(b)], [i, i], color=BLUE if i == 0 else INK2, lw=1.4)
-        ax.scatter(float(t), i, color=BLUE if i == 0 else INK2, s=22, zorder=2)
-    ax.set_yticks(range(len(rows)), labels=[names.get(r[0], "Two outlying pairs removed") for r in rows], fontsize=7)
-    ax.axvline(0, color=INK2, lw=0.6, ls="--")
-    ax.invert_yaxis()
-    ax.set_xlabel("Warming trend (mK per year), 95% interval")
-    _save(fig, name="post_variants")
-
-
 if __name__ == "__main__":
     figstyle.apply()
     warming()
     setting()
-    post()
-    explainer()

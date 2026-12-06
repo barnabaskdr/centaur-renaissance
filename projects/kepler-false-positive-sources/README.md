@@ -16,7 +16,7 @@ The culprit rule (a neighbour's eclipse at signal-to-noise 7 or more, over twice
 | `vetting.planet_like_culprits`, `vetting.archive_vetting`, `vetting.published_crossmatch`, `vetting.recall_bs2025` | The planet-sized culprits, their archive and Gaia vetting, and the match to published candidates |
 | `fpp/` | TRICERATOPS false-positive probabilities by scenario family, with the second and third seeds and their convergence |
 | `census.referee_rechecks`, `census.flag_counts` | Post hoc checks on the catalogue and the flag counts |
-| `census.catalogue`, `figures` | The 304-row catalogue and the paper's and post's figures |
+| `census.catalogue`, `figures` | The 304-row catalogue and the paper's figure |
 
 ## Layout
 
@@ -26,7 +26,7 @@ src/culprit_census/
   vetting/   centroid, odd-even, parent, archive and published-candidate checks
   blending/  the dilution and pixel-injection tests
   fpp/       TRICERATOPS false-positive probabilities
-  figures.py the paper's and the post's figures
+  figures.py the paper's figure
 data/manifest.yaml    every source's URL, version, sha256 and fetch date
 docs/literature.yaml  the works relied on
 ```

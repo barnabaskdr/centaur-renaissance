@@ -14,7 +14,7 @@ Each test's rule was frozen, dated, before it ran; each script's docstring names
 | `lowland_oak_sizes.py`, `lowland_difference_test.py` | The same test with lowland oak δ18O as the size, and each oak series' skill against instruments |
 | `replications/` | The test on Poland, the Low Countries, the Carpathian Basin, Wrocław and Zafra, the Yellow River Plain, and a phenological index as negative control |
 | `referee_checks.py` | Post hoc checks: false passes and power on simulated memory-free indices, other caps, prewhitened sizes, rain |
-| `figures.py`, `post_figures.py` | The note's and the post's figures, from the logged results |
+| `figures.py` | The note's figures, from the logged results |
 
 ## Layout
 

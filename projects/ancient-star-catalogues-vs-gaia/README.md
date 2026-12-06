@@ -15,7 +15,7 @@ Each search's ranking rule, threshold and shuffle count were fixed, dated, befor
 | `modern.pritchard_ocr_magnitudes` | Argelander's 1843 magnitudes, read from the OCR of Pritchard's 1885 reprint and matched to Hipparcos |
 | `modern.gould_test`, `modern.argelander_test` | Counts of steady single stars seen at least 0.5 mag too bright against too faint, for Gould and Argelander |
 | `report.referee_checks` | Post hoc checks: bootstrap, airmass term, ordered probit, fade injections, al-Sufi's whole catalogue, recovery curves for Gould and Argelander |
-| `report.theta_eridani_reach`, `report.figures`, `post.post_figures` | θ Eridani's offset and southern reach in each catalogue, and the paper's and post's figures |
+| `report.theta_eridani_reach`, `report.figures` | θ Eridani's offset and southern reach in each catalogue, and the paper's figures |
 
 ## Layout
 
@@ -24,7 +24,6 @@ src/star_fading/
   ranking/  the catalogue fits, vetting, repeat and epoch tests
   modern/   the Gould and Argelander tests and the Pritchard parse
   report/   the post hoc checks and the paper's figure
-  post/     the post's figures
 data/manifest.yaml    every source's URL, sha256 and fetch date
 docs/literature.yaml  the works relied on
 ```

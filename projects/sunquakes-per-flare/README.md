@@ -16,7 +16,7 @@ Each held-out test's rule was frozen, dated, before its windows were fetched; ea
 | `development_rerun.py`, `detector_retune.py`, `flare_centred_rerun.py`, `centring_comparison.py` | The retune on the spent development windows only |
 | `strong_flare_test.py`, `weak_flare_test.py` | The held-out tests at M4.7 and above, and below it |
 | `referee_checks.py` | Post hoc checks: exact intervals, the chance a good detector passes, quiet-window levels and flare-against-own-null signs |
-| `figures.py`, `post/post_figures.py` | The note's and the post's figures, from the logged scores |
+| `figures.py` | The note's figure, from the logged scores |
 
 ## Layout
 
@@ -25,7 +25,6 @@ src/sunquake_census/
   sources/   the catalogue, flare positions and Dopplergram fetchers
   method/    the reproduce check and the detectors, with synthetic injections
   heldout/   the frozen tests, the development retune, the run script for the compute host and the post hoc checks
-  post/      the post's figures
   figures.py the note's figure
 data/h1/     the held-out window plans, kernels and travel times the compute host read
 data/manifest.yaml every source's URL, version and fetch date

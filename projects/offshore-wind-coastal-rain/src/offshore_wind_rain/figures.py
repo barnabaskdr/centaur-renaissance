@@ -1,6 +1,5 @@
 """Draw the note's figures into out/fig/: the design schematic (fig1_design) and, from the result files, each frozen
-test's pooled change and the eight IMERG sea events against their placebo bands (fig2_bands). The post_* PNGs redraw
-those panels singly, the coastal control per farm and the IMERG test's power, for the Substack post.
+test's pooled change and the eight IMERG sea events against their placebo bands (fig2_bands).
 Run from the research root: uv run src/lab.py run offshore-wind-coastal-rain src/offshore_wind_rain/figures.py"""
 
 import os
@@ -8,12 +7,11 @@ import re
 
 import matplotlib.pyplot as plt
 import numpy as np
-from matplotlib.patches import Circle, FancyArrowPatch, Polygon, Rectangle
+from matplotlib.patches import FancyArrowPatch, Polygon, Rectangle
 from probe_common import figstyle
 
 OUT = "out/fig"
 INK, INK2, BLUE, ORANGE = "#191919", "#666666", "#257de0", "#f47230"
-FAINT = figstyle.FAINT
 POOLED = re.compile(
     r"pooled (?:farm-minus-control )?change ([-+][\d.]+)%; (?:permutation|placebo) 95% band "
     r"([-+][\d.]+) to ([-+][\d.]+)%"
@@ -31,13 +29,6 @@ SHORT = {
     "Robin Rigg East": "Robin Rigg",
     "Rodsand II": "Rødsand II",
     "Amrumbank West": "Helgoland farms",
-}
-CONTROL = re.compile(r"^(.+?) \((\d{4})\): farm coast ([-+][\d.]+)%, control coast ([-+][\d.]+)%", re.M)
-INJECT = re.compile(r"^inject ([-+]\d+)% of downwind rain: detected in ([\d.]+)", re.M)
-FARM = {
-    "Hornsea Project 2 (HOW02) Wind Farm": "Hornsea 2",
-    "Seagreen Phase 1 Windfarm": "Seagreen",
-    "Hollandse Kust (Noord)": "Hollandse Kust Noord",
 }
 EVENT = re.compile(r"^(.+?) \((\d{4})\): .*?change ([-+][\d.]+)%; .*?2\.5-97\.5% ([-+][\d.]+) to ([-+][\d.]+)%", re.M)
 
@@ -131,110 +122,7 @@ def bands() -> None:
     _save(fig, name="fig2_bands")
 
 
-def post_single() -> None:
-    """Redraw the two panels of fig2_bands as single figures for the post."""
-    for name, draw in (("post_sea_events", _events), ("post_tests", _tests)):
-        fig, ax = plt.subplots(figsize=(5.6, 3.0), constrained_layout=True)
-        draw(ax)
-        _save(fig, name=name, pdf=False)
-
-
-def _cloud(ax, *, x: float, y: float, streaks: int) -> None:
-    for dx, dy, r in ((-0.45, 0, 0.32), (0, 0.15, 0.42), (0.45, 0, 0.32), (0.2, -0.1, 0.3), (-0.2, -0.1, 0.3)):
-        ax.add_patch(Circle((x + dx, y + dy), r, color="#d4d8de", lw=0))
-    for i in range(streaks):
-        sx = x - 0.5 + i * (1.0 / max(streaks - 1, 1))
-        ax.plot([sx, sx - 0.12], [y - 0.45, y - 1.05], color=BLUE, lw=1.0)
-
-
-def _turbine(ax, *, x: float, base: float) -> None:
-    hub = base + 1.3
-    ax.plot([x, x], [base, hub], color=INK, lw=1.1)
-    for a in (90, 210, 330):
-        ax.plot([x, x + 0.38 * np.cos(np.radians(a))], [hub, hub + 0.38 * np.sin(np.radians(a))], color=INK, lw=0.9)
-
-
-def worry() -> None:
-    """Sketch the question for the post: turbines slow the wind, and a model shifts rain from coast to farms."""
-    fig, ax = plt.subplots(figsize=(7.0, 3.2), constrained_layout=True)
-    ax.set(xlim=(0, 10), ylim=(0, 5), xticks=[], yticks=[])
-    for side in ax.spines.values():
-        side.set_visible(False)
-    ax.add_patch(Rectangle((0, 0), 7.4, 0.6, color="#cfe0f3", lw=0))
-    ax.add_patch(Polygon([(7.4, 0), (10, 0), (10, 0.95), (7.6, 0.8), (7.4, 0.6)], color="#e9e4d8", lw=0))
-    ax.text(3.0, 0.22, "sea", fontsize=7, color=INK2, ha="center")
-    ax.text(8.8, 0.3, "coast", fontsize=7, color=INK2, ha="center")
-    for x in (2.0, 3.0, 4.0):
-        _turbine(ax, x=x, base=0.6)
-    for y in (1.3, 1.75):
-        ax.add_patch(FancyArrowPatch((0.15, y), (1.6, y), arrowstyle="-|>", mutation_scale=9, color=INK, lw=1.2))
-        ax.add_patch(FancyArrowPatch((4.75, y), (5.35, y), arrowstyle="-|>", mutation_scale=7, color=INK2, lw=0.9))
-        ax.add_patch(FancyArrowPatch((5.85, y), (6.45, y), arrowstyle="-|>", mutation_scale=7, color=INK2, lw=0.9))
-    ax.text(0.15, 2.0, "wind off the sea", fontsize=7, color=INK)
-    ax.text(5.6, 2.0, "slower wind behind\nthe turbines (the wake)", fontsize=7, color=INK2, ha="center")
-    _cloud(ax, x=3.0, y=3.95, streaks=6)
-    _cloud(ax, x=8.7, y=3.95, streaks=2)
-    ax.text(3.0, 4.65, "in the model: more rain over the farms", fontsize=7, color=BLUE, ha="center")
-    ax.text(8.7, 4.65, "in the model: less rain on the coast", fontsize=7, color=ORANGE, ha="center")
-    ax.text(
-        5.85,
-        3.3,
-        "My question: did measured rain\nchange after real farms opened?",
-        fontsize=7,
-        color=INK,
-        ha="center",
-        weight="bold",
-    )
-    ax.set_title(
-        "The worry: wind farms slow the wind, and in a climate model the coast gets less rain",
-        loc="left",
-        fontsize=8,
-        color=INK,
-    )
-    _save(fig, name="post_worry", pdf=False)
-
-
-def coast_control() -> None:
-    """Draw each farm's coastal change beside the farm-free coast's over the same years."""
-    rows = CONTROL.findall(open("out/control.txt").read())
-    fig, ax = plt.subplots(figsize=(5.6, 2.6), constrained_layout=True)
-    for y, (_name, _year, farm, control) in enumerate(rows[::-1]):
-        ax.plot([float(farm), float(control)], [y, y], color=FAINT, lw=1.5, zorder=1)
-        ax.scatter(float(farm), y, color=BLUE, s=28, zorder=2)
-        ax.scatter(float(control), y, color=INK2, marker="D", s=22, zorder=2)
-    ax.axvline(0, color=INK2, lw=0.8)
-    ax.set_yticks(range(len(rows)), labels=[f"{FARM.get(n, n)} ({yr})" for n, yr, *_ in rows[::-1]], fontsize=7)
-    ax.set_xlabel("Change in rain on onshore-wind days, after opening (%)")
-    top = len(rows) - 1
-    figstyle.label_at(ax, x=float(rows[0][2]), y=top + 0.45, text="coast near the farm", colour=BLUE, ha="center")
-    figstyle.label_at(ax, x=float(rows[0][3]), y=top + 0.45, text="coast with no farm", colour=INK2, ha="center")
-    ax.set_ylim(-0.6, top + 0.8)
-    _save(fig, name="post_coast_control", pdf=False)
-
-
-def power() -> None:
-    """Draw the share of placebo draws in which an injected change is detected, by its size."""
-    hits = [(int(v), float(f)) for v, f in INJECT.findall(open("out/referee_power.log").read())]
-    fig, ax = plt.subplots(figsize=(5.0, 2.8), constrained_layout=True)
-    for sign, colour, label in ((-1, ORANGE, "drier"), (1, BLUE, "wetter")):
-        pts = sorted((abs(v), 100 * f) for v, f in hits if v * sign > 0)
-        ax.plot(*zip(*pts, strict=True), marker="o", color=colour, ms=4, lw=1.4)
-        figstyle.label_at(ax, x=pts[0][0], y=pts[0][1], text=label, colour=colour, ha="right")
-    ax.axhline(95, color=INK2, lw=0.8, ls=":")
-    ax.set(
-        xlim=(0, 16),
-        ylim=(0, 105),
-        xlabel="Change added to downwind rain (%)",
-        ylabel="Placebo draws where it is detected (%)",
-    )
-    _save(fig, name="post_power", pdf=False)
-
-
 if __name__ == "__main__":
     figstyle.apply()
     design()
     bands()
-    post_single()
-    worry()
-    coast_control()
-    power()

@@ -17,7 +17,6 @@ dependencies = [
     "pandas==2.3.3",
     "pillow==13.0.0",
     "polars==2.2.0",
-    "python-substack==0.10.0",
     "pyyaml==6.0.4",
     "scipy==1.18.1",
     "torch==2.15.0",

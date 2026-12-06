@@ -19,7 +19,6 @@ dependencies = [
     "pillow==13.0.0",
     "polars==2.2.0",
     "pyarrow==26.0.1",
-    "python-substack==0.10.0",
     "pyyaml==6.0.4",
     "scipy==1.18.1",
     "skypatrol==0.6.21",

@@ -15,7 +15,7 @@ Each test's rule was frozen, dated, before the run or the data it scores were re
 | `warming.referee_checks` | Post hoc checks: joint element fit, outliers, cycle skips, correlation lines, an intercept, the seismic-minus-Argo test and the cluster-robust cycle test |
 | `pairs.named_pair_t_delays`, `pairs.pair_waveforms` | T-wave delays and waveform overlays for named pairs |
 | `pairs.ascension_large_pairs`, `pairs.comcat_pairs`, `access.*` | The second-path survey: South Sandwich to Ascension and other open hydrophone paths |
-| `figures` | The paper's two figures and the post's figures, from the logged results |
+| `figures` | The paper's two figures, from the logged results |
 
 ## Layout
 
