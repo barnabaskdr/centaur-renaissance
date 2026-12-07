@@ -66,6 +66,7 @@ for f in (
     "data/new-views-finland.json",
     "data/new-views-sweden.json",
     "data/new-views-relabel.json",
+    "data/new-views-replica.json",
 ):  # off-dot rounds
     dots |= {v["view"]: v for v in json.load(open(f))}
 views: list[dict] = []
