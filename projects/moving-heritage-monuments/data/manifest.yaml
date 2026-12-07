@@ -1,0 +1,85 @@
+# Inputs of the note's runs. A tile set's sha256 is the sha256 of `shasum -a 256 *` run in its folder, so one line pins
+# every zip; register files not on disk when this was written (2026-12-01) carry only what probe.md recorded at fetch.
+- name: EGMS Ortho (L3) 2020–2025, vertical (U) and east–west (E), Hungary, 17 tiles
+  url: https://egms.land.copernicus.eu/ (signed-in Explorer archive download)
+  file: dl/
+  fetched: 2026-11-24
+  files: 34
+  size_kb: 1104376
+  sha256: bdf64bb49bb1cd73dfd6bea0e192bade21cc590da06640b6799b67743607a02f
+  terms: Copernicus Land Monitoring Service data policy, credit and modification statement in the note
+- name: EGMS Ortho (L3) 2020–2025, vertical, Netherlands, 11 tiles
+  url: https://egms.land.copernicus.eu/
+  file: dl_nl/
+  fetched: 2026-11-24
+  files: 11
+  size_kb: 765720
+  sha256: 19e337ddc11889f38c79df2587cbd90c570a87204ae7694062093519305962c9
+  terms: as above
+- name: EGMS Ortho (L3) 2020–2025, vertical and east–west, England, 25 tiles
+  url: https://egms.land.copernicus.eu/
+  file: dl_en/
+  fetched: 2026-11-25
+  files: 50
+  size_kb: 2537152
+  sha256: aa65de0f4242938dbfdc3782fe2d0087338b73f4daeb937f26bd2252d8bb357a
+  terms: as above
+- name: Rijksmonumenten, PDOK INSPIRE protected-sites ATOM download
+  url: https://service.pdok.nl/rce/beschermde-gebieden-cultuurhistorie/atom/downloads/Inspire_RCE.zip
+  file: rce/points.csv (not on disk 2026-12-01)
+  fetched: 2026-11-24
+  size_kb: 12500
+  rows: 63603
+  sha256: c0b7b7f9 (prefix only, as probe.md recorded it)
+  terms: CC BY 4.0, attribution to Rijksdienst voor het Cultureel Erfgoed
+- name: Historic England, National Heritage List for England, Listed Building points
+  url: https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/0
+  file: nhle/points.csv (not on disk 2026-12-01; src/heritage_subsidence/england_register_fetch.py refetches)
+  fetched: 2026-11-24
+  rows: 379688
+  sha256: null
+  terms: Open Government Licence v3.0, © Historic England, contains Ordnance Survey data
+- name: Műemlékem.hu national-protection list and map points
+  url: https://www.muemlekem.hu/
+  file: muemlekem/national_ids.txt (not on disk 2026-12-01)
+  fetched: 2026-11-24
+  rows: 10955
+  sha256: null
+  terms: imprint forbids third-party use of the coordinates; site granted use by email 2026-12-07, crediting Műemlékem.hu (online, with links); ids only deposited, never points
+- name: OpenStreetMap extract, Hungary (Geofabrik)
+  url: https://download.geofabrik.de/europe/hungary-latest.osm.pbf
+  file: data/hungary-latest.osm.pbf
+  fetched: 2026-11-29
+  size_kb: 323800
+  sha256: f7071e6b8a80f4dc9a34a94c2845ac9b4b82de1e015a6324f68926e1d44a0d65
+  terms: ODbL, © OpenStreetMap contributors
+- name: OpenStreetMap extract, Netherlands (Geofabrik)
+  url: https://download.geofabrik.de/europe/netherlands-latest.osm.pbf
+  file: data/netherlands-latest.osm.pbf
+  fetched: 2026-11-30
+  size_kb: 1380844
+  sha256: c8af622ec4348142742aae0c17c2f5121f3316eb89e5adcb0e70e2bb7990bf75
+  terms: ODbL, © OpenStreetMap contributors
+- name: OpenStreetMap extract, England (Geofabrik)
+  url: https://download.geofabrik.de/europe/united-kingdom/england-latest.osm.pbf
+  file: data/england-latest.osm.pbf
+  fetched: 2026-11-30
+  size_kb: 1679692
+  sha256: 4954c17fa5bee4ff493906542b7d5c1916e7d9b817d844337485fa9122e9e621
+  terms: ODbL, © OpenStreetMap contributors
+- name: Wikidata items with a heritage designation (P1435) and a coordinate, 44 EGMS-area countries
+  url: https://qlever.dev/api/wikidata (QLever SPARQL mirror; src/heritage_subsidence/europe/register_fetch.py refetches)
+  file: dl/wikidata/points.csv
+  fetched: 2026-12-05
+  size_kb: 90851
+  rows: 1329010
+  sha256: 25153bd2b0283a70c87fbbb99b014c48bca91713076808dd3eb0d43d50ed2f9b
+  terms: CC0 1.0 (Wikidata)
+- name: EGMS Ortho (L3) 2020–2025, vertical (U), every served 100 km tile over the register, 706 tiles
+  url: https://egms.land.copernicus.eu/ (signed-in archive download; src/heritage_subsidence/europe/tiles_fetch.py)
+  file: dl/eu/ (sha256 of `shasum -a 256 *.zip`, since the folder also holds the cells/ cache)
+  fetched: 2026-12-05
+  files: 706
+  size_kb: 35408192
+  sha256: 72a9ce192bae7afa4945f6e8bd66c8fd456d013d9f92ca14e64d8a2372baad04
+  terms: Copernicus Land Monitoring Service data policy, credit and modification statement in the note
