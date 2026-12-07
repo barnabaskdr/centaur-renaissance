@@ -140,6 +140,7 @@ Each script's docstring gives its usage. The view and fetch scripts read Quebec'
 | Code release | 1.0.0 | 2026-12-04 | [10.5281/zenodo.24807559](https://doi.org/10.5281/zenodo.24807559) |
 | Code release | 1.1.0 | 2026-12-04 | [10.5281/zenodo.24842059](https://doi.org/10.5281/zenodo.24842059) |
 | Preregistration |  | 2026-12-04 | [osf.io/ywrp3](https://osf.io/ywrp3) |
+| Preprint | 1 | 2026-12-07 | [10.22541/essoar.15013488/v1](https://doi.org/10.22541/essoar.15013488/v1) |
 
 The latest code release is 1.1.0, [10.5281/zenodo.24842059](https://doi.org/10.5281/zenodo.24842059).
 <!-- /records -->
