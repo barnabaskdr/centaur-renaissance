@@ -18,13 +18,13 @@ COUNTER_STYLE = {
     "gpt": ("OpenAI", "#191919", "s"),  # the logo's black
     "gemini": ("Google", "#4285f4", "^"),
 }
-CLOSED, OPEN = "#7a7a7a", "#8e44ad"  # grey and purple, no vendor's colour, so figure 2 reads as no vendor
+CLOSED, OPEN = "#555555", "#8e44ad"  # grey and purple, no vendor's colour, so figure 2 reads as no vendor
 OPEN_MODELS = {"deepseek-v4-pro-0813", "qwen3.8-27b", "gpt-oss-120b", "mistral-small-2603"}
 SOURCES = (("ntrex", "article", "News"), ("eurlex", "act", "Whole EU acts"))
 NAMES = {lang.iso: lang.name for lang in languages()}
 
 plt.rcParams.update(
-    {"font.size": 8, "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2, "ytick.color": INK2}
+    {"font.size": 9, "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2, "ytick.color": INK2}
 )
 
 
@@ -56,7 +56,7 @@ def input_premium(ratios: pl.DataFrame) -> None:
         ax.axvline(1.0, color=INK2, lw=0.8)
         ax.axhspan(order.index("hu") - 0.5, order.index("hu") + 0.5, color="#f0f0f0", zorder=0)
         ax.grid(axis="y", color=RULE, lw=0.4)
-        ax.set_title(title, loc="left", fontsize=9, color=INK)
+        ax.set_title(title, loc="left", fontsize=10, color=INK)
         ax.set_xlabel("Input tokens relative to English (English = 1)")
         ax.spines[["top", "right"]].set_visible(False)
     axs[0].set_yticks(range(len(order)), [NAMES[lang] for lang in order])
@@ -78,7 +78,7 @@ def output_vs_input() -> None:
         # Shape and fill carry the split as well as colour: grey filled discs against hollow purple triangles.
         rows = both.filter(~pl.col("open"))
         ax.scatter(
-            rows["input"], rows["total"], s=12, color=CLOSED, marker="o", alpha=0.6, lw=0, label="Closed models (5)"
+            rows["input"], rows["total"], s=12, color=CLOSED, marker="o", alpha=0.7, lw=0, label="Closed models (5)"
         )
         rows = both.filter(pl.col("open"))
         ax.scatter(
@@ -98,16 +98,16 @@ def output_vs_input() -> None:
         ax.set_ylim(lo, hi)
         ax.set_xscale("log")
         ax.set_yscale("log")
-        ticks = [t for t in (0.75, 1, 1.25, 1.5, 2, 3, 4) if lo <= t <= hi]
+        ticks = [t for t in (0.75, 1, 1.5, 2, 3, 4) if lo <= t <= hi]
         ax.set_xticks(ticks, [f"{t:g}" for t in ticks], minor=False)
         ax.set_yticks(ticks, [f"{t:g}" for t in ticks], minor=False)
         ax.minorticks_off()
         ax.set_aspect("equal")
-        ax.set_title(title, loc="left", fontsize=9, color=INK)
-        ax.set_xlabel("Input tokens of the same requests, relative to English")
+        ax.set_title(title, loc="left", fontsize=10, color=INK)
+        ax.set_xlabel("Input tokens of the same requests,\nrelative to English (log scale)")
         ax.spines[["top", "right"]].set_visible(False)
-    axs[0].set_ylabel("Output tokens relative to English")
-    fig.legend(*axs[0].get_legend_handles_labels(), frameon=False, loc="outside lower center", ncol=4, fontsize=7)
+    axs[0].set_ylabel("Output tokens relative to English (log scale)")
+    fig.legend(*axs[0].get_legend_handles_labels(), frameon=False, loc="outside lower center", ncol=2)
     save(fig=fig, name="fig2_output_vs_input")
 
 
