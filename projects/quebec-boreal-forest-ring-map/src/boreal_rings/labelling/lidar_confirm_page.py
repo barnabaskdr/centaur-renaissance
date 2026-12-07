@@ -16,7 +16,8 @@ from PIL import Image
 HALF_KM, N = 1.25, 1000
 labels_path, out = sys.argv[1], sys.argv[2]
 sat = "sat" in sys.argv[3:]
-blind = sat or "blind" in sys.argv[3:]  # blind: no coordinates or literature dots shown
+outside = "outside" in sys.argv[3:]  # outside: blind, with a guide for a labeller new to the project
+blind = sat or outside or "blind" in sys.argv[3:]  # blind: no coordinates or literature dots shown
 csv_name = next(
     (a[4:] for a in sys.argv[3:] if a.startswith("csv=")), f"ring-{os.path.basename(os.path.normpath(out))}"
 )
@@ -25,6 +26,23 @@ SAT_LEGEND = """<li><b>Left image:</b> an older satellite capture of the same sq
 sometimes snow), picked as the sharp one least like the right image. A ring is a thin circle of a different tone, often
 100–300 m across. Wide dark or light blobs are bogs, clear-cuts or water.</li>
 <li><b>Right image:</b> today's Esri World Imagery photo.</li>
+"""
+OUTSIDE_GUIDE = """<div class="lg"><b>What to do.</b> Each view is a 2.5 km square of boreal forest in western Quebec, north
+up, from the province's 1 m lidar. Mark every forest ring you see: a closed circle, roughly 50–800 m across, of lower or
+sparser trees than the forest just inside and just outside it. Some views hold several rings and many hold none; the
+order is shuffled.
+<ul>
+<li><b>Left image:</b> smoothed canopy height. Tall forest is light, open ground dark; a ring is a thin <b>dark
+circle</b>. Wide dark blobs are bogs, clear-cuts or water, not rings.</li>
+<li><b>Right image:</b> raw canopy height. White is open ground; grey, then orange, then pink are taller trees. A ring is
+a thin white or grey circle.</li>
+<li><b>To mark a ring</b>, click its centre (default size), or press on the centre and drag to its edge. Click a ring
+again to remove it. Hold <b>Space</b> or press <b>H</b> to see under your circles.</li>
+<li><b>No ring</b> or <b>Unsure</b> settles a whole view; <b>Looks right ✓</b> records the view as done with the rings
+you drew (or none). ↓ or → goes to the next view.</li>
+</ul>
+Your marks are saved in this browser, so you can stop and come back. At the end press <b>Download CSV</b> and send the
+file back.</div>
 """
 os.makedirs(f"{out}/img", exist_ok=True)
 labels = json.load(open(labels_path))
@@ -177,5 +195,10 @@ if blind:
     html = html.replace('<span class="m">${v.lat.toFixed(4)}, ${v.lon.toFixed(4)}</span>', "")
     html = html.replace("v.his?'you, first pass':'Claude'", "v.his?'you, first pass':'start'")
     html = html.replace("</style>", ".d{display:none}</style>", 1)
+if outside:
+    html = re.sub(r'<div class="lg">.*?</div>\n<div id="list">', lambda _: OUTSIDE_GUIDE + '<div id="list">', html,
+                  count=1, flags=re.S)  # fmt: skip
+    html = html.replace(f"<b>Ring calls, {len(views)} dots</b>", f"<b>Forest rings, {len(views)} views</b>")
+    html = html.replace("Back to Claude's", "Clear view").replace("'you, first pass':'start'", "'':'start'")
 open(f"{out}/review.html", "w").write(html)
 print(f"✅ {len(views)} views, {sum(len(v['rings']) for v in views)} rings → {out}/review.html")

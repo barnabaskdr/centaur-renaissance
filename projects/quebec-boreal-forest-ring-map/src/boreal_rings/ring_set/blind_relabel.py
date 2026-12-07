@@ -1,7 +1,7 @@
 """Blind repeat labelling of the ring map: 40 labelled Quebec views holding a ring, 40 empty dot, random or dense views
 and 20 ring-blind views, shuffled as rl000-rl099 with no rings or coordinates shown; `score` compares the new rings
 with data/ring-confirm-all.csv. Rule: probe.md's relabel freeze of 2026-11-30. Run from the probe folder:
-uv run python -m boreal_rings.ring_set.blind_relabel [score CSV]"""
+uv run python -m boreal_rings.ring_set.blind_relabel [score CSV | outside]"""
 
 import csv
 import json
@@ -16,6 +16,7 @@ from boreal_rings.ring_set.ring_control_circles import M_LAT, m_lon
 
 N_EACH, N_BLIND, SEED, HIT_R = 40, 20, 20261130, 0.5  # a new ring matches an old one within 0.5 radii
 VIEWS, OUT = "data/new-views-relabel.json", "data/lidar-review-relabel"
+SECOND = "data/lidar-review-second"  # the outside labeller's copy of the same views
 
 
 def build() -> None:
@@ -52,6 +53,12 @@ def build() -> None:
     subprocess.run(cmd, check=True)
 
 
+def outside() -> None:
+    """Build the same blind views as a page for a second, outside labeller, exported as ring-second-labeller.csv."""
+    cmd = [sys.executable, "-m", "boreal_rings.labelling.lidar_confirm_page", f"{VIEWS}.labels", SECOND, "outside"]
+    subprocess.run([*cmd, "csv=ring-second-labeller"], check=True)
+
+
 def score(path: str) -> None:
     """Compare the relabelled rings with the original labels."""
     views = {v["view"]: v for v in json.load(open(VIEWS))}
@@ -81,4 +88,4 @@ def score(path: str) -> None:
 
 
 if __name__ == "__main__":
-    score(sys.argv[2]) if sys.argv[1:2] == ["score"] else build()
+    {"score": lambda: score(sys.argv[2]), "outside": outside}.get(sys.argv[1] if sys.argv[1:] else "", build)()
