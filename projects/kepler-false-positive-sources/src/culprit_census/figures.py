@@ -17,7 +17,8 @@ DEEP_PPM = 50_000
 
 def culprits() -> None:
     """Plot each kept culprit's depth against its KOI's depth and write the culprit figure."""
-    rows = list(csv.DictReader(open("out/catalogue.csv")))
+    with open("out/catalogue.csv") as fh:
+        rows = list(csv.DictReader(fh))
     kept = [r for r in rows if r["flag_leak"] == r["flag_off_ephemeris"] == r["flag_contradicted"] == "0"]
     groups = (
         ("other culprits", [r for r in kept if r["planet_sized_vetting"] != "candidate"], BLUE, "o", 3),

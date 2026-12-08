@@ -130,3 +130,105 @@
   depth: title
   claim: "Cited in the draft: [!question] CLMS asks that a dataset be cited with its DOI. DataCite holds DOIs for the Ortho releases up to 2019–2023 (vertical: 10.2909/9abe5dd1-3639-4aeb-a8de-ec2eb2f7fc93) but "
   role: data
+- probe: moving-heritage-monuments
+  id: https://nora.nerc.ac.uk/id/eprint/516970/
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Cigna and Tapete 2017, PROTHEGO D.02.01: InSAR coverage of 399 European UNESCO World Heritage sites; 147 had existing InSAR data or literature by end 2016."
+  role: precedent
+- probe: moving-heritage-monuments
+  id: 10.1016/j.procs.2024.06.403
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Shahbazi et al. 2024: EGMS deformation gradients turned into a continent-level differential-deformation map of buildings in general, not heritage."
+  role: competitor
+- probe: moving-heritage-monuments
+  id: 10.1007/s41748-025-00885-8
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Verberne et al. 2025: InSAR with data assimilation separates shallow soil from gas-extraction subsidence in the Beemster polder, a Dutch UNESCO site."
+  role: precedent
+- probe: moving-heritage-monuments
+  id: 10.1016/j.prostr.2025.12.132
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Coccimiglio et al. 2026: pre-processed EGMS against custom displacement processing for masonry heritage buildings; EGMS limits site-level analysis."
+  role: precedent
+- probe: moving-heritage-monuments
+  id: 10.1038/s41597-022-01547-4
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Maus et al. 2022: global mining-area polygons (v2, 44,929 polygons) digitised from satellite imagery; the Europe mine test's second extraction layer."
+  role: method
+- probe: moving-heritage-monuments
+  id: 10.5194/isprs-annals-x-1-w1-2023-739-2023
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Yang et al. 2023: EGMS and MTInSAR over long-term hard-coal subsidence in a Ruhr city, with building damage; city scale, no heritage, no control test."
+  role: precedent
+- probe: moving-heritage-monuments
+  id: 10.1016/j.ijdrr.2026.106558
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Bonì et al. 2026: regional EGMS screening workflow for urban differential subsidence risk in Emilia-Romagna, buildings in general."
+  role: precedent
+- probe: moving-heritage-monuments
+  id: 10.1007/s11069-020-04417-7
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Valagussa et al. 2020: PROTHEGO multi-risk ranking of Europe's UNESCO sites by landslide, seismic and volcanic hazard maps; no ground-motion data."
+  role: precedent
+- probe: moving-heritage-monuments
+  id: 10.1038/s41893-026-01918-4
+  retrieved: 2026-12-08
+  depth: title
+  claim: "Koster et al. 2026: Europe-wide review of land subsidence causes (groundwater, mining, hydrocarbons, soft soils) and their management; no heritage ranking."
+  role: precedent
+- probe: moving-heritage-monuments
+  id: https://jisdm2025.gik.kit.edu/downloads/JISDM2025_Palama_et_al.pdf
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Palamà et al. 2025: European map of EGMS active deformation areas classified into slope, landslide and subsidence, subsidence trained on Polish mining areas; no heritage ranking or extraction-proximity test."
+  role: competitor
+- probe: moving-heritage-monuments
+  id: 10.1007/s40789-022-00541-w
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Przyłucka et al. 2022: twenty years of InSAR map mining subsidence across the Upper Silesian Coal Basin as one connected area."
+  role: precedent
+- probe: moving-heritage-monuments
+  id: 10.3390/rs18101548
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Sokoła-Szewioła et al. 2026: EGMS and PSInSAR agree with levelling to under 1 mm over a flooded Upper Silesian mine."
+  role: precedent
+- probe: moving-heritage-monuments
+  id: https://provinciegroningen.bestuurlijkeinformatie.nl/Document/View/91947d77-abfa-4c49-b2be-f1f0f13f09a5
+  retrieved: 2026-12-08
+  depth: full
+  claim: "Provincie Groningen 2024: the Nedmag salt-extraction bowl has sunk about 66 cm at its centre, growing 2–2.5 cm a year."
+  role: precedent
+- probe: moving-heritage-monuments
+  id: https://downloads.rijkswaterstaatdata.nl/insar_bodembeweging/
+  retrieved: 2026-12-07
+  depth: full
+  claim: "Rijkswaterstaat 2026: national Sentinel-1 InSAR tracks 2015–2020 and NAP levelling, CC0, used as the frozen Dutch check."
+  role: method
+- probe: moving-heritage-monuments
+  id: https://services-eu1.arcgis.com/Qn4lKcPDVHNivEyr/arcgis/rest/services/
+  retrieved: 2026-12-07
+  depth: full
+  claim: "The Coal Authority 2026: Development High and Low Risk Area layers outline England's coal mining reporting area (OGL v3.0)."
+  role: method
+- probe: moving-heritage-monuments
+  id: 10.1016/j.rse.2026.115389
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Crosetto et al. 2026: a decade of EGMS Sentinel-1 observations, standardised across European borders; no heritage screen"
+  role: precedent
+- probe: moving-heritage-monuments
+  id: 10.5194/egusphere-egu26-18341
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Hammad and Stouthamer 2026: machine learning on EGMS projects subsidence and structural-damage risk of shallow-foundation buildings in Gouda and Krimpenerwaard; buildings in general, not heritage"
+  role: competitor

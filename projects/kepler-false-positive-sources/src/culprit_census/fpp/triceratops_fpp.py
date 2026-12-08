@@ -5,6 +5,7 @@ Arguments: VETTING_TXT CENSUS_JSONL GAIA_CSV OUT_JSONL [KOI…] | controls CONTR
 
 import csv
 import io
+import itertools
 import json
 import os
 import random
@@ -14,6 +15,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
 import lightkurve
 import numpy as np
@@ -98,9 +100,11 @@ def _trilegal(koi: str, *, ra: float, dec: float) -> str:
 def _positions(vet: str, *, census: str) -> dict[str, dict]:
     fname = f"{WORK}/{os.path.basename(vet)}.positions.csv"
     if not os.path.exists(fname):
-        culprits = {tuple(ln.split()[:2]) for ln in open(vet) if ln.rstrip().endswith("-> candidate")}
-        ids = sorted({s["gaia"].split()[-1] for ln in open(census) for rec in [json.loads(ln)] for s in rec["srcs"]
-                      if (rec["koi"], s["fname"]) in culprits and s.get("gaia")})  # fmt: skip
+        with open(vet) as fh:
+            culprits = {tuple(ln.split()[:2]) for ln in fh if ln.rstrip().endswith("-> candidate")}
+        with open(census) as fh:
+            ids = sorted({s["gaia"].split()[-1] for ln in fh for rec in [json.loads(ln)] for s in rec["srcs"]
+                          if (rec["koi"], s["fname"]) in culprits and s.get("gaia")})  # fmt: skip
         query = f"SELECT source_id, ra, dec, parallax FROM gaiadr3.gaia_source WHERE source_id IN ({','.join(ids)})"
         with open(fname, "w") as f:
             w = csv.DictWriter(f, fieldnames=["source_id", "ra", "dec", "parallax"])
@@ -113,25 +117,28 @@ def prefetch(vet: str, *, census: str) -> None:
     """Fetch each candidate field's TRILEGAL population in turn, before the parallel runs."""
     os.makedirs(WORK, exist_ok=True)
     where = _positions(vet, census=census)
-    culprits = {(ln.split()[0], ln.split()[1]) for ln in open(vet) if ln.rstrip().endswith("-> candidate")}
-    for line in open(census):
-        rec = json.loads(line)
-        for s in rec["srcs"]:
-            if (rec["koi"], s["fname"]) in culprits:
-                pos = where[s["gaia"].split()[-1]]
-                try:
-                    print(rec["koi"], _trilegal(rec["koi"], ra=float(pos["ra"]), dec=float(pos["dec"])), flush=True)
-                except RuntimeError as err:
-                    print(rec["koi"], err, flush=True)
+    with open(vet) as fh:
+        culprits = {(ln.split()[0], ln.split()[1]) for ln in fh if ln.rstrip().endswith("-> candidate")}
+    with open(census) as fh:
+        for line in fh:
+            rec = json.loads(line)
+            for s in rec["srcs"]:
+                if (rec["koi"], s["fname"]) in culprits:
+                    pos = where[s["gaia"].split()[-1]]
+                    try:
+                        print(rec["koi"], _trilegal(rec["koi"], ra=float(pos["ra"]), dec=float(pos["dec"])), flush=True)
+                    except RuntimeError as err:
+                        print(rec["koi"], err, flush=True)
 
 
 def controls(path: str, *, vet_out: str, census_out: str) -> None:
     """Draw the seeded confirmed-planet controls and write them in the candidate files' shapes."""
-    ok = [
-        c
-        for c in json.load(open(path))
-        if c["srcs"] and c["srcs"][0].get("snr", 0) >= MIN_SNR and c["srcs"][0].get("depth", 0) > 0
-    ]
+    with open(path) as fh:
+        ok = [
+            c
+            for c in json.load(fh)
+            if c["srcs"] and c["srcs"][0].get("snr", 0) >= MIN_SNR and c["srcs"][0].get("depth", 0) > 0
+        ]
     pick = random.Random(SEED).sample(sorted(ok, key=lambda c: c["koi"]), N_CONTROLS)
     with open(vet_out, "w") as v, open(census_out, "w") as c:
         for p in pick:
@@ -143,17 +150,24 @@ def main() -> None:
     """Run TRICERATOPS on each candidate culprit and append its FPP, NFPP and call to OUT_JSONL."""
     vet, census, gaia_csv, out = sys.argv[1:5]
     only = set(sys.argv[5:])
-    cands = [ln.split()[:2] for ln in open(vet) if ln.rstrip().endswith("-> candidate")]
+    with open(vet) as fh:
+        cands = [ln.split()[:2] for ln in fh if ln.rstrip().endswith("-> candidate")]
     cands = [c for c in cands if not only or c[0] in only]
-    done = {r["koi"] for r in map(json.loads, open(out)) if "error" not in r} if os.path.exists(out) else set()
+    done = (
+        {r["koi"] for r in map(json.loads, Path(out).read_text().splitlines()) if "error" not in r}
+        if os.path.exists(out)
+        else set()
+    )
     os.makedirs(WORK, exist_ok=True)
     src = {}
-    for line in open(census):
-        rec = json.loads(line)
-        for s in rec["srcs"]:
-            src[(rec["koi"], s["fname"])] = (rec["kepid"], s)
+    with open(census) as fh:
+        for line in fh:
+            rec = json.loads(line)
+            for s in rec["srcs"]:
+                src[(rec["koi"], s["fname"])] = (rec["kepid"], s)
     where = _positions(vet, census=census)
-    gp = {r["source_id"]: r for r in csv.DictReader(open(gaia_csv))}
+    with open(gaia_csv) as fh:
+        gp = {r["source_id"]: r for r in csv.DictReader(fh)}
     kois = ",".join(f"'{k}'" for k, _ in cands)
     eph = {r["kepoi_name"]: r for r in _tap(NEA, query="SELECT kepoi_name, koi_period, koi_time0bk, koi_duration "
                                             f"FROM cumulative WHERE kepoi_name IN ({kois})")}  # fmt: skip
@@ -164,7 +178,8 @@ def main() -> None:
             row = _one(koi, culprit=culprit, src=src, gp=gp, eph=eph, where=where)
         except (OSError, RuntimeError, ValueError, IndexError, RemoteServiceError) as err:
             row = {"koi": koi, "culprit": culprit, "error": f"{type(err).__name__}: {err}"[:300]}
-        open(out, "a").write(json.dumps(row) + "\n")
+        with open(out, "a") as fh:
+            fh.write(json.dumps(row) + "\n")
         print(json.dumps(row), flush=True)
 
 
@@ -206,7 +221,7 @@ def _one(koi: str, *, culprit: str, src: dict, gp: dict, eph: dict, where: dict)
     call = "validated" if fpp < VALIDATED else "likely planet" if fpp < LIKELY else "likely false positive"
     return {"koi": koi, "culprit": culprit, "tic": int(st.loc[0, "ID"]), "fpp": fpp, "nfpp": nfpp, "call": call,
             "degenerate": bool(tr.FPP_degenerate), "quarter": quarter, "points": len(ph),
-            "seconds": [round(b - a) for a, b in zip(clock, clock[1:], strict=False)]}  # fmt: skip
+            "seconds": [round(b - a) for a, b in itertools.pairwise(clock)]}  # fmt: skip
 
 
 if __name__ == "__main__":

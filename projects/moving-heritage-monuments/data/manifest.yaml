@@ -83,3 +83,45 @@
   size_kb: 35408192
   sha256: 72a9ce192bae7afa4945f6e8bd66c8fd456d013d9f92ca14e64d8a2372baad04
   terms: Copernicus Land Monitoring Service data policy, credit and modification statement in the note
+- name: NAP benchmarks within 3.2 km of the 40 Dutch flags, with every levelled height (Rijkswaterstaat WFS nap and nap_tabel)
+  url: https://geo.rijkswaterstaat.nl/services/ogc/gdr/nap/ows
+  file: dl/nap/points.csv
+  fetched: 2026-12-07
+  size_kb: 179
+  sha256: 4e05764bab242439a44f7dae782aada7cb4ca19ee834bd5566f671773b4711bd
+  terms: CC0
+- name: NAP levelled heights for those benchmarks (nap_tabel:nap_historie_tabel)
+  url: https://geo.rijkswaterstaat.nl/services/ogc/gdr/nap_tabel/ows
+  file: dl/nap/heights.csv
+  fetched: 2026-12-07
+  size_kb: 1482
+  sha256: 3e32da0c6ad42469e15f8225305497b4abdf30a48d0b036eb3f746886fcabc8a
+  terms: CC0
+- name: Rijkswaterstaat national Sentinel-1 InSAR points, 2015–2020, six tracks, every map sheet within 3.2 km of a Dutch flag, reduced to the points in reach (validation/rws_insar_fetch.py)
+  url: https://downloads.rijkswaterstaatdata.nl/insar_bodembeweging/topbladen/
+  file: dl/rws/ (sha256 of `shasum -a 256 *.parquet`)
+  fetched: 2026-12-07
+  files: 6
+  size_kb: 122540
+  sha256: 88b84ea887b79eb6b9181e14d4421586e1c8661f4e804e28caf08453e384c982
+  terms: CC0
+- name: OpenStreetMap mineshafts, adits and quarries (man_made=mineshaft|adit, landuse=quarry; nodes, ways, relations at their centre) per Europe flag country, via Overpass (europe/extraction_fetch.py)
+  url: https://overpass-api.de/api/interpreter
+  file: dl/extraction/osm/ (sha256 of `cat *.csv`, files in name order)
+  fetched: 2026-12-08
+  files: 11
+  size_kb: 3008
+  sha256: 67b8d7cf6d21183d5078f7f7a3ad0ccec0b890110481cfafd1ac515639ef9df3
+  terms: ODbL
+- name: Maus et al. 2022 global mining polygons, version 2 (PANGAEA 942325)
+  url: https://download.pangaea.de/dataset/942325/files/global_mining_polygons_v2.gpkg
+  file: dl/extraction/global_mining_polygons_v2.gpkg
+  fetched: 2026-12-08
+  size_kb: 24080
+  sha256: 6936e2743a21ba952b4de3e4b6f77099a0aa4479f7e2639d9d1b0787876a3ea1
+  terms: CC-BY-SA-4.0
+- name: Geofabrik OpenStreetMap country extracts (Germany and metropolitan France by region), building way centroids only
+  url: https://download.geofabrik.de/europe/
+  file: dl/osm/<cc>_buildings.npy
+  fetched: 2026-12-08
+  terms: ODbL

@@ -7,7 +7,8 @@ import sys
 
 import numpy as np
 
-res = json.load(open(sys.argv[1]))
+with open(sys.argv[1]) as fh:
+    res = json.load(fh)
 SNR = 7.0
 tally = {}
 for r in res:

@@ -19,10 +19,11 @@ def main() -> None:
     """Print each fitted KOI's outlier count and largest deviation beside its recorded FPP."""
     runs = {}
     for path in sorted(glob.glob(f"{sys.argv[1]}/*.jsonl")):
-        for line in open(path):
-            r = json.loads(line)
-            if "error" not in r:
-                runs[(r["koi"], r["culprit"])] = r["fpp"]
+        with open(path) as fh:
+            for line in fh:
+                r = json.loads(line)
+                if "error" not in r:
+                    runs[(r["koi"], r["culprit"])] = r["fpp"]
     kois = ",".join(sorted({f"'{k}'" for k, _ in runs}))
     eph = {r["kepoi_name"]: r for r in _tap(NEA, query="SELECT kepoi_name, koi_period, koi_time0bk, koi_duration "
                                             f"FROM cumulative WHERE kepoi_name IN ({kois})")}  # fmt: skip

@@ -36,27 +36,29 @@ def _epoch_ok(a: dict, *, b: dict) -> bool:
 def main() -> None:
     """Print each unnamed neighbour KOI with any KOI parent candidate beyond 30 arcsec, then the tally."""
     cls_path, unnamed_path, cum_path = sys.argv[1:4]
-    unnamed = set(open(unnamed_path).read().split())
+    with open(unnamed_path) as fh2:
+        unnamed = set(fh2.read().split())
     with open(cum_path, newline="") as fh:
         cum = [r for r in csv.DictReader(fh) if r["koi_period"] and r["ra"]]
     by_name = {r["kepoi_name"]: r for r in cum}
     found = total = 0
-    for line in open(cls_path):
-        if not (m := LINE.match(line)) or m[1] not in unnamed:
-            continue
-        total += 1
-        me = by_name[m[1]]
-        hits = []
-        for r in cum:
-            if r["kepid"] == me["kepid"] or abs(float(r["dec"]) - float(me["dec"])) > RADIUS_ARCSEC / 3600:
+    with open(cls_path) as fh2:
+        for line in fh2:
+            if not (m := LINE.match(line)) or m[1] not in unnamed:
                 continue
-            sep = _sep(me, b=r)
-            ratio = _ratio(float(me["koi_period"]), p2=float(r["koi_period"]))
-            if 30 < sep <= RADIUS_ARCSEC and ratio and _epoch_ok(me, b=r):
-                hits.append(f'{r["kepoi_name"]} {sep:.0f}" {ratio} {r["koi_disposition"]}')
-        if hits:
-            found += 1
-            print(f'{m[1]} culprit {m[2]} at {m[3]}": {"; ".join(hits)}')
+            total += 1
+            me = by_name[m[1]]
+            hits = []
+            for r in cum:
+                if r["kepid"] == me["kepid"] or abs(float(r["dec"]) - float(me["dec"])) > RADIUS_ARCSEC / 3600:
+                    continue
+                sep = _sep(me, b=r)
+                ratio = _ratio(float(me["koi_period"]), p2=float(r["koi_period"]))
+                if 30 < sep <= RADIUS_ARCSEC and ratio and _epoch_ok(me, b=r):
+                    hits.append(f'{r["kepoi_name"]} {sep:.0f}" {ratio} {r["koi_disposition"]}')
+            if hits:
+                found += 1
+                print(f'{m[1]} culprit {m[2]} at {m[3]}": {"; ".join(hits)}')
     print(f"unnamed neighbour KOIs {total}; with a KOI parent candidate beyond 30 arcsec {found}")
 
 

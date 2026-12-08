@@ -23,3 +23,31 @@
   url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/educ_uoe_grad02
   fetched: 2026-11-29
   licence: Eurostat reuse policy, CC BY 4.0; queried live by src/doctorates_abroad/referee_checks.py
+- name: Hungarian education ministry FIR higher-education statistics, graduates by institution and level (tables 3.6.2, 3.6.2.1, 3.3), 2008–2023
+  url: https://kir.oktatas.hu/download/fir/   # each file by its name below; index at https://dari.oktatas.hu/firstat.index
+  fetched: 2026-12-07
+  licence: Hungarian public-sector statistics, no licence stated; institution counts summed by src/doctorates_abroad/degree_shares.py
+  convert: uv run --no-project --with openpyxl --with xlrd python -I (first sheet to out/fir/csv/<stem>.csv; openpyxl data_only, xlrd for .xls)
+  files:
+    - {path: results/fir/fir_stat2020_3_3.xlsx, bytes: 674779, sha256: 523f8831cf2fbf3b8e8547d5ee6024fee6fcfc6c2c9db9a9e245465c9209977a}
+    - {path: results/fir/fir_stat2021_3_3.xlsx, bytes: 387936, sha256: b5b7bdfcd10a91231bb1b48466a00fea31935ea0a9a84c152a15200e1673cfc4}
+    - {path: results/fir/fir_stat2022_3_3.xlsx, bytes: 360852, sha256: a464dd7359454baa811b07109a831898793bdd51e1d3deea5b190e6fdee378fb}
+    - {path: results/fir/fir_stat2023_1_14.xlsx, bytes: 21536, sha256: 50bf228b2fad76c8a42870e8b58f2d664d1900b415da5fbb193d633fae18fada}
+    - {path: results/fir/fir_stat2023_3_3.xlsx, bytes: 348599, sha256: 176362d3667bff8eef25a708f17709ed69c192b2fed098c5dd337259829f25a8}
+    - {path: results/fir/stat2008_362o.xls, bytes: 70144, sha256: 7f1030f3380402b2d0ac4949f4498d41bfeface75c2607d162f0184407afc448}
+    - {path: results/fir/stat2009_3621.xls, bytes: 76288, sha256: 51eb68b5f16f54c61860e2bfac8504555e59ea1f3f00811a08996c5d125a1e4d}
+    - {path: results/fir/stat2010_362_o.xls, bytes: 101376, sha256: 5f36cfd159750f74d119886b635bdbe7eed688ec44904c6785e1c2b4cee46114}
+    - {path: results/fir/stat2011_362_o.xlsx, bytes: 39030, sha256: d3d54b549bfa3463912492a8360dcd8bb0ea402bf24b099eaf418a171e103a2f}
+    - {path: results/fir/stat2012_362_o.xlsx, bytes: 34184, sha256: 4b0ff65e3c0c5cae1e1da6f7f97e33f5b475b261e43dbc0226513ac273e7b6d8}
+    - {path: results/fir/stat2013_3_6_2_1.xlsx, bytes: 43902, sha256: 83b7bd60760dc3bb0b49010f1940ab38313ff8ab3bcb32f506bb9be1decb7c1b}
+    - {path: results/fir/stat2014_3_6_2_1.xlsx, bytes: 43467, sha256: b5ed24836b47b24db83164f2c0a36cfcc048bf4e9f398250fcd5494f66135d68}
+    - {path: results/fir/stat2015_3_6_2_1.xlsx, bytes: 41372, sha256: b202168d905e381bc6f1b09bcc69c500cee2f387dcef943b72ca3d2052ee1f41}
+    - {path: results/fir/stat2016_3_6_2_1.xlsx, bytes: 43253, sha256: 5cdd90afe0aab9aa9e2cf5ef0db4099252f8f15f384bb211921386c6a98e582c}
+    - {path: results/fir/stat2017_3_6_2_1.xlsx, bytes: 42542, sha256: 810f5e6c68592eecc504b2b52ff5fa9c065a1aa0ebf73bfd97599e48cd8cca81}
+    - {path: results/fir/stat2018_3_6_2_1.xlsx, bytes: 45397, sha256: 648c38655e47d2fe03ea4a1b1dcf45dd14a534faf786a896c2907f5f1aaffe99}
+    - {path: results/fir/stat2019_1_14.xlsx, bytes: 19492, sha256: adb3876723091401d1f0d2ceffcc4b863e79a0bcc336184bd7eb7518288df3bc}
+    - {path: results/fir/stat2019_3_6_2_1.xlsx, bytes: 43702, sha256: 0efc19fa73e9d34ce8d1a1b8ec1aa697daea4ace2d221dc93cdb388aaf7d5610}
+- name: National Doctoral Council register of doctoral defences (doktori.hu), one page per defence by id
+  url: https://doktori.hu/doktori-vedesek/
+  fetched: 2026-12-08
+  licence: none stated; public register, robots.txt allows all agents with content signal ai-train=no. Read by src/doctorates_abroad/register_fetch.py into dl/register.sqlite, undeposited (it names living people)

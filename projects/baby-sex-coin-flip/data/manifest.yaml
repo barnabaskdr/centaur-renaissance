@@ -65,3 +65,19 @@
     usa_00012.cbk: a4aa7978dadbbafb512bb64579887ab61b8f5066f93767d4780b335634d58c03
     usa_00013.cbk: cc7a1c37b1f2153b772c643326d65609c1236fbdd0f3ef6d3c46ebff12dce6c1
     usa_00014.cbk: 9631b68c4d67a4bd8c19a4e838fc8aadd0e3f376d85cf1450d9ba13848ff8b7c
+- name: Census Tree 1900-1910 crosswalk (openICPSR 193302 V1.1), IPUMS HISTID pairs for men and women; the inner zips hold Deflate64 CSVs (the men's wrapped in zstd), unpacked by src/sibling_sex/crosswalk_unpack.py
+  url: openICPSR project 193302 V1.1, downloaded by the author in the browser (the site answers scripts with 403)
+  file: out/census-tree/ICPSR_193302-V1.1.zip
+  fetched: 2026-12-07
+  size_kb: 2028371
+  rows: 47360251
+  sha256: dc4db0b6c72ecce59fe691601b10e6c75e30836e79e9333038eb1d994679c526
+  terms: openICPSR terms of use; research use, no redistribution of the links
+- name: IPUMS USA extracts 17 and 18, the 1900 (us1900m) and 1910 (us1910m) full counts requested with HISTID for the Census Tree join; byte-identical to extracts 5 and 4 (same sha256), which already carried HISTID
+  url: https://api.ipums.org/extracts/17 and /18?collection=usa&version=2 (download links behind the account's API key)
+  file: dl/usa_00017.csv.gz, dl/usa_00018.csv.gz
+  fetched: 2026-12-07
+  size_kb: 2242405, 2728511
+  sha256: 075c49890bc9447f4bf118021342e20bb4fd0cc9fbe70cb4b82b6c09a09b9596, 8678e1ea044a2e56973df1eae92fb26813794da6770f07aa648add1de4674d02
+  terms: IPUMS full-count terms; research use only, no redistribution of records, only aggregates leave this machine
+  codebooks_sha256: ed85a2190953ead7d2f74bf3ea78143f30ce2422ef6a6cab1e3b8504210f84f1 (usa_00017.cbk), 32799892bec3313a67cf182c3381349c4e06ca3d5ead93f08b9de0efc11bd585 (usa_00018.cbk)

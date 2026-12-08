@@ -13,7 +13,8 @@ from astropy.io import fits
 from astropy.table import Table
 
 nns = Table.read("data/kois-nns.fits")
-rows = list(csv.DictReader(open("data/cumulative.csv")))
+with open("data/cumulative.csv") as fh:
+    rows = list(csv.DictReader(fh))
 co = [
     r
     for r in rows
@@ -111,4 +112,5 @@ for label, group in (("fp", pick), ("confirmed", ctrl)):
             )
         )
         print(label, r["kepoi_name"], len(srcs), flush=True)
-json.dump(res, open("out/sample.json", "w"), indent=1, default=float)
+with open("out/sample.json", "w") as fh:
+    json.dump(res, fh, indent=1, default=float)

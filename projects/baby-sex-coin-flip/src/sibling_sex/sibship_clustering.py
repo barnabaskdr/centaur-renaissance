@@ -24,7 +24,7 @@ def families(src: Path = SRC, *, shuffle: bool = SHUFFLE, extra: tuple[str, ...]
     """One row per child: mother id, birth order (oldest first), sex as 1 for a boy; mothers with tied ages dropped."""
     cols = ["SERIAL", "PERNUM", "MOMLOC", "STEPMOM", "SEX", "AGE", "STATEFIP", *extra]
     cols += [c for c in FLAG_COLS if c in pl.read_csv(src, n_rows=1).columns]
-    people = pl.read_csv(src, columns=cols, schema_overrides={c: pl.Int64 for c in cols})
+    people = pl.read_csv(src, columns=cols, schema_overrides=dict.fromkeys(cols, pl.Int64))
     kids = people.filter(
         (pl.col("MOMLOC") > 0)
         & (pl.col("STEPMOM") == 0)
@@ -35,7 +35,7 @@ def families(src: Path = SRC, *, shuffle: bool = SHUFFLE, extra: tuple[str, ...]
     kids = kids.with_columns(
         mom=pl.col("SERIAL") * 1000 + pl.col("MOMLOC"),
         boy=(pl.col("SEX") == 1).cast(pl.Int8),
-        ed=pl.col("STATEFIP") * 100_000 + pl.col(next((c for c in ("ENUMDIST", "COUNTYICP") if c in cols), "STATEFIP")),
+        ed=pl.col("STATEFIP") * 10**10 + pl.col(next((c for c in ("ENUMDIST", "COUNTYICP") if c in cols), "STATEFIP")),
         allocated=(pl.col("QSEX") + pl.col("QAGE") > 0) if "QSEX" in cols else pl.lit(False),
     ).select("mom", "AGE", "boy", "ed", "allocated", *extra)
     per = kids.group_by("mom").agg(n=pl.len(), ages=pl.col("AGE").n_unique(), alloc=pl.col("allocated").any())

@@ -110,12 +110,13 @@ def _test(out_dir: pathlib.Path, *, kp_path: str, dst_dir: str, catalogues: list
     kp, dst = _kp_f107(kp_path), _dst(dst_dir)
     quakes = set()
     for path in catalogues:
-        for r in csv.DictReader(open(path)):
-            if (
-                float(r["mag"]) >= MIN_MAG
-                and _km(EPICENTRE, b=(float(r["latitude"]), float(r["longitude"]))) <= EXCLUDE_KM
-            ):
-                quakes.add(dt.date.fromisoformat(r["time"][:10]))
+        with open(path) as fh:
+            for r in csv.DictReader(fh):
+                if (
+                    float(r["mag"]) >= MIN_MAG
+                    and _km(EPICENTRE, b=(float(r["latitude"]), float(r["longitude"]))) <= EXCLUDE_KM
+                ):
+                    quakes.add(dt.date.fromisoformat(r["time"][:10]))
     dist: dict[str, float] = {}
     pna: dict[str, dict[dt.date, tuple]] = {}
     drot: dict[str, dict[dt.date, float]] = {}
@@ -134,7 +135,7 @@ def _test(out_dir: pathlib.Path, *, kp_path: str, dst_dir: str, catalogues: list
     for s in sorted(dist, key=lambda s: dist[s]):
         d, r = _depth(pna[s], ref=NOTO), _drot_peak(drot[s], ref=NOTO)
         fires = any(pna[s][x][1] for x in (NOTO - dt.timedelta(days=k) for k in range(1, WINDOW + 1)) if x in pna[s])
-        print(f"{s:7s} {dist[s]:5.0f}  {'unscorable' if d is None else f'{d:13.2f}'}  {str(fires):5s}  "
+        print(f"{s:7s} {dist[s]:5.0f}  {'unscorable' if d is None else f'{d:13.2f}'}  {fires!s:5s}  "
               f"{'unscorable' if r is None else f'{r:14.1f}'}")  # fmt: skip
     pool = [d for d in span if all(abs((d - q).days) > EXCLUDE_DAYS for q in quakes)]
     random.Random(SEED).shuffle(pool)

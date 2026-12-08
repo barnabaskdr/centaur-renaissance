@@ -13,7 +13,8 @@ D, OUT = sys.argv[1], sys.argv[2]
 
 def read_ionex(path):
     """Read a gzipped IONEX file's TEC maps and grid."""
-    lines = gzip.open(path, "rt").read().splitlines()
+    with gzip.open(path, "rt") as fh:
+        lines = fh.read().splitlines()
     exp, i = -1, 0
     la1 = la2 = dla = lo1 = lo2 = dlo = float("nan")
     for i, ln in enumerate(lines):  # noqa: B007 - i marks the header end after the loop
@@ -26,7 +27,7 @@ def read_ionex(path):
             lo1, lo2, dlo = map(float, ln[:60].split())
         if lab == "END OF HEADER":
             break
-    nlat, nlon = int(round((la2 - la1) / dla)) + 1, int(round((lo2 - lo1) / dlo)) + 1
+    nlat, nlon = round((la2 - la1) / dla) + 1, round((lo2 - lo1) / dlo) + 1
     maps, row, rowvals, ep, in_map = [], None, [], None, False
     cur = np.full((nlat, nlon), np.nan)
     for ln in lines[i + 1 :]:
@@ -39,7 +40,7 @@ def read_ionex(path):
         elif lab == "LAT/LON1/LON2/DLON/H":
             if row is not None:
                 cur[row] = rowvals[:nlon]
-            row = int(round((float(ln[2:8]) - la1) / dla))
+            row = round((float(ln[2:8]) - la1) / dla)
             rowvals = []
         elif lab == "END OF TEC MAP":
             if row is None:
@@ -70,7 +71,7 @@ for p in sorted(glob.glob(f"{D}/COD0OPS*_GIM.INX.gz")):
     if len(hourly) != 24:
         continue
     if arr is None:
-        arr = np.full((n, 24) + maps[0][1].shape, np.nan, np.float32)
+        arr = np.full((n, 24, *maps[0][1].shape), np.nan, np.float32)
     arr[(day - d0).days] = np.stack([hourly[h] for h in range(24)])
 if arr is None:
     raise SystemExit("no day with all 24 hourly maps")

@@ -30,18 +30,20 @@ ERF = np.vectorize(math.erf)
 
 def _culprits(census: str, *, xmatch: str) -> tuple[dict, dict]:
     cls, culprit = {}, {}
-    for line in open(xmatch):
-        parts = [p.strip() for p in line.split("|")]
-        if len(parts) > 7 and parts[0].startswith("K"):
-            cls[parts[0]], culprit[parts[0]] = parts[7].split(":")[0], parts[1]
+    with open(xmatch) as fh:
+        for line in fh:
+            parts = [p.strip() for p in line.split("|")]
+            if len(parts) > 7 and parts[0].startswith("K"):
+                cls[parts[0]], culprit[parts[0]] = parts[7].split(":")[0], parts[1]
     rows = {}
-    for line in open(census):
-        r = json.loads(line)
-        if cls.get(r["koi"]) in ("none", "same") and r["koi"] not in SET_ASIDE:
-            src = next((s for s in r["srcs"] if s["fname"] == culprit[r["koi"]]), None)
-            host = next((s for s in r["srcs"] if s["dist"] == 0), None)
-            if src and host and "depth" in src and "depth" in host and src.get("gaia"):
-                rows[r["koi"]] = r | {"src": src, "host": host, "cls": cls[r["koi"]]}
+    with open(census) as fh:
+        for line in fh:
+            r = json.loads(line)
+            if cls.get(r["koi"]) in ("none", "same") and r["koi"] not in SET_ASIDE:
+                src = next((s for s in r["srcs"] if s["fname"] == culprit[r["koi"]]), None)
+                host = next((s for s in r["srcs"] if s["dist"] == 0), None)
+                if src and host and "depth" in src and "depth" in host and src.get("gaia"):
+                    rows[r["koi"]] = r | {"src": src, "host": host, "cls": cls[r["koi"]]}
     return rows, cls
 
 
@@ -92,7 +94,8 @@ def _one(row: dict, *, pos: tuple[float, float]) -> dict:
 def fetch(rows: dict, out_path: str) -> None:
     """Append one line per KOI to out_path until BUDGET_S."""
     try:
-        done = {json.loads(line)["koi"] for line in open(out_path)}
+        with open(out_path) as fh:
+            done = {json.loads(line)["koi"] for line in fh}
     except FileNotFoundError:
         done = set()
     todo = [r for k, r in rows.items() if k not in done]
@@ -123,14 +126,15 @@ def fetch(rows: dict, out_path: str) -> None:
 def score(rows: dict, out_path: str) -> None:
     """Print the calibrator band and the unnamed culprits inside it."""
     ratio = {}
-    for line in open(out_path):
-        r = json.loads(line)
-        row, qs = rows[r["koi"]], r["quarters"]
-        if qs and row["src"]["flux"] > 0 and row["host"]["flux"] > 0 and row["koi_depth"] > 0:
-            src, host = row["src"], row["host"]
-            pred = [src["depth"] * q["fc"] * src["flux"] / (host["flux"] * q["flfrc"]) for q in qs]
-            if float(np.median(pred)) > 0:
-                ratio[r["koi"]] = math.log10(float(np.median(pred)) / row["koi_depth"])
+    with open(out_path) as fh:
+        for line in fh:
+            r = json.loads(line)
+            row, qs = rows[r["koi"]], r["quarters"]
+            if qs and row["src"]["flux"] > 0 and row["host"]["flux"] > 0 and row["koi_depth"] > 0:
+                src, host = row["src"], row["host"]
+                pred = [src["depth"] * q["fc"] * src["flux"] / (host["flux"] * q["flfrc"]) for q in qs]
+                if float(np.median(pred)) > 0:
+                    ratio[r["koi"]] = math.log10(float(np.median(pred)) / row["koi_depth"])
     cal = np.array([v for k, v in ratio.items() if rows[k]["cls"] == "same"])
     new = {k: v for k, v in ratio.items() if rows[k]["cls"] == "none"}
     lo, hi = np.percentile(cal, [5, 95])

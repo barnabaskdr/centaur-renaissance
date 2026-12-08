@@ -25,7 +25,8 @@ def sunsets() -> None:
     """Draw Zerefos's Table B1 log R/G by year and the after-minus-before sky colour per eruption."""
     fig, axs = plt.subplots(1, 2, figsize=(7.0, 3.0), constrained_layout=True, gridspec_kw={"width_ratios": (1.3, 1)})
     ax = axs[0]
-    rows = [(int(r["year"]), math.log(float(r["rg"]))) for r in csv.DictReader(open(f"{RES}/zerefos/table_b1.csv"))]
+    with open(f"{RES}/zerefos/table_b1.csv") as fh:
+        rows = [(int(r["year"]), math.log(float(r["rg"]))) for r in csv.DictReader(fh)]
     after = [a for _, a, _ in EVENTS.values()]
     for lo, hi in after:
         ax.axvspan(lo - 0.5, hi + 0.5, color=ORANGE, alpha=0.12, lw=0)
@@ -38,7 +39,8 @@ def sunsets() -> None:
     ax.legend(frameon=False, fontsize=7, loc="upper left")
     ax.set_title("a  Zerefos et al. (2007), their own values", loc="left", fontsize=8, color=INK)
     ax = axs[1]
-    est = list(csv.DictReader(open(f"{RES}/intervals.csv")))
+    with open(f"{RES}/intervals.csv") as fh:
+        est = list(csv.DictReader(fh))
     labels = [r["label"].replace(", stratified", "").replace("x 0.80", "× 0.80") for r in est]
     values = [float(r["est"]) for r in est]
     colours = [INK2] * (len(est) - 3) + [BLUE, BLUE, INK]
@@ -58,7 +60,8 @@ def sunsets() -> None:
 
 def friedrich() -> None:
     """Draw two of Friedrich's paintings from Zerefos's table with their R/G."""
-    table = {r["title"]: r for r in csv.DictReader(open(f"{RES}/zerefos/table_b1.csv"))}
+    with open(f"{RES}/zerefos/table_b1.csv") as fh:
+        table = {r["title"]: r for r in csv.DictReader(fh)}
     median = statistics.median(float(r["rg"]) for r in table.values())
     fig, axs = plt.subplots(1, 2, figsize=(7.0, 3.6), constrained_layout=True, gridspec_kw={"width_ratios": (1.4, 0.8)})
     for ax, letter, (title, image) in zip(axs, "ab", FRIEDRICH, strict=False):

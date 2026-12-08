@@ -26,7 +26,7 @@ from scipy.sparse.linalg import splu
 from culprit_census.blending import injection_psfmachine as ip
 from culprit_census.blending.injection_standin import TPFS, _draw
 
-BATCH, SEARCH_AS, STARS_AT_ONCE, FETCH_GB = 199, 900, 3, 60  # a fit peaks near 6 GB; 4 threads each on 12 cores
+BATCH, SEARCH_AS, STARS_AT_ONCE, FETCH_GB = 199, 900, 1, 60  # a fit peaks near 6 GB; two at once hit memguard
 CACHE, OUT = Path("data/tpf_batch"), Path("out/inject_batch")
 MAST = "https://mast.stsci.edu/api/v0.1/Download/file"
 
@@ -142,7 +142,7 @@ def _batch(host: Path, *, d: Path) -> list[str]:
 
 def _order() -> list[dict]:
     path = OUT / "results.jsonl"
-    done = {json.loads(x)["koi"] for x in open(path)} if path.exists() else set()
+    done = {json.loads(x)["koi"] for x in path.read_text().splitlines()} if path.exists() else set()
     ctrl, cal = _draw()
     return [r for r in cal + ctrl if r["kepoi_name"] not in done]
 

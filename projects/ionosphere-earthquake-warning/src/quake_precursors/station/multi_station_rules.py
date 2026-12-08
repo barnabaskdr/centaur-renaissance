@@ -37,11 +37,12 @@ LEAD_DAYS = 45  # series days before the first control date, as USUD's control s
 # CODE's satellite biases with a zero station bias, for a station CODE does not list.
 def _sat_only(path: pathlib.Path, station: str) -> tuple[dict[str, float], float]:
     sat = {}
-    for ln in gzip.open(path, "rt"):
-        if ln[60:].startswith("PRN / BIAS / RMS") and ln[3] == "G":
-            sat[ln[3:6]] = float(ln[6:16])
-        elif "END OF AUX DATA" in ln:
-            break
+    with gzip.open(path, "rt") as fh:
+        for ln in fh:
+            if ln[60:].startswith("PRN / BIAS / RMS") and ln[3] == "G":
+                sat[ln[3:6]] = float(ln[6:16])
+            elif "END OF AUX DATA" in ln:
+                break
     return sat, 0.0
 
 
@@ -68,11 +69,12 @@ def _gps_types(path: pathlib.Path) -> list[str]:
 
 
 def _has_bias(path: pathlib.Path, *, station: str) -> bool:
-    for ln in gzip.open(path, "rt"):
-        if ln[60:].startswith("STATION / BIAS / RMS") and ln[3] == "G" and ln[6:10] == station:
-            return True
-        if "END OF AUX DATA" in ln:
-            break
+    with gzip.open(path, "rt") as fh:
+        for ln in fh:
+            if ln[60:].startswith("STATION / BIAS / RMS") and ln[3] == "G" and ln[6:10] == station:
+                return True
+            if "END OF AUX DATA" in ln:
+                break
     return False
 
 
@@ -92,9 +94,13 @@ def main() -> None:
     dates = [dt.date.fromisoformat(d) for d in days]
     quakes = set()
     for p in sys.argv[8:]:
-        for r in csv.DictReader(open(p)):
-            if float(r["mag"]) >= MIN_MAG and _km(here, b=(float(r["latitude"]), float(r["longitude"]))) <= EXCLUDE_KM:
-                quakes.add(dt.date.fromisoformat(r["time"][:10]))
+        with open(p) as fh:
+            for r in csv.DictReader(fh):
+                if (
+                    float(r["mag"]) >= MIN_MAG
+                    and _km(here, b=(float(r["latitude"]), float(r["longitude"]))) <= EXCLUDE_KM
+                ):
+                    quakes.add(dt.date.fromisoformat(r["time"][:10]))
     kp, dst = _kp_f107(sys.argv[6]), _dst(sys.argv[7])
     quiet = {d: d in kp and d in dst and kp[d][0] < 5 and dst[d] > -50 and kp[d][1] < 150 for d in dates}
     print(f"{len(dates)} days held, {sum(quiet.values())} quiet; M7+ within {EXCLUDE_KM:.0f} km: "

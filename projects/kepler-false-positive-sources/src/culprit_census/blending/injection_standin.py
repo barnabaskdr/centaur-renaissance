@@ -4,8 +4,10 @@ host, fold and apply culprit_rule's rule (calibrators at the KOI's ephemeris); T
 Arguments: fetch|run|read PRF_DIR; run from the probe folder"""
 
 import csv
+import functools
 import json
 import math
+import operator
 import random
 import re
 import sys
@@ -30,17 +32,20 @@ BUDGET_S = 25 * 60
 
 
 def _draw() -> tuple[list[dict], list[dict]]:
-    cum = {r["kepoi_name"]: r for r in csv.DictReader(open("data/cumulative.csv"))}
+    with open("data/cumulative.csv") as fh:
+        cum = {r["kepoi_name"]: r for r in csv.DictReader(fh)}
     nns = Table.read("data/kois-nns.fits")
     hosts = {int(k) for k, d in zip(nns["nn_koi"], nns["nn_dist"], strict=False) if d > 0}
-    ok = [ln.split()[1] for ln in open("out/controls300_classify.txt") if "-> host" in ln]
+    with open("out/controls300_classify.txt") as fh:
+        ok = [ln.split()[1] for ln in fh if "-> host" in ln]
     ok = sorted(k for k in ok if int(cum[k]["kepid"]) in hosts and int(cum[k]["kepid"]) != DEV_ONLY)
     ctrl = [cum[k] | {"role": "inject"} for k in random.Random(SEED).sample(ok, N_HOSTS)]
     same = {}
-    for line in open("out/census_all_xmatch.txt"):
-        p = [x.strip() for x in line.split("|")]
-        if len(p) > 7 and p[0].startswith("K") and p[7].startswith("same") and p[1].startswith(("kic-", "gaia-")):
-            same[p[0]] = p[1]
+    with open("out/census_all_xmatch.txt") as fh:
+        for line in fh:
+            p = [x.strip() for x in line.split("|")]
+            if len(p) > 7 and p[0].startswith("K") and p[7].startswith("same") and p[1].startswith(("kic-", "gaia-")):
+                same[p[0]] = p[1]
     cal = sorted(same)
     cal = [cum[k] | {"role": "calibrate", "culprit": same[k]} for k in random.Random(SEED + 1).sample(cal, N_CAL)]
     return ctrl, cal
@@ -59,7 +64,7 @@ def _get(url: str) -> bytes:
 def fetch() -> None:
     """Download N_Q seeded long-cadence TPFs per drawn star, until BUDGET_S; rerun to resume."""
     start = time.time()
-    for r in sum(_draw(), []):
+    for r in functools.reduce(operator.iadd, _draw(), []):
         kic = f"{int(r['kepid']):09d}"
         d = TPFS / kic
         if d.exists() and len(list(d.glob("*.fits.gz"))) >= N_Q:
@@ -221,10 +226,10 @@ def run(prf_dir: str) -> None:
     """Inject and classify every drawn star with TPFs on disk, appending to out/inject/results.jsonl; resumable."""
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / "results.jsonl"
-    done = {json.loads(x)["koi"] for x in open(path)} if path.exists() else set()
+    done = {json.loads(x)["koi"] for x in path.read_text().splitlines()} if path.exists() else set()
     nns = Table.read("data/kois-nns.fits")
     with open(path, "a") as fh:
-        for r in sum(_draw(), []):
+        for r in functools.reduce(operator.iadd, _draw(), []):
             if r["kepoi_name"] not in done and (TPFS / f"{int(r['kepid']):09d}").exists():
                 rows = _star(r, nns, prf_dir) or [{"koi": r["kepoi_name"], "kind": r["role"], "cls": "unmeasured"}]
                 fh.write("".join(json.dumps(x) + "\n" for x in rows))
@@ -234,7 +239,8 @@ def run(prf_dir: str) -> None:
 
 def read() -> None:
     """Print the frozen tallies."""
-    rows = [json.loads(x) for x in open(OUT / "results.jsonl")]
+    with open(OUT / "results.jsonl") as fh:
+        rows = [json.loads(x) for x in fh]
     cal = [r for r in rows if r["kind"] == "calibrate" and r["cls"] != "unmeasured"]
     right = sum(r["cls"] == "neighbour" and r["named"] == r["target"] for r in cal)
     print(f"calibrators measured {len(cal)}; named the table's culprit {right}")

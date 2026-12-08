@@ -19,28 +19,32 @@ PLANET = ("validated", "likely planet")
 
 
 def _ours(vet: str, census: str, fpp_dir: str) -> list[dict]:
-    named = {ln.split()[0]: ln.split()[1] for ln in open(vet) if ln.rstrip().endswith("-> candidate")}
+    with open(vet) as fh:
+        named = {ln.split()[0]: ln.split()[1] for ln in fh if ln.rstrip().endswith("-> candidate")}
     rows = {}
     for path in sorted(glob.glob(f"{fpp_dir}/*.jsonl")):
-        for r in map(json.loads, open(path)):
-            if "fpp" in r and r["koi"] in named:
-                rows[r["koi"]] = r
+        with open(path) as fh:
+            for r in map(json.loads, fh):
+                if "fpp" in r and r["koi"] in named:
+                    rows[r["koi"]] = r
     out = []
-    for rec in map(json.loads, open(census)):
-        r = rows.get(rec["koi"])
-        if r and r["call"] in PLANET:
-            src = next(s for s in rec["srcs"] if s["fname"] == named[rec["koi"]])
-            out.append({"koi": rec["koi"], "gaia": src["gaia"].split()[-1], "P": float(rec["P"]), "fpp": r["fpp"]})
+    with open(census) as fh:
+        for rec in map(json.loads, fh):
+            r = rows.get(rec["koi"])
+            if r and r["call"] in PLANET:
+                src = next(s for s in rec["srcs"] if s["fname"] == named[rec["koi"]])
+                out.append({"koi": rec["koi"], "gaia": src["gaia"].split()[-1], "P": float(rec["P"]), "fpp": r["fpp"]})
     return out
 
 
 def _bs2021(path: str) -> list[dict]:
     out, last = [], None
-    for r in csv.DictReader(open(path, encoding="utf-8-sig")):
-        if r["KIC"]:
-            last = {"kic": r["KIC"], "P": float(r["PDM Period"])}
-        if last and r["Gaia Candidate(s)"]:
-            out.append({**last, "gaia": r["Gaia Candidate(s)"].split()[-1]})
+    with open(path, encoding="utf-8-sig") as fh:
+        for r in csv.DictReader(fh):
+            if r["KIC"]:
+                last = {"kic": r["KIC"], "P": float(r["PDM Period"])}
+            if last and r["Gaia Candidate(s)"]:
+                out.append({**last, "gaia": r["Gaia Candidate(s)"].split()[-1]})
     return out
 
 

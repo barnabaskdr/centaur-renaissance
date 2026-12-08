@@ -15,14 +15,16 @@ from astropy.io import fits
 from astropy.table import Table
 
 nns = Table.read("data/kois-nns.fits")
-rows = list(csv.DictReader(open("data/cumulative.csv")))
+with open("data/cumulative.csv") as fh:
+    rows = list(csv.DictReader(fh))
 co = [
     r
     for r in rows
     if r["koi_disposition"] == "FALSE POSITIVE" and r["koi_fpflag_co"] == "1" and r["koi_fpflag_nt"] == "0"
 ]
 conf = [r for r in rows if r["koi_disposition"] == "CONFIRMED"]
-used = {r["koi"] for r in json.load(open("out/sample.json")) if r["set"] == "confirmed"}
+with open("out/sample.json") as fh:
+    used = {r["koi"] for r in json.load(fh) if r["set"] == "confirmed"}
 rng = random.Random(20261029)
 pick = []
 ctrl = rng.sample([r for r in conf if r["kepoi_name"] not in used], int(sys.argv[1]))
@@ -114,4 +116,5 @@ for label, group in (("fp", pick), ("confirmed", ctrl)):
             )
         )
         print(label, r["kepoi_name"], len(srcs), flush=True)
-json.dump(res, open(sys.argv[2], "w"), indent=1, default=float)
+with open(sys.argv[2], "w") as fh:
+    json.dump(res, fh, indent=1, default=float)

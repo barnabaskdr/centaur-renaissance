@@ -9,7 +9,7 @@
   version: Kepler PRF model 2011-265
   sha256: 67d51630716d83bc9fa78ccfc5000cec90adfecf89eb680889d87b1134be202d
   size: 552280320
-  fetched: 2026-11-11
+  fetched: 2026-11-11 (refetched 2026-12-07, same sha256)
 - url: https://arxiv.org/e-print/2107.04488
   file: results/bs2021_EDR3_upload_list.csv (EDR3_upload_list.csv from the source tarball)
   version: arXiv 2107.04488v1, Bienias and Szabó background short-period eclipsing binaries
@@ -23,10 +23,23 @@
   size: 8975
   fetched: 2026-11-30
 - url: https://exoplanetarchive.ipac.caltech.edu/TAP/sync (select from cumulative)
-  file: data/cumulative.csv (not on disk 2026-12-01; the scripts refetch it)
-  version: NASA Exoplanet Archive KOI cumulative table, doi:10.26133/NEA4, 9,564 rows; koi_dikco fetched 2026-11-13
-  sha256: null
-  fetched: 2026-10-28
+  file: data/cumulative.csv (the columns the injection modules read; no koi_dikco)
+  version: NASA Exoplanet Archive KOI cumulative table, doi:10.26133/NEA4, 9,564 rows; first fetched 2026-10-28
+  sha256: da1ab05621796cd0e5591df01d09bd779c572c2b53052b129af64eaf9e257c78
+  size: 1191877
+  fetched: 2026-12-07
+- url: https://archive.stsci.edu/hlsps/kbonus-bkg/catalogs/hlsp_kbonus-bkg_kepler_kepler_kois-nns-catalog_kepler_v1.0_cat.fits
+  file: data/kois-nns.fits
+  version: Kepler Bonus HLSP v1.0 KOI neighbour catalogue, doi:10.17909/7jbr-w430
+  sha256: 411b3ce12c6e64aa29bbd79750aacb53623620aac0b0329a1361b55f814b8264
+  size: 3430080
+  fetched: 2026-12-07
+- url: https://zenodo.org/record/5504503/files/Kepler_FFI_PRFmodels_v1.0.tar.gz
+  file: work/kbonus-venv/lib/python3.11/site-packages/psfmachine/data/Kepler_FFI_PRFmodels_v1.0.tar.gz (unpacked beside it in ffi/)
+  version: psfmachine Kepler FFI shape models v1.0, Zenodo 5504503
+  sha256: ab24099bb53eee52560d077460a8fe9bda12a51071bbef9e38c1597e230bbd06
+  size: 1846048
+  fetched: 2026-12-07
 - url: https://exoplanetarchive.ipac.caltech.edu/ (TblView download of fpwg; not in TAP)
   file: results/check-2026-10-29/dl/fpwg.csv
   version: Kepler certified false-positive table, doi:10.26133/NEA25, 9,564 rows
@@ -54,3 +67,45 @@
   version: SIMBAD as queried by src/culprit_census/vetting/archive_vetting.py and src/culprit_census/census/referee_rechecks.py
   sha256: null
   fetched: on each run of those scripts
+- url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/153/71/table2&-out=KOI,KIC,Nc&-out.max=unlimited
+  file: vizier/furlan2017_table2.tsv
+  version: VizieR J/AJ/153/71 (Furlan et al. 2017) imaged KOIs, doi:10.26093/cds/vizier.51530071
+  sha256: ff6cf1d4b61943c78133e593f290a7e7916e45f61b29bad62511a0f970f2c66e
+  size: 66065
+  fetched: 2026-12-07
+- url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/153/71/table8&-out=KOI,m_KOI,KIC1,KIC2,Sep,e_Sep,PA,e_PA&-out.max=unlimited
+  file: vizier/furlan2017_table8.tsv
+  version: VizieR J/AJ/153/71 (Furlan et al. 2017) companion separations and position angles, doi:10.26093/cds/vizier.51530071
+  sha256: 1351ee8e64df44e18fdf0e3719cd7c3a59d08f40106ece7fe163d1c8abf8e68e
+  size: 117612
+  fetched: 2026-12-07
+- url: https://gea.esac.esa.int/tap-server/tap/sync (source_id, ra, dec, phot_g_mean_mag from gaiadr3.gaia_source for 608 culprit and host ids)
+  file: gaia_culprit_host_pos.csv
+  version: Gaia DR3
+  sha256: b22b8c2092f5372f763bda937830a20cdd778fcb09ff295f53824413c6c0125d
+  size: 40392
+  fetched: 2026-12-07
+- url: https://zenodo.org/api/records/4435257/files/all_columns_catalog.fits.gz/content
+  file: elbadry2021/all_columns_catalog.fits.gz
+  version: El-Badry et al. (2021) Gaia EDR3 wide binaries, doi:10.5281/zenodo.4435257, CC-BY-4.0, 1,817,594 pairs
+  sha256: 6d67d12bf15f6c579e4072aecbb995e8ce13f057ba1dc83115e7046d9c13bacf
+  size: 1419826533
+  fetched: 2026-12-07
+- url: https://gea.esac.esa.int/tap-server/tap/sync (source_id, dr3_source_id, angular_distance, probable_match from gaiadr4.dr3_neighbourhood for 608 culprit and host DR3 ids)
+  file: gaia_dr4/neighbourhood.csv
+  version: Gaia DR4
+  sha256: f3e464e82268f2bef2e3707b63e6129ce9e252c9969c3d9d06ce9b68962498d5
+  size: 41920
+  fetched: 2026-12-07
+- url: https://gea.esac.esa.int/tap-server/tap/sync (source_id, frequency from gaiadr4.vari_eclipsing_binary for the mapped DR4 ids)
+  file: gaia_dr4/eclipsing_binary.csv
+  version: Gaia DR4
+  sha256: ec70c337c8b58df63dfdf99c4521d9809377a14139270157868e2187cac48cde
+  size: 1593
+  fetched: 2026-12-07
+- url: https://gea.esac.esa.int/tap-server/tap/sync (source_id, transit_period from gaiadr4.vari_planetary_transit for the mapped DR4 ids)
+  file: gaia_dr4/planetary_transit.csv
+  version: Gaia DR4
+  sha256: d7b3aa270c0fdc6dd767aed7db97ba507eef54dbc0bef7bbc48e3039f045d552
+  size: 25
+  fetched: 2026-12-07

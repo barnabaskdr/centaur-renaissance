@@ -22,13 +22,14 @@ ROW = re.compile(r"^\s+(\d{4})–(\d{4})\s+(\d+)\s+(\d+)\s+([\d.]+)%\s+([\d.]+)%
 def _bands() -> dict[str, list[tuple[str, int, float, float, float]]]:
     rows: dict[str, list[tuple[str, int, float, float, float]]] = {}
     group = ""
-    for ln in open("out/split.log"):
-        if m := re.match(r"^(\w+): \d+ with an employer", ln):
-            group = m.group(1)
-        elif m := ROW.match(ln):
-            band = f"{m.group(1)}–{m.group(2)[2:]}"
-            p, lo, hi = (float(m.group(i)) / 100 for i in (5, 6, 7))
-            rows.setdefault(group, []).append((band, int(m.group(3)), p, lo, hi))
+    with open("out/split.log") as fh:
+        for ln in fh:
+            if m := re.match(r"^(\w+): \d+ with an employer", ln):
+                group = m.group(1)
+            elif m := ROW.match(ln):
+                band = f"{m.group(1)}–{m.group(2)[2:]}"
+                p, lo, hi = (float(m.group(i)) / 100 for i in (5, 6, 7))
+                rows.setdefault(group, []).append((band, int(m.group(3)), p, lo, hi))
     return rows
 
 

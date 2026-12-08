@@ -24,8 +24,9 @@ def load() -> dict[str, tuple[int, str, dict]]:
         for r in csv.DictReader(f.open())
     }
     by: dict[str, list[str]] = {}
-    for r in csv.DictReader(Path("dl/data/creators.csv").open()):
-        by.setdefault(r["q"], []).append(r["creator"])
+    with Path("dl/data/creators.csv").open() as fh:
+        for r in csv.DictReader(fh):
+            by.setdefault(r["q"], []).append(r["creator"])
     rows = [json.loads(r) for r in SKY.read_text().splitlines()]
     return {
         r["q"]: (year[r["q"]], by[r["q"]][0], r)

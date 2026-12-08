@@ -11,10 +11,11 @@ FLAGS = ("flag_leak", "flag_off_ephemeris", "flag_contradicted")
 
 def _table(path: str) -> dict[int, int | None]:
     out = {}
-    for line in open(path):
-        parts = line.rstrip("\n").split("\t")
-        if len(parts) >= 2 and parts[0].strip().isdigit():
-            out[int(parts[0])] = int(parts[1]) if parts[1].strip() else None
+    with open(path) as fh:
+        for line in fh:
+            parts = line.rstrip("\n").split("\t")
+            if len(parts) >= 2 and parts[0].strip().isdigit():
+                out[int(parts[0])] = int(parts[1]) if parts[1].strip() else None
     return out
 
 

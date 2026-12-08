@@ -51,4 +51,4 @@ Rerunning a ranking needs the EGMS Ortho vertical tiles its docstring names, dow
 
 ## Citation
 
-Kádár, B. (2026). *Code, rules and flag lists for: Protected buildings show no detectable excess of local ground sinking* (1.0.0). Zenodo. DOI to follow.
+Kádár, B. (2026). *Code, rules and flag lists for: Ranking Europe's heritage sites by local sinking in open radar data* (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24948768

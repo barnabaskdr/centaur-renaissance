@@ -17,11 +17,8 @@ THETA_ERI = "13847"
 
 def table(name: str) -> list[dict[str, str]]:
     """Rows of a VizieR asu-tsv file, skipping its comment, unit and rule lines."""
-    lines = [
-        line.rstrip("\n").split("\t")
-        for line in Path(f"dl/{name}.tsv").open()
-        if line.strip() and not line.startswith("#")
-    ]
+    with Path(f"dl/{name}.tsv").open() as fh:
+        lines = [line.rstrip("\n").split("\t") for line in fh if line.strip() and not line.startswith("#")]
     head = [h.strip() for h in lines[0]]
     return [dict(zip(head, (v.strip() for v in row), strict=False)) for row in lines[3:]]
 

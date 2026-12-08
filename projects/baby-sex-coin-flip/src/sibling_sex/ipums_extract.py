@@ -24,7 +24,7 @@ VARIABLES = [
     "STATEFIP",
     "ENUMDIST",
 ]
-PRE_1880 = {"us1850c", "us1860c", "us1870c"}  # no ENUMDIST in these; the county stands in as the district
+NO_ENUMDIST = {"us1850c", "us1860c", "us1870c", "us1950b"}  # IPUMS releases no ENUMDIST; the county stands in
 FLAGGED = {"SEX", "AGE"}  # IPUMS adds QSEX and QAGE, non-zero where it allocated the value
 DL = Path(__file__).resolve().parents[2] / "dl"
 
@@ -42,7 +42,7 @@ def call(*args: str) -> dict:
 
 def submit(sample: str, extra: str = "") -> None:
     """Submit a rectangular CSV extract of VARIABLES, plus any comma-separated extras, for one sample."""
-    variables = [("COUNTYICP" if v == "ENUMDIST" and sample in PRE_1880 else v) for v in VARIABLES]
+    variables = [("COUNTYICP" if v == "ENUMDIST" and sample in NO_ENUMDIST else v) for v in VARIABLES]
     variables += [v for v in extra.split(",") if v]
     body = {
         "description": f"boy-girl sequences, {sample}",

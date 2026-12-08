@@ -19,15 +19,17 @@ HZ = (0.25, 1.8)  # insolation in Earth units, optimistic habitable zone
 
 
 def _culprits(census: str, *, vet: str) -> list[dict]:
-    rows = {r["koi"]: r for r in csv.DictReader(open(vet), delimiter="\t")}
+    with open(vet) as fh:
+        rows = {r["koi"]: r for r in csv.DictReader(fh, delimiter="\t")}
     out = []
-    for line in open(census):
-        rec = json.loads(line)
-        r = rows.get(rec["koi"])
-        if r is None:
-            continue
-        src = next(s for s in rec["srcs"] if s["fname"] == r["culprit"])
-        out.append({"koi": rec["koi"], "P": rec["P"], "src": src, **r})
+    with open(census) as fh:
+        for line in fh:
+            rec = json.loads(line)
+            r = rows.get(rec["koi"])
+            if r is None:
+                continue
+            src = next(s for s in rec["srcs"] if s["fname"] == r["culprit"])
+            out.append({"koi": rec["koi"], "P": rec["P"], "src": src, **r})
     return out
 
 
@@ -39,14 +41,15 @@ def fetch(census: str, vet: str, dest: str) -> None:
         f"WHERE source_id IN ({','.join(ids)})"
     )
     data = urllib.parse.urlencode({"REQUEST": "doQuery", "LANG": "ADQL", "FORMAT": "csv", "QUERY": q}).encode()
-    with urllib.request.urlopen(TAP, data=data, timeout=300) as r:
-        open(dest, "wb").write(r.read())
+    with urllib.request.urlopen(TAP, data=data, timeout=300) as r, open(dest, "wb") as fh:
+        fh.write(r.read())
     print(f"{len(ids)} culprit ids queried")
 
 
 def score(census: str, vet: str, gaia: str) -> None:
     """Print each culprit's verdict on the frozen cuts and the counts."""
-    par = {r["source_id"]: r for r in csv.DictReader(open(gaia))}
+    with open(gaia) as fh:
+        par = {r["source_id"]: r for r in csv.DictReader(fh)}
     tally = {"binary": 0, "no radius": 0, "too large": 0, "planet-sized": 0, "unmeasured": 0}
     hz = []
     for c in _culprits(census, vet=vet):

@@ -11,16 +11,16 @@ ID = re.compile(r"(?<!\d)(\d{6,9})(?!\d)")
 
 def corrected() -> tuple[list, list, list, list, list, list]:
     """Return the unnamed, already-named, other-named, still-unnamed, centroid-measured and nearest KOI lists."""
-    fp = {
-        r["kepoi_name"]: r["fpwg_comment"]
-        for r in csv.DictReader(x for x in open("out/check-2026-10-29/dl/fpwg.csv") if not x.startswith("#"))
-    }
-    di = {r["koi"]: r for r in csv.DictReader(open("out/dicentroid.tsv"), delimiter="\t")}
+    with open("out/check-2026-10-29/dl/fpwg.csv") as fh:
+        fp = {r["kepoi_name"]: r["fpwg_comment"] for r in csv.DictReader(x for x in fh if not x.startswith("#"))}
+    with open("out/dicentroid.tsv") as fh:
+        di = {r["koi"]: r for r in csv.DictReader(fh, delimiter="\t")}
     unnamed = []
-    for line in open("out/census_all_xmatch.txt").read().splitlines()[1:]:
-        f = [x.strip() for x in line.split("|")]
-        if len(f) > 7 and f[7].startswith("none") and f[0] != "K03006.01":
-            unnamed.append((f[0], f[1]))
+    with open("out/census_all_xmatch.txt") as fh:
+        for line in fh.read().splitlines()[1:]:
+            f = [x.strip() for x in line.split("|")]
+            if len(f) > 7 and f[7].startswith("none") and f[0] != "K03006.01":
+                unnamed.append((f[0], f[1]))
     named_same, named_diff, kept = [], [], []
     for koi, cul in unnamed:
         ids = {int(m) for m in ID.findall(fp.get(koi, ""))}

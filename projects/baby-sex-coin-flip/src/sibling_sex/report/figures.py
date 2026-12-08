@@ -1,6 +1,6 @@
 """Draw the paper's figure into out/fig/: next-child slope per census beside its district shuffle
 (district_cluster_checks, sibship_clustering). Needs the plots group; run with lab.py run baby-sex-coin-flip
-sibling_sex.figures."""
+sibling_sex.report.figures."""
 
 import json
 import os
@@ -11,17 +11,18 @@ from probe_common import figstyle
 OUT = "out/fig"
 STORE = "out"
 INK, INK2, BLUE, ORANGE = "#191919", "#666666", "#257de0", "#f47230"
-# IPUMS extract number per census, and its transcriber (LDS volunteers or Ancestry.com)
+# IPUMS extract per census and its transcriber; 1900 and 1910 are the HISTID re-extracts keyed by state and district
 CENSUSES = (
     ("1850", "00011", "LDS"),
     ("1860", "00012", "Ancestry"),
     ("1870", "00013", "Ancestry"),
     ("1880", "00003", "LDS"),
-    ("1900", "00005", "Ancestry"),
-    ("1910", "00004", "Ancestry"),
+    ("1900", "00017", "Ancestry"),
+    ("1910", "00018", "Ancestry"),
     ("1920", "00009", "Ancestry"),
     ("1930", "00007", "Ancestry"),
     ("1940", "00008", "Ancestry"),
+    ("1950", "00016", "Ancestry"),
 )
 SERIES = (
     ("", -0.16, BLUE, "o", "Observed"),
@@ -34,10 +35,12 @@ def slopes() -> None:
     fig, ax = plt.subplots(figsize=(7.0, 3.0), constrained_layout=True)
     for i, (_year, n, keyer) in enumerate(CENSUSES):
         for suffix, dx, colour, marker, name in SERIES:
-            d = json.load(open(f"{STORE}/sibs_usa_{n}_max12{suffix}.json"))
+            with open(f"{STORE}/sibs_usa_{n}_max12{suffix}.json") as fh:
+                d = json.load(fh)
             lo, hi = d["ci95"]["beta"]
             if not suffix:
-                _, lo, hi = json.load(open(f"{STORE}/referee_usa_{n}.json"))["cluster_ci95"]["beta"]
+                with open(f"{STORE}/referee_usa_{n}.json") as fh:
+                    _, lo, hi = json.load(fh)["cluster_ci95"]["beta"]
             face = colour if keyer == "Ancestry" else "white"
             ax.plot([i + dx, i + dx], [lo, hi], color=colour, lw=1.2)
             ax.plot(
@@ -58,10 +61,11 @@ def slopes() -> None:
     ax.legend(frameon=False, fontsize=7, loc="upper left")
     ax.text(
         0.99,
-        0.02,
+        0.97,
         "Hollow markers: transcribed by LDS volunteers",
         transform=ax.transAxes,
         ha="right",
+        va="top",
         fontsize=7.5,
         color=INK,
     )

@@ -46,7 +46,7 @@ uv run python -m doctorates_abroad.referee_checks concurrent
 uv run python -m doctorates_abroad.figures
 ```
 
-A fresh run needs no key, only the anonymous ORCID API, which caps reads per IP at 25,000 a day, so the fetch resumes across days and returns the records as they stand then, not as they stood in November 2026. The scripts read and write `out/`; `figures` reads the logs of `training_split` and the other checks (`out/split.log`, `out/referee_*.log`), which you capture with `tee`. `referee_checks` also takes `frame`, `prior`, `field`, `fresh`, `missed` and `audit`.
+A fresh run needs no key, only the anonymous ORCID API, which caps reads per IP at 25,000 a day, so the fetch resumes across days and returns the records as they stand then, not as they stood in November 2026. The scripts read and write `out/`; `figures` reads the log of `training_split` (`out/split.log`), which you capture with `tee`. `referee_checks` also takes `frame`, `prior`, `field`, `fresh`, `missed` and `audit`.
 
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record

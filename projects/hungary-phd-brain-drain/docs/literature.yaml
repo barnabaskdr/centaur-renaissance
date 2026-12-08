@@ -166,3 +166,57 @@
   depth: abstract
   claim: "Wilson score interval"
   role: method
+- probe: hungary-phd-brain-drain
+  id: https://www.bio.u-szeged.hu/biologia-doktori-iskola/phd-fokozatot-szerzettek/phd-fokozatot-szerzettek
+  retrieved: 2026-12-07
+  depth: full
+  claim: "Szeged biology doctoral school: 19% of 124 graduates of 2014-2018 and 32% of 171 of 2019-2024 took a first post abroad; 17 and 43 were foreign Stipendium Hungaricum holders, nearly all of whom left"
+  role: competitor
+- probe: hungary-phd-brain-drain
+  id: https://www.elte.hu/media/a3/0b/f5452c2247002828bef3fa28829e9d4e48500c9b737e83fd85e6c7f1e3c7/dpr-beszamolo-2014-online-dokt.pdf
+  retrieved: 2026-12-07
+  depth: full
+  claim: "ELTE 2014 doctoral survey: 69 of 584 respondents (11.8%), students and graduates mixed, lived abroad; set aside as a benchmark since students are mixed in"
+  role: limit
+- probe: hungary-phd-brain-drain
+  id: 10.1787/e3a2aafc-en
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "OECD 2022 country note: Hungary's doctoral programmes are largely tailored toward careers in academia or public research organisations"
+  role: limit
+- probe: hungary-phd-brain-drain
+  id: 10.1787/138ed294-en
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "OECD 2026 ReICO report, a joint OECD-EU observatory gathering indicators on the supply, mobility and outcomes of research and innovation workers"
+  role: precedent
+- probe: hungary-phd-brain-drain
+  id: 10.1007/s11192-026-05569-2
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Mentor networks of 1,334 Hungarian Academy economists and their outflow; gives no share of graduates abroad."
+  role: competitor
+- probe: hungary-phd-brain-drain
+  id: https://www.researchsquare.com/article/rs-10578122/v1
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "A human-validated procedure links PhD dissertation metadata to OpenAlex author profiles."
+  role: method
+- probe: hungary-phd-brain-drain
+  id: https://www.elte.hu/dstore/document/14964/doktorok2026.pdf
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "ELTE publishes yearly lists of named doctoral graduates with field and thesis title."
+  role: method
+- probe: hungary-phd-brain-drain
+  id: https://www.felvi.hu/felsooktatasimuhely/dpr/hazai_dpr/allamigazgatasi_adatbazisok_dpr_celu_integracioja
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Graduate tracking linked graduates' FIR records to NAV tax and OEP insurance records, anonymised at person level (2013 run, 2009/10 graduates); doctoral coverage not stated."
+  role: precedent
+- probe: hungary-phd-brain-drain
+  id: https://www.uni-kassel.de/forschung/en/incher/incher/research-areas/governance-and-organization/doc-track.html
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Doc-Track links French, German, Dutch and Spanish theses to publications to track doctorate holders."
+  role: precedent

@@ -30,3 +30,10 @@
   revisions:
     openai/clip-vit-large-patch14: 32bd64288804d66eefd0ccbe215aa642df71cc41
     CIDAS/clipseg-rd64-refined: 999e0328d9e10b484360c477313983f9afdd7050
+- name: eVolv2k v4 volcanic stratospheric sulfur injections
+  url: https://doi.pangaea.de/10.1594/PANGAEA.971968?format=textfile
+  version: eVolv2k_version4 (Sigl and Toohey 2024), CC-BY-4.0
+  path: dl/evolv2k/evolv2k_v4.tab
+  sha256: 468deb97903816df90f1fd6bc810afdcb928d3ef463ba4a341318932d09f8b40
+  bytes: 40040
+  fetched: 2026-12-07

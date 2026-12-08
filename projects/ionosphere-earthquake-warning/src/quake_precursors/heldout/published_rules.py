@@ -18,17 +18,18 @@ D0 = dt.date(2022, 1, 1) + dt.timedelta(289)  # 2022 day 290
 LA1, DLA, LO1, DLO = 87.5, -2.5, -180.0, 5.0
 random.seed(20261020)
 kp = {}
-for ln in open(KP):
-    if ln.startswith("#"):
-        continue
-    f = ln.split()
-    kp[dt.date(int(f[0]), int(f[1]), int(f[2]))] = max(map(float, f[7:15]))
+with open(KP) as fh:
+    for ln in fh:
+        if ln.startswith("#"):
+            continue
+        f = ln.split()
+        kp[dt.date(int(f[0]), int(f[1]), int(f[2]))] = max(map(float, f[7:15]))
 
 
 def series(lat, lon):
     """Return the bilinear hourly TEC series at a point, shaped (days, 24)."""
     y, x = (lat - LA1) / DLA, (lon - LO1) / DLO
-    y0, x0 = int(math.floor(y)), int(math.floor(x))
+    y0, x0 = math.floor(y), math.floor(x)
     fy, fx = y - y0, x - x0
     x1 = min(x0 + 1, arr.shape[3] - 1)
     return (
@@ -89,16 +90,17 @@ def flags(S, i_ref):
     return res
 
 
-eqs = [
-    (
-        dt.datetime.fromisoformat(r["time"].replace("Z", "+00:00")),
-        float(r["latitude"]),
-        float(r["longitude"]),
-        float(r["mag"]),
-        r["place"],
-    )
-    for r in csv.DictReader(open(EQ))
-]
+with open(EQ) as fh:
+    eqs = [
+        (
+            dt.datetime.fromisoformat(r["time"].replace("Z", "+00:00")),
+            float(r["latitude"]),
+            float(r["longitude"]),
+            float(r["mag"]),
+            r["place"],
+        )
+        for r in csv.DictReader(fh)
+    ]
 
 
 def gc(a, *, b, c, d):
@@ -149,9 +151,10 @@ for t, la, lo, mag, place in eqs:
     )
 if keys is None:
     raise SystemExit("no event with a full data window")
-w = csv.DictWriter(open(OUT, "w"), fieldnames=list(rows[0]))
-w.writeheader()
-w.writerows(rows)
+with open(OUT, "w") as fh:
+    w = csv.DictWriter(fh, fieldnames=list(rows[0]))
+    w.writeheader()
+    w.writerows(rows)
 
 print(f"events {len(ev[keys[0]])}, control windows {len(ct[keys[0]])}")
 print("rule   event_rate  control_rate  P(events>=k | control rate)")

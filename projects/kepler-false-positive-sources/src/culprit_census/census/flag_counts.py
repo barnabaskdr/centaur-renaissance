@@ -9,7 +9,8 @@ import numpy as np
 from astropy.table import Table
 
 nns = Table.read(sys.argv[1])
-rows = list(csv.DictReader(open(sys.argv[2])))
+with open(sys.argv[2]) as fh:
+    rows = list(csv.DictReader(fh))
 fp = [r for r in rows if r["koi_disposition"] == "FALSE POSITIVE"]
 print("KOIs", len(rows), "FP", len(fp))
 for f in ["koi_fpflag_nt", "koi_fpflag_ss", "koi_fpflag_co", "koi_fpflag_ec"]:

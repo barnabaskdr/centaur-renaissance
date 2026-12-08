@@ -130,3 +130,45 @@
   depth: title
   claim: "Cited in the draft: Ruggles, S., Nelson, M.A., Sobek, M., Fitch, C.A., Goeken, R., Hacker, J.D., Roberts, E., and Warren, J.R. (2024). IPUMS Ancestry full count data: Version 4.0 [dataset]. Minneapoli"
   role: data
+- probe: baby-sex-coin-flip
+  id: 10.1016/j.eeh.2021.101391
+  retrieved: 2026-12-07
+  depth: full
+  claim: "Census Tree ML links block on race, gender, birthplace, birth year within 3 years and NYSIIS names, so linked records match exactly on sex"
+  role: method
+- probe: baby-sex-coin-flip
+  id: 10.1257/jel.20191526
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: Bailey et al. 2020 find no automated US historical linking algorithm yields representative samples, and false links relate to baseline characteristics
+  role: limit
+- probe: baby-sex-coin-flip
+  id: 10.1080/07350015.2023.2205918
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Ghosh, Hwang and Squires 2024 measure 1940 census handwriting legibility as Ancestry-FamilySearch transcription agreement, varying widely between enumeration districts, with lower link rates where it is poor
+  role: precedent
+- probe: baby-sex-coin-flip
+  id: 10.1080/01615440.2021.1985027
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Helgertz et al. 2022 link the 1900 and 1910 full counts for the IPUMS MLP, men first, then women and children through household links
+  role: precedent
+- probe: baby-sex-coin-flip
+  id: 10.1257/jel.20201599
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Abramitzky et al. 2021 compare automated census linkers against hand links and find low false-positive rates, traded against the match rate
+  role: precedent
+- probe: baby-sex-coin-flip
+  id: 10.1016/j.cub.2020.07.040
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Long and Zhang 2020 find less among-family sex-ratio variation than a uniform P(boy) in UK Biobank, while a Dutch genealogy shows more than expected over much of four centuries, dropping below only after 1940
+  role: precedent
+- probe: baby-sex-coin-flip
+  id: https://docs.iza.org/dp18436.pdf
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Bagues and Villa 2026 show Spain's 1975-2000 birth-registry sex-ratio excess reflects the statistical office's coding errors, with census data normal for the same cohorts
+  role: precedent

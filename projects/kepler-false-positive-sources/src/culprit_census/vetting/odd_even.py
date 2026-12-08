@@ -47,11 +47,14 @@ def _depth(t: np.ndarray, *, f: np.ndarray, period: float, t0: float, w: float, 
 def main() -> None:
     """Write one row per culprit with odd and even depths and their difference in sigma, then print the tally."""
     cls_path, unnamed_path, parents_path, out_path = sys.argv[1:5]
-    unnamed = set(open(unnamed_path).read().split())
-    relayed = {line.split()[0] for line in open(parents_path) if line.startswith("K")}
+    with open(unnamed_path) as fh2:
+        unnamed = set(fh2.read().split())
+    with open(parents_path) as fh2:
+        relayed = {line.split()[0] for line in fh2 if line.startswith("K")}
     with open("data/cumulative.csv", newline="") as fh:
         koi = {r["kepoi_name"]: r for r in csv.DictReader(fh)}
-    todo = [m for line in open(cls_path) if (m := LINE.match(line)) and m[1] in unnamed and m[1] not in relayed]
+    with open(cls_path) as fh2:
+        todo = [m for line in fh2 if (m := LINE.match(line)) and m[1] in unnamed and m[1] not in relayed]
     with ThreadPoolExecutor(8) as ex:
         names = sorted({m[2] for m in todo})  # a culprit shared by two KOIs is fetched once
         fetched = dict(zip(names, ex.map(_fetch, names), strict=True))

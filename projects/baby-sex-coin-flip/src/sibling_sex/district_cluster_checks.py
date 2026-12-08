@@ -40,7 +40,7 @@ def _cluster(a: dict) -> dict:
 
 def _flow() -> dict:
     cols = ["MOMLOC", "STEPMOM", "SEX", "AGE"]
-    p = pl.read_csv(SRC, columns=cols, schema_overrides={c: pl.Int64 for c in cols})
+    p = pl.read_csv(SRC, columns=cols, schema_overrides=dict.fromkeys(cols, pl.Int64))
     linked = p.filter(pl.col("MOMLOC") > 0)
     own = linked.filter(pl.col("STEPMOM") == 0)
     young = own.filter(pl.col("AGE") <= 12)
@@ -50,7 +50,7 @@ def _flow() -> dict:
 
 def _mothers() -> pl.DataFrame:
     cols = ["SERIAL", "PERNUM", *FERTILITY]
-    p = pl.read_csv(SRC, columns=cols, schema_overrides={c: pl.Int64 for c in cols})
+    p = pl.read_csv(SRC, columns=cols, schema_overrides=dict.fromkeys(cols, pl.Int64))
     return p.filter(pl.col("CHBORN") >= 2).select(mom=pl.col("SERIAL") * 1000 + pl.col("PERNUM"), born=pl.col("CHBORN"),
                                                     surv=pl.col("CHSURV"))  # fmt: skip
 

@@ -22,15 +22,17 @@ OE_LINE = 6.7  # the confirmed planets' 99th-percentile odd-even difference, in 
 
 
 def _flags(path: str) -> set[str]:
-    text = open(path).read().split("corrected census")[1].split("\n")[0]
+    with open(path) as fh:
+        text = fh.read().split("corrected census")[1].split("\n")[0]
     return set(re.findall(r"K\d{5}\.\d{2}", text))
 
 
 def _unrelated() -> set[str]:
     by: dict[str, list[tuple[str, float]]] = {}
-    for line in open("out/census_all_classify.txt"):
-        if m := re.match(r"fp\s+(\S+)\s+P=\s*(\S+) .*-> neighbour nb (\S+)", line):
-            by.setdefault(m[3], []).append((m[1], float(m[2])))
+    with open("out/census_all_classify.txt") as fh:
+        for line in fh:
+            if m := re.match(r"fp\s+(\S+)\s+P=\s*(\S+) .*-> neighbour nb (\S+)", line):
+                by.setdefault(m[3], []).append((m[1], float(m[2])))
     out = set()
     for kois in by.values():
         for k, p in kois:
@@ -42,12 +44,14 @@ def _unrelated() -> set[str]:
 
 def _siblings() -> set[str]:
     cls, cul = {}, {}
-    for line in list(open("out/census_all_xmatch.txt"))[1:]:
-        f = [x.strip() for x in line.split("|")]
-        if len(f) < 8:  # the file ends with summary lines
-            continue
-        cls[f[0]], cul[f[0]] = f[7].split(":")[0], f[1]
-    period = {r["koi"]: r["P"] for r in map(json.loads, open("out/census_all.jsonl"))}
+    with open("out/census_all_xmatch.txt") as fh:
+        for line in list(fh)[1:]:
+            f = [x.strip() for x in line.split("|")]
+            if len(f) < 8:  # the file ends with summary lines
+                continue
+            cls[f[0]], cul[f[0]] = f[7].split(":")[0], f[1]
+    with open("out/census_all.jsonl") as fh:
+        period = {r["koi"]: r["P"] for r in map(json.loads, fh)}
     out = set()
     for k, c in cul.items():
         for j, d in cul.items():
@@ -61,22 +65,28 @@ def main() -> None:
     """Write the catalogue and print its summary."""
     firm = corrected()[5]
     leak, phase = _flags("out/null_leak_2026-11-19.txt"), _flags("out/null_phase_2026-11-19.txt")
-    srcs = {r["koi"]: r for r in map(json.loads, open("out/census_all.jsonl"))}
-    vet = {r["koi"]: r for r in csv.DictReader(open("out/census_all_vet.tsv"), delimiter="\t")}
-    di = {r["koi"]: r for r in csv.DictReader(open("out/dicentroid.tsv"), delimiter="\t")}
+    with open("out/census_all.jsonl") as fh2:
+        srcs = {r["koi"]: r for r in map(json.loads, fh2)}
+    with open("out/census_all_vet.tsv") as fh2:
+        vet = {r["koi"]: r for r in csv.DictReader(fh2, delimiter="\t")}
+    with open("out/dicentroid.tsv") as fh2:
+        di = {r["koi"]: r for r in csv.DictReader(fh2, delimiter="\t")}
     verdict = {}
-    for line in open("out/vetting_2026-11-13.txt"):
-        if "->" in line:
-            verdict[line.split()[0]] = (line.split("->")[1].strip(), line.split("->")[0].split(maxsplit=2)[2].strip())
+    with open("out/vetting_2026-11-13.txt") as fh2:
+        for line in fh2:
+            if "->" in line:
+                verdict[line.split()[0]] = (
+                    line.split("->")[1].strip(),
+                    line.split("->")[0].split(maxsplit=2)[2].strip(),
+                )
     unrelated, siblings = _unrelated(), _siblings()
-    above = {
-        m[1] for line in open("out/dilution_prf_score.txt")
-        if (m := re.match(r"(K\S+) \S+ predicted/catalogue (\S+) out", line)) and float(m[2]) > 1
-    }  # fmt: skip
-    fpw = {
-        r["kepoi_name"]: r
-        for r in csv.DictReader(x for x in open("out/check-2026-10-29/dl/fpwg.csv") if not x.startswith("#"))
-    }
+    with open("out/dilution_prf_score.txt") as fh2:
+        above = {
+            m[1] for line in fh2
+            if (m := re.match(r"(K\S+) \S+ predicted/catalogue (\S+) out", line)) and float(m[2]) > 1
+        }  # fmt: skip
+    with open("out/check-2026-10-29/dl/fpwg.csv") as fh2:
+        fpw = {r["kepoi_name"]: r for r in csv.DictReader(x for x in fh2 if not x.startswith("#"))}
     for k in DOUBT_FAINT & verdict.keys():
         if verdict[k][0] == "candidate":
             verdict[k] = ("culprit too faint for the KOI depth", verdict[k][1])
@@ -151,15 +161,15 @@ def main() -> None:
     print(f"firm phase-0.5 dip > a tenth of the primary: {sum(sec > 0.1 * d for d, sec in depth)}")
     print(f"firm odd-even measured {len(oe)}, above {OE_LINE} sigma {sum(x > OE_LINE for x in oe)}")
     firm_kois = {r["koi"] for r in ok}
-    band = {
-        m[1]: float(m[2]) for line in open("out/dilution_prf_score.txt")
-        if (m := re.match(r"(K\S+) \S+ predicted/catalogue (\S+) ", line)) and m[1] in firm_kois
-    }  # fmt: skip
+    with open("out/dilution_prf_score.txt") as fh2:
+        band = {
+            m[1]: float(m[2]) for line in fh2
+            if (m := re.match(r"(K\S+) \S+ predicted/catalogue (\S+) ", line)) and m[1] in firm_kois
+        }  # fmt: skip
     inside = sum(k not in above and v >= 0.04 for k, v in band.items())
     print(f"firm diluted depth inside the calibrators' band {inside}, above {len(above & firm_kois)}, of {len(band)}")
-    audit = [
-        r for r in csv.DictReader(open("out/comment_audit_2026-11-29.tsv"), delimiter="\t") if r["koi"] in firm_kois
-    ]
+    with open("out/comment_audit_2026-11-29.tsv") as fh2:
+        audit = [r for r in csv.DictReader(fh2, delimiter="\t") if r["koi"] in firm_kois]
     pointed = sum(r["code"] == "one star by magnitude or position" for r in audit)
     print(
         f"firm KOIs with a free-text comment audited {len(audit)}, pointing to one star by magnitude or position {pointed}"

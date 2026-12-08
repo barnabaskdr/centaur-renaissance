@@ -118,9 +118,13 @@ def main() -> None:
     drot = {dt.date.fromisoformat(d): v for d, v in zip(days, vals, strict=True) if math.isfinite(v)}
     quakes = set()
     for p in sys.argv[5:]:
-        for r in csv.DictReader(open(p)):
-            if float(r["mag"]) >= MIN_MAG and _km(here, b=(float(r["latitude"]), float(r["longitude"]))) <= EXCLUDE_KM:
-                quakes.add(dt.date.fromisoformat(r["time"][:10]))
+        with open(p) as fh:
+            for r in csv.DictReader(fh):
+                if (
+                    float(r["mag"]) >= MIN_MAG
+                    and _km(here, b=(float(r["latitude"]), float(r["longitude"]))) <= EXCLUDE_KM
+                ):
+                    quakes.add(dt.date.fromisoformat(r["time"][:10]))
     arr = np.array(list(drot.values()))
     print(f"{station}: {len(days)} days held, {len(drot)} scored; daily DROT median {np.median(arr):.1f}%, "
           f"5th-95th percentile {np.percentile(arr, 5):.1f}-{np.percentile(arr, 95):.1f}%")  # fmt: skip

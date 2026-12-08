@@ -22,14 +22,16 @@ def main() -> None:
     """Write each crossmatched KOI's difference-image centroid offset from its culprit source."""
     xmatch, nns_path, dicco, out = sys.argv[1:5]
     rows = []
-    for line in open(xmatch).read().splitlines()[1:]:
-        f = [x.strip() for x in line.split("|")]
-        if len(f) >= 8 and f[0].startswith("K"):
-            rows.append((f[0], f[1], f[7].split(":")[0]))
+    with open(xmatch) as fh:
+        for line in fh.read().splitlines()[1:]:
+            f = [x.strip() for x in line.split("|")]
+            if len(f) >= 8 and f[0].startswith("K"):
+                rows.append((f[0], f[1], f[7].split(":")[0]))
     srcs = defaultdict(list)
     for r in Table.read(nns_path):
         srcs[int(r["nn_koi"])].append((str(r["fname"]).strip(), float(r["ra"]), float(r["dec"])))
-    di = {r["kepoi_name"]: r for r in csv.DictReader(open(dicco))}
+    with open(dicco) as fh:
+        di = {r["kepoi_name"]: r for r in csv.DictReader(fh)}
     tally: dict[str, Counter] = defaultdict(Counter)
     with open(out, "w") as f:
         f.write("koi\tclass\tculprit\tnearest\tculprit_res\tnearest_res\tdi_from_host\n")
@@ -47,7 +49,7 @@ def main() -> None:
                 e, n = offset(ra0, dec0=dec0, ra=ra, dec=dec)
                 near.append((math.hypot(e - pos[0], n - pos[1]), fname))
             near.sort()
-            res = dict((name, r) for r, name in near)
+            res = {name: r for r, name in near}
             if culprit not in res:
                 tally[cls]["culprit not listed"] += 1
                 continue

@@ -118,7 +118,7 @@ def _olr(first: dt.date, *, n: int, sites: list[tuple[float, float]]) -> np.ndar
     out = np.full((n, len(sites)), np.nan)
     for j, (lat, lon) in enumerate(sites):
         y, x = (90 - lat) / 2.5, (lon % 360) / 2.5
-        y0, x0 = int(math.floor(y)), int(math.floor(x))
+        y0, x0 = math.floor(y), math.floor(x)
         fy, fx = y - y0, x - x0
         y1, x1 = min(y0 + 1, 72), (x0 + 1) % 144
         out[: v.shape[0], j] = (

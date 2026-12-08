@@ -107,7 +107,8 @@ def _one(row: dict, *, pos: tuple[float, float], prf_dir: str) -> dict:
 def fetch(rows: dict, out_path: str, prf_dir: str) -> None:
     """Append one line per KOI to out_path until BUDGET_S."""
     try:
-        done = {json.loads(line)["koi"] for line in open(out_path)}
+        with open(out_path) as fh:
+            done = {json.loads(line)["koi"] for line in fh}
     except FileNotFoundError:
         done = set()
     todo = [r for k, r in rows.items() if k not in done]

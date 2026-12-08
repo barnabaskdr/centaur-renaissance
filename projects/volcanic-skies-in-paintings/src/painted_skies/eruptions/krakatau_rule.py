@@ -21,10 +21,8 @@ def fisher_greater(a: int, *, b: int, c: int, d: int) -> float:
 
 def main() -> None:
     """Print sunset-sky counts by window and block and the one-sided Fisher test."""
-    year = {
-        row["p"].rsplit("/", 1)[1]: int(row["y"])
-        for row in csv.DictReader(Path("dl/data/landscapes-1873-1898.csv").open())
-    }
+    with Path("dl/data/landscapes-1873-1898.csv").open() as fh:
+        year = {row["p"].rsplit("/", 1)[1]: int(row["y"]) for row in csv.DictReader(fh)}
     scored = [(year[r["q"]], r["p"] >= CUT) for r in map(json.loads, SCORES.read_text().splitlines())]
     print(f"scored: {len(scored)} of {len(year)}")
 

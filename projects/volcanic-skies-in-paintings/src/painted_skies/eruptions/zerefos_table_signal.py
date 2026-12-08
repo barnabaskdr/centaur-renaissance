@@ -16,7 +16,8 @@ MIN_AFTER, ALPHA, PERMS, SEED = 10, 0.05, 10000, 20261124
 
 def main() -> None:
     """Print per-eruption counts and the pooled after-minus-before mean log R/G with its one-sided permutation p."""
-    table = [(int(r["year"]), np.log(float(r["rg"]))) for r in csv.DictReader(Path(sys.argv[1]).open())]
+    with Path(sys.argv[1]).open() as fh:
+        table = [(int(r["year"]), np.log(float(r["rg"]))) for r in csv.DictReader(fh)]
     groups = []
     for name, (before, after, _) in EVENTS.items():
         b = [v for y, v in table if before[0] <= y <= before[1]]

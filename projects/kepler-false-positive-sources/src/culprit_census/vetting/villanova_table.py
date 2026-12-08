@@ -15,7 +15,8 @@ NUM = re.compile(r"[-+]?\d+(\.\d+)?")
 
 
 def _kirk(path: str) -> dict[int, tuple[str, str]]:
-    rows = [line.rstrip("\n").split("\t") for line in open(path) if line.strip() and not line.startswith("#")]
+    with open(path) as fh:
+        rows = [line.rstrip("\n").split("\t") for line in fh if line.strip() and not line.startswith("#")]
     return {int(r[0]): (r[4], r[5]) for r in rows[3:]}
 
 
@@ -41,8 +42,9 @@ def _stellar(kics: list[int]) -> dict[int, tuple[str, str]]:
 def main() -> None:
     """Write the converted catalogue and say how many rows lack a position."""
     vill, kirk_path, out_path = sys.argv[1:4]
-    lines = [line for line in open(vill) if not line.startswith("##")]
-    rows = [r for r in csv.DictReader(io.StringIO(lines[0].lstrip("#") + "".join(lines[1:])))]
+    with open(vill) as fh:
+        lines = [line for line in fh if not line.startswith("##")]
+    rows = list(csv.DictReader(io.StringIO(lines[0].lstrip("#") + "".join(lines[1:]))))
     rows = [r for r in rows if r["KIC"].isdigit() and NUM.fullmatch(r["period"]) and NUM.fullmatch(r["bjd0"])]
     pos = _kirk(kirk_path)
     pos |= _stellar(sorted({int(r["KIC"]) for r in rows} - set(pos)))

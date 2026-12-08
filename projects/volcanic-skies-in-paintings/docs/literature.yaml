@@ -112,3 +112,39 @@
   depth: abstract
   claim: "Eruption dates"
   role: method
+- probe: volcanic-skies-in-paintings
+  id: 10.5194/acp-24-2415-2024
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Radiative-transfer simulations: green volcanic twilights after Krakatau need large AOD and particle radii near 500-700 nm with a narrow size distribution; volcanic sunsets are not only reddish"
+  role: limit
+- probe: volcanic-skies-in-paintings
+  id: 10.1594/PANGAEA.971968
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "eVolv2k version 4: ice-core volcanic stratospheric sulfur injections 500 BCE to 1900 CE, the dose of the sulfur-dose tests"
+  role: method
+- probe: volcanic-skies-in-paintings
+  id: 10.5194/cp-10-1707-2014
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Caldas and Unanue observed a stratospheric aerosol veil and afterglows from December 1808 to February 1809, dating the Unknown eruption to about 4 December 1808"
+  role: limit
+- probe: volcanic-skies-in-paintings
+  id: 10.1002/fee.70046
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Warren et al. 2026 review 34 peer-reviewed studies that use historical artwork, mostly paintings, as records of past environments, noting concern about artist bias"
+  role: competitor
+- probe: volcanic-skies-in-paintings
+  id: 10.1109/tpami.2023.3324743
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Machine-learning comparison of clouds painted by Constable and contemporaries with cloud photographs; Constable's skies match real clouds more consistently"
+  role: precedent
+- probe: volcanic-skies-in-paintings
+  id: 10.3390/su162210147
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Impressionist paintings depicting air pollution, chosen by hand from museum websites; qualitative commentary, no measurement"
+  role: precedent

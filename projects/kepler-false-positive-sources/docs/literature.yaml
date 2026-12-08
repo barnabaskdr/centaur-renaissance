@@ -262,3 +262,45 @@
   depth: title
   claim: "The VizieR paper, which CDS asks users of VizieR to cite"
   role: data
+- probe: kepler-false-positive-sources
+  id: 10.1093/mnras/stab323
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: 'El-Badry, Rix & Heintz build a Gaia eDR3 catalogue of 1.3 million spatially resolved binaries with >90% probability of being bound, from an empirical chance-alignment rate; the catalogue is public (Zenodo 4435257)'
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.5281/zenodo.4435257
+  retrieved: 2026-12-07
+  depth: full
+  claim: 'El-Badry: "Wide binaries from Gaia eDR3", the public catalogue of El-Badry, Rix & Heintz 2021 (all_columns_catalog.fits.gz, CC-BY-4.0), read for source_id1, source_id2, sep_AU and R_chance_align'
+  role: method
+- probe: kepler-false-positive-sources
+  id: 10.1051/0004-6361/202662746
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: 'Binnenfeld et al.: Gaia DR4 transit search over epoch photometry (known planets, reported candidates, 362 new candidates); the DR4 planetary-transit table the draft queries, with no KOI cross-match'
+  role: method
+- probe: kepler-false-positive-sources
+  id: arXiv:2612.06191
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: 'Gaia Collaboration, Brown, Vallenari et al.: Gaia DR4 content and properties, the release summary covering its eclipsing-binary solutions; no DOI yet on 2026-12-08'
+  role: method
+- probe: kepler-false-positive-sources
+  id: ads:2016ksci.rept....2V
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: 'Van Cleve et al.: Kepler Data Characteristics Handbook (KSCI-19040-005), cited with the MAST DOI as the Kepler data credit'
+  role: method
+- probe: kepler-false-positive-sources
+  id: ascl:1812.013
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: 'Lightkurve Collaboration: Lightkurve, Kepler and TESS time-series analysis in Python, used to read light curves'
+  role: method
+- probe: kepler-false-positive-sources
+  id: ksci:19093-003
+  retrieved: 2026-12-08
+  depth: full
+  claim: 'Bryson et al. 2017: the Kepler Certified False Positive Table document (KSCI-19093-003), defining the dispositions and free-text comments the draft scores against'
+  role: method

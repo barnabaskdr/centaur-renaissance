@@ -11,11 +11,15 @@ from scipy.stats import chi2, norm, t
 from sibling_sex.listing_order import PARTNER
 from sibling_sex.sibship_clustering import OUT
 
+# 1950 came after listing_order froze; 1900 and 1910 use the HISTID re-extracts, whose districts are keyed by state
+_REKEYED = {"usa_00005": "usa_00017", "usa_00004": "usa_00018"}
+CENSUSES = {_REKEYED.get(k, k): v for k, v in PARTNER.items()} | {"usa_00016": ("1950", "Ancestry")}
+
 
 def main() -> None:
     """Print each census's slope less its shuffled slope, Cochran's Q and the transcriber regression."""
     rows = []
-    for ext, (year, who) in PARTNER.items():
+    for ext, (year, who) in CENSUSES.items():
         path = OUT / f"referee_{ext}.json"
         if path.exists():
             b, lo, hi = json.loads(path.read_text())["cluster_ci95"]["beta"]

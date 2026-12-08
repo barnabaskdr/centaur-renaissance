@@ -195,9 +195,14 @@ def _run_frozen(script: str, *, s: Stratum, inputs: tuple[Path, Path], label: st
         return picked
 
     argv = [script, str(EMPTY), str(s.stack), str(kp_path), str(eq_path), str(out_csv)]
-    with mock.patch("random.seed", fixed_seed), mock.patch("random.sample", recording_sample):
-        with mock.patch("sys.argv", argv), log.open("w") as handle, contextlib.redirect_stdout(handle):
-            ns = runpy.run_path(script, run_name="__main__")
+    with (
+        mock.patch("random.seed", fixed_seed),
+        mock.patch("random.sample", recording_sample),
+        mock.patch("sys.argv", argv),
+        log.open("w") as handle,
+        contextlib.redirect_stdout(handle),
+    ):
+        ns = runpy.run_path(script, run_name="__main__")
     return ns, drawn
 
 

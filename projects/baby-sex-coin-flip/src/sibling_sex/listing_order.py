@@ -31,7 +31,7 @@ def children(src: Path) -> pl.DataFrame:
     """Kept children with birth-order and line-order predecessor sexes, as in sibship_clustering's sibship rules."""
     cols = ["SERIAL", "PERNUM", "MOMLOC", "STEPMOM", "SEX", "AGE"]
     cols += [c for c in ("QSEX", "QAGE") if c in pl.read_csv(src, n_rows=1).columns]
-    kids = pl.read_csv(src, columns=cols, schema_overrides={c: pl.Int64 for c in cols}).filter(
+    kids = pl.read_csv(src, columns=cols, schema_overrides=dict.fromkeys(cols, pl.Int64)).filter(
         (pl.col("MOMLOC") > 0)
         & (pl.col("STEPMOM") == 0)
         & (pl.col("AGE") <= MAX_CHILD_AGE)

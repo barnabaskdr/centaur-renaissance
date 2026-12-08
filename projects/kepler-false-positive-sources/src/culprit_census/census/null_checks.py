@@ -10,6 +10,7 @@ import os
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 
 from culprit_census.census.all_offset_folds import _fetch, _fold
 from culprit_census.census.erratum_recount import corrected
@@ -19,16 +20,18 @@ PHASE_OUT, BUDGET_S, SNR, SHIFTS = "out/phase_null.jsonl", 25 * 60, 7.0, (0.25, 
 
 def _census() -> tuple[dict, dict, list, list]:
     srcs = {}
-    for line in open("out/census_all.jsonl"):
-        r = json.loads(line)
-        srcs[r["koi"]] = r
+    with open("out/census_all.jsonl") as fh:
+        for line in fh:
+            r = json.loads(line)
+            srcs[r["koi"]] = r
     culprit, calib = {}, []
-    for line in open("out/census_all_xmatch.txt").read().splitlines()[1:]:
-        f = [x.strip() for x in line.split("|")]
-        if len(f) > 7:
-            culprit[f[0]] = f[1]
-            if f[7].startswith("same"):
-                calib.append(f[0])
+    with open("out/census_all_xmatch.txt") as fh:
+        for line in fh.read().splitlines()[1:]:
+            f = [x.strip() for x in line.split("|")]
+            if len(f) > 7:
+                culprit[f[0]] = f[1]
+                if f[7].startswith("same"):
+                    calib.append(f[0])
     return srcs, culprit, corrected()[5], calib
 
 
@@ -41,12 +44,13 @@ def _deficit(s: dict) -> float:
 def leak() -> None:
     """Print the controls' leak envelope and which census culprits clear it."""
     leaks = []
-    for r in json.load(open("out/controls300.json")):
-        s = [x for x in r["srcs"] if "depth" in x]
-        host = next((x for x in s if x["dist"] == 0), None)
-        if not host or host["snr"] < SNR or host["depth"] <= 0:
-            continue
-        leaks += [_deficit(x) / _deficit(host) for x in s if x["dist"] > 0 and x["snr"] >= SNR]
+    with open("out/controls300.json") as fh:
+        for r in json.load(fh):
+            s = [x for x in r["srcs"] if "depth" in x]
+            host = next((x for x in s if x["dist"] == 0), None)
+            if not host or host["snr"] < SNR or host["depth"] <= 0:
+                continue
+            leaks += [_deficit(x) / _deficit(host) for x in s if x["dist"] > 0 and x["snr"] >= SNR]
     leaks = [v for v in leaks if math.isfinite(v)]
     env = max(leaks)
     print(f"controls: {len(leaks)} neighbours at SNR >= {SNR} beside a host-class planet; leak ratio max {env:.3f}")
@@ -86,7 +90,11 @@ def phase() -> None:
     with open("data/cumulative.csv", newline="") as fh:
         eph = {r["kepoi_name"]: (float(r["koi_period"]), float(r["koi_time0bk"]), float(r["koi_duration"]))
                for r in csv.DictReader(fh) if r["kepoi_name"] in set(firm) | set(calib)}  # fmt: skip
-    done = {json.loads(line)["koi"] for line in open(PHASE_OUT)} if os.path.exists(PHASE_OUT) else set()
+    done = (
+        {json.loads(line)["koi"] for line in Path(PHASE_OUT).read_text().splitlines()}
+        if os.path.exists(PHASE_OUT)
+        else set()
+    )
     todo = [k for k in firm + calib if k not in done]
     start = time.monotonic()
     with open(PHASE_OUT, "a") as fh, ThreadPoolExecutor(8) as ex:
@@ -106,14 +114,16 @@ def phase() -> None:
             for fn, new in fetched.values():
                 if new and fn:
                     os.remove(fn)
-    left = len(todo) - sum(1 for _ in open(PHASE_OUT)) + len(done)
+    with open(PHASE_OUT) as fh2:
+        left = len(todo) - sum(1 for _ in fh2) + len(done)
     print(f"{left} culprits left")
 
 
 def read() -> None:
     """Print the phase-null flags, then the firm count once both checks are read."""
     srcs, _, firm, calib = _census()
-    rows = {r["koi"]: r for r in map(json.loads, open(PHASE_OUT))}
+    with open(PHASE_OUT) as fh:
+        rows = {r["koi"]: r for r in map(json.loads, fh)}
     for name, kois in (("corrected census", firm), ("calibrators", calib)):
         flagged, unmeasured = [], 0
         for k in kois:

@@ -90,9 +90,9 @@ def run(deadline_s: float) -> None:
         if todo and len(live) < WORKERS and time.time() - start < deadline_s:
             koi, fam, c = todo.pop(0)
             (OUT / koi / f"c{c}").mkdir(parents=True, exist_ok=True)
-            log = open(OUT / koi / f"c{c}" / f"{fam}.log", "w")
-            cmd = [sys.executable, "-m", "culprit_census.fpp.converge", "one", koi, fam, str(c)]
-            live.append(subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT, preexec_fn=lambda: os.nice(15)))
+            with open(OUT / koi / f"c{c}" / f"{fam}.log", "w") as log:
+                cmd = [sys.executable, "-m", "culprit_census.fpp.converge", "one", koi, fam, str(c)]
+                live.append(subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT, preexec_fn=lambda: os.nice(15)))
             continue
         if not live:
             break

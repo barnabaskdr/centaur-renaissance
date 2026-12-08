@@ -13,12 +13,12 @@ The slope of each later child's sex on its older siblings' boy share is zero und
 | `listing_order.py` | Whether a child's sex follows the sibling listed above it or the one born before it |
 | `district_cluster_checks.py` | Post hoc: district-cluster bootstrap of the slope, the neighbour placebo, and mothers with no dead children |
 | `transcriber_heterogeneity.py` | Post hoc: Cochran's Q and a regression of the slope on transcriber and census year |
-| `figures.py` | The paper's figure, from the result files |
+| `report/figures.py` | The paper's figure, from the result files |
 
 ## Layout
 
 ```
-src/sibling_sex/      the extract, clustering, listing-order and check scripts, and the figures
+src/sibling_sex/      the extract, clustering, listing-order and check scripts; report/ the figures
 data/manifest.yaml    every extract's source, date, size and sha256
 docs/literature.yaml  the works relied on
 ```
@@ -42,7 +42,7 @@ uv run python -m sibling_sex.ipums_extract fetch 3
 uv run python -m sibling_sex.sibship_clustering dl/usa_00003.csv.gz 12 shuffle
 uv run python -m sibling_sex.district_cluster_checks dl/usa_00003.csv.gz 12
 uv run python -m sibling_sex.transcriber_heterogeneity
-uv run python -m sibling_sex.figures
+uv run python -m sibling_sex.report.figures
 ```
 
 A fresh fetch needs the IPUMS key and a wait for each extract; the file number in `dl/` is the extract number IPUMS assigns, and the manifest names the sample behind each. Each script's docstring gives its arguments, and the scripts write aggregates to `out/`.

@@ -62,7 +62,7 @@ def _indices(first: dt.date, *, n: int) -> np.ndarray:
 
 def _series(arr: np.ndarray, *, lat: float, lon: float) -> np.ndarray:
     y, x = (lat - LA1) / DLA, (lon - LO1) / DLO
-    y0, x0 = int(math.floor(y)), int(math.floor(x))
+    y0, x0 = math.floor(y), math.floor(x)
     fy, fx = y - y0, x - x0
     x1 = (x0 + 1) % arr.shape[3]
     cells = arr[:, :, y0 : y0 + 2][:, :, :, [x0, x1]].astype(float)
@@ -73,10 +73,7 @@ def _series(arr: np.ndarray, *, lat: float, lon: float) -> np.ndarray:
 def _fires(tec: np.ndarray, *, disturbed: np.ndarray, i_ref: int, need: int) -> bool | None:
     if i_ref - WINDOW - BASE < 0 or i_ref > len(tec) or np.isnan(tec[i_ref - WINDOW - BASE : i_ref]).any():
         return None
-    for i in range(i_ref - WINDOW, i_ref):
-        if not disturbed[i] and _band_out(x=tec, i=i).sum() >= need:
-            return True
-    return False
+    return any(not disturbed[i] and _band_out(x=tec, i=i).sum() >= need for i in range(i_ref - WINDOW, i_ref))
 
 
 def _gc(a: float, *, b: float, c: float, d: float) -> float:

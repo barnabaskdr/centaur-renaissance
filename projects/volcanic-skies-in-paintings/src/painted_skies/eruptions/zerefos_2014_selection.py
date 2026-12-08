@@ -20,7 +20,8 @@ MIN_AFTER, ALPHA = 10, 0.05
 def main() -> None:
     """Measure each fetched work's sky and print per-eruption counts, the pooled contrast and its one-sided p."""
     dl = Path(sys.argv[2])
-    works = [r for r in csv.DictReader(Path(sys.argv[1]).open()) if (dl / f"{r['acc']}.jpg").exists()]
+    with Path(sys.argv[1]).open() as fh:
+        works = [r for r in csv.DictReader(fh) if (dl / f"{r['acc']}.jpg").exists()]
     segment = segmenter()
     data = []
     with (OUT / "zerefos2014_sky.jsonl").open("w") as f:

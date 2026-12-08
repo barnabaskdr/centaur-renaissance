@@ -376,3 +376,39 @@
   depth: abstract
   claim: "GFZ's Hpo dataset (V3.0), source of the half-hourly Hp30 index the Li et al. rule screens on, CC BY 4.0"
   role: method
+- probe: ionosphere-earthquake-warning
+  id: "10.1016/j.asr.2017.03.018"
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: "Efendi and Arıkan's DROT (disturbance rate of TEC) definition, the algorithm behind the Karatay et al. (2026a) anomaly line, cited at the author's request"
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: "10.1016/j.asr.2020.01.042"
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: "Karatay (2020) applies DROT to TNPGN GPS-TEC to detect ionospheric disturbances; the 50–70% ordinary-day DROT figure is the author's report in her 2026-12-07 reply, not read in the paper (no abstract served)"
+  role: limit
+- probe: ionosphere-earthquake-warning
+  id: "10.1029/2002ja009605"
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: "Arıkan, Erol and Arıkan (2003): Reg-Est regularised single-station TEC estimation, the input method of the Karatay et al. DROT and AdaBoost papers"
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: "10.1029/2004rs003061"
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: "Arıkan, Erol and Arıkan (2004): Reg-Est for vertical TEC over a desired time period at one receiver, part of the IONOLAB-TEC input chain"
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: "10.1029/2007ja012459"
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: "Nayir et al. (2007): TEC estimation with Reg-Est at Turkish stations, the third Reg-Est reference the author asked us to cite"
+  role: method
+- probe: ionosphere-earthquake-warning
+  id: "10.1002/swe.20054"
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: "Sezen et al. (2013): the IONOLAB-TEC online service computing Reg-Est TEC from user RINEX, the route by which the author's input could be rebuilt"
+  role: method

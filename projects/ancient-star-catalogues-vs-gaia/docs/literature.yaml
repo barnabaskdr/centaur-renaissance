@@ -1,8 +1,8 @@
 - probe: ancient-star-catalogues-vs-gaia
   id: arXiv:2606.30748
-  retrieved: 2026-11-30
-  depth: abstract
-  claim: Waisberg and Katz find θ Eridani's discrepancy (ΔV about 2.7) the largest among about 1,000 Almagest stars and read it as a millenary stellar transient seen by Hipparchus, Ptolemy and al-Sufi
+  retrieved: 2026-12-07
+  depth: full
+  claim: "v1: θ Eridani's discrepancy (ΔV about 2.7) is the largest of 992 Almagest stars and second of 990 in al-Sufi, read as a millenary transient; de Houtman gives 3, Halley 3.0, Lacaille third magnitude; al-Sufi revised many magnitudes but kept θ Eridani; no chance probability is given"
   role: precedent
 - probe: ancient-star-catalogues-vs-gaia
   id: 10.1051/0004-6361:20031730
@@ -117,4 +117,46 @@
   retrieved: 2026-12-01
   depth: metadata
   claim: "VizieR catalogue access tool, CDS; the DOI its acknowledgement asks for"
+  role: data
+- probe: ancient-star-catalogues-vs-gaia
+  id: arXiv:2008.04967
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: "Ptolemy, al-Sufi and Tycho converted to Johnson V against Hipparcos with linear, colour, extinction and surrounding-brightness terms; the residual variance measures accuracy"
+  role: competitor
+- probe: ancient-star-catalogues-vs-gaia
+  id: arXiv:2412.13756
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: "Fabricius's 1596 and 1609 naked-eye observations of Mira give its brightness, colour and a period near 330 days; a recent Astronomische Nachrichten paper of this kind"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: arXiv:1303.1833
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: "Ptolemy, al-Sufi and Tycho magnitudes all corrected for extinction; al-Sufi's magnitudes are his own and differ substantially from the Almagest"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.66977/xsci.2611.0037
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Waisberg and Katz's θ Eridani paper reposted on xsci, v1 2026-11-19, same text as arXiv:2606.30748 v1; no journal version or reply found as of 2026-12-08"
+  role: competitor
+- probe: ancient-star-catalogues-vs-gaia
+  id: arXiv:2512.13277
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Neuhäuser et al. (A&A 2025) reject three proposed historical nova identifications on position, object type and light curve: a sceptical recheck of historical-record claims"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: 10.1002/asna.70024
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Fischer, Halm and the Neuhäusers (AN 2025) compare Arabic records of SN 1181 and 1006 with α Cas: a recent Astronomische Nachrichten paper on historical brightness records"
+  role: precedent
+- probe: ancient-star-catalogues-vs-gaia
+  id: arXiv:2206.08243
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Vanin and Cusinato's Italian translation of Hipparchus's Commentary on Aratus with an astronomical commentary; the abstract does not confirm per-star identifications"
   role: data

@@ -24,6 +24,17 @@ from culprit_census.vetting.archive_vetting import NEA, SIMBAD, _tap
 from culprit_census.vetting.odd_even import _depth, _fetch
 
 OUT = "out"
+
+
+# The first column of both VizieR exports is the KIC number; units and dashes rows are not digits.
+def _eb_kics() -> set[str]:
+    kics: set[str] = set()
+    for path in ("out/kepler_ebs_kirk2016.tsv", "out/kepler_ebs_villanova2019.tsv"):
+        with open(f"{OUT}/{path}") as fh:
+            kics |= {c for ln in fh if (c := ln.split("\t")[0].strip()).isdigit()}
+    return kics
+
+
 # ESA's TAP sync endpoint served its web page instead of results on 2026-11-29; AIP mirrors Gaia DR3.
 AIP = "https://gaia.aip.de/tap/sync"
 MIN_IN = 1  # an eclipse counts as covered with a good point within 0.35 durations; 3 failed every eclipse under ~2.5 h
@@ -66,12 +77,7 @@ def outside() -> None:
     veb = {
         x["source_id"] for x in _gaia(f"SELECT source_id FROM gaiadr3.vari_eclipsing_binary WHERE source_id IN ({ids})")
     }
-    kic_eb = {  # the first column of both VizieR exports is the KIC number; units and dashes rows are not digits
-        ln.split("\t")[0].strip()
-        for path in ("out/kepler_ebs_kirk2016.tsv", "out/kepler_ebs_villanova2019.tsv")
-        for ln in open(f"{OUT}/{path}")
-        if ln.split("\t")[0].strip().isdigit()
-    }
+    kic_eb = _eb_kics()
     with open(f"{OUT}/recheck_outside.tsv", "w", newline="") as fh:
         w = csv.writer(fh, delimiter="\t")
         w.writerow(("koi", "culprit", "r", "r_lo", "r_hi", "gaia_eb", "kepler_eb", "simbad"))
@@ -107,7 +113,8 @@ def _odd_even(fn: str, *, period: float, t0: float, w: float) -> float:
 def lcs() -> None:
     """Count covered eclipses on each culprit and score odd-even on SNR-7 neighbours of host-class controls."""
     rows = _catalogue()
-    controls = json.load(open(f"{OUT}/controls300.json"))
+    with open(f"{OUT}/controls300.json") as fh2:
+        controls = json.load(fh2)
     nbs = []
     for c in controls:
         s = [x for x in c["srcs"] if "depth" in x]
@@ -161,13 +168,9 @@ def summary() -> None:
     """Print the newness, eclipse-count and control odd-even figures over the rows with neither flag."""
     cat = {r["koi"]: r for r in _catalogue()}
     firm = [k for k, r in cat.items() if r["flag_leak"] == r["flag_off_ephemeris"] == r["flag_contradicted"] == "0"]
-    out = {r["koi"]: r for r in csv.DictReader(open(f"{OUT}/recheck_outside.tsv"), delimiter="\t")}
-    eb = {
-        ln.split("\t")[0].strip()
-        for path in ("out/kepler_ebs_kirk2016.tsv", "out/kepler_ebs_villanova2019.tsv")
-        for ln in open(f"{OUT}/{path}")
-        if ln.split("\t")[0].strip().isdigit()
-    }
+    with open(f"{OUT}/recheck_outside.tsv") as fh:
+        out = {r["koi"]: r for r in csv.DictReader(fh, delimiter="\t")}
+    eb = _eb_kics()
     sim = {k for k in firm if "|EB*|" in out[k]["simbad"]}
     host = {k for k in firm if cat[k]["kepid"].lstrip("0") in eb}
     culp = {k for k in firm if cat[k]["culprit"].removeprefix("kic-").lstrip("0") in eb}
@@ -176,9 +179,11 @@ def summary() -> None:
           f"{sum(out[k]['gaia_eb'] == 'True' for k in sim)}; culprit in a Kepler EB catalogue {len(culp)}; "
           f"host in a Kepler EB catalogue {len(host)}; both {len(sim & host)}; "
           f"neither {len(set(firm) - sim - host)}")  # fmt: skip
-    lc = list(csv.DictReader(open(f"{OUT}/recheck_lcs.tsv"), delimiter="\t"))
-    ec = csv.DictReader(open(f"{OUT}/recheck_eclipses.tsv"), delimiter="\t")
-    ecl = np.array([int(r["eclipses"]) for r in ec if r["koi"] in firm and r["eclipses"]])
+    with open(f"{OUT}/recheck_lcs.tsv") as fh:
+        lc = list(csv.DictReader(fh, delimiter="\t"))
+    with open(f"{OUT}/recheck_eclipses.tsv") as fh:
+        ec = csv.DictReader(fh, delimiter="\t")
+        ecl = np.array([int(r["eclipses"]) for r in ec if r["koi"] in firm and r["eclipses"]])
     print(f"covered eclipses on {ecl.size} culprits: min {ecl.min()}, median {np.median(ecl):.0f}, "
           f"under 3 {(ecl < 3).sum()}, under 5 {(ecl < 5).sum()}, under 10 {(ecl < 10).sum()}")  # fmt: skip
     oe = np.array([float(r["odd_even_sigma"]) for r in lc if r["kind"] == "control_neighbour" and r["odd_even_sigma"]])
@@ -192,7 +197,8 @@ def summary() -> None:
     for line in (6.7, float(np.percentile(oe, 99))):
         unequal = {k for k, v in num.items() if v["odd_even_sigma"] > line}
         print(f"odd-even above {line:.2f}: {len(unequal)}; deep, unequal or secondary: {len(deep | unequal | sec)}")
-    ecn = {r["koi"]: r["eclipses"] for r in csv.DictReader(open(f"{OUT}/recheck_eclipses.tsv"), delimiter="\t")}
+    with open(f"{OUT}/recheck_eclipses.tsv") as fh:
+        ecn = {r["koi"]: r["eclipses"] for r in csv.DictReader(fh, delimiter="\t")}
     for k in sorted(k for k in firm if cat[k]["planet_sized_vetting"] == "candidate"):
         r, lo, hi = (float(out[k][c]) for c in ("r", "r_lo", "r_hi"))
         rp = (float(cat[k]["culprit_depth_ppm"]) * 1e-6) ** 0.5 * 109.076  # Earth radii per solar radius
@@ -207,11 +213,10 @@ BINS = ((0, 4), (4, 7), (7, 10), (10, 15), (15, 31))
 
 def agree() -> None:
     """Print table agreement by separation and rival neighbour, and the leakage, depth, EB and overlap splits."""
-    rec = {r["koi"]: r for r in map(json.loads, open("out/census_all.jsonl")) if r["set"] == "fp"}
-    fpw = {
-        r["kepoi_name"]: r
-        for r in csv.DictReader(x for x in open("out/check-2026-10-29/dl/fpwg.csv") if not x.startswith("#"))
-    }
+    with open("out/census_all.jsonl") as fh:
+        rec = {r["koi"]: r for r in map(json.loads, fh) if r["set"] == "fp"}
+    with open("out/check-2026-10-29/dl/fpwg.csv") as fh:
+        fpw = {r["kepoi_name"]: r for r in csv.DictReader(x for x in fh if not x.startswith("#"))}
     fp = {k: r["fpwg_comment"] for k, r in fpw.items()}
 
     def src(k: str, name: str) -> dict:
@@ -221,24 +226,26 @@ def agree() -> None:
         return any(x["fname"] != name and x.get("snr", 0) >= 7 for x in rec[k]["srcs"][1:])
 
     tested = []  # (koi, census culprit, agrees) where the table's star is in the census's list with a fold
-    for line in open("out/census_all_xmatch.txt").read().splitlines()[1:]:
-        f = [x.strip() for x in line.split("|")]
-        if len(f) <= 7:
-            continue
-        if f[7].startswith("same"):
-            tested.append((f[0], f[1], True))
-        elif f[7].startswith("different") and "unobserved" not in fp[f[0]]:
-            ids = {int(m) for m in re.findall(r"\d{6,9}", f[7])}
-            folded = {int(x["fname"][4:]) for x in rec[f[0]]["srcs"] if x["fname"].startswith("kic-") and "snr" in x}
-            if ids & folded:
-                tested.append((f[0], f[1], False))
+    with open("out/census_all_xmatch.txt") as fh:
+        for line in fh.read().splitlines()[1:]:
+            f = [x.strip() for x in line.split("|")]
+            if len(f) <= 7:
+                continue
+            if f[7].startswith("same"):
+                tested.append((f[0], f[1], True))
+            elif f[7].startswith("different") and "unobserved" not in fp[f[0]]:
+                ids = {int(m) for m in re.findall(r"\d{6,9}", f[7])}
+                folded = {
+                    int(x["fname"][4:]) for x in rec[f[0]]["srcs"] if x["fname"].startswith("kic-") and "snr" in x
+                }
+                if ids & folded:
+                    tested.append((f[0], f[1], False))
     cat = [r for r in _catalogue() if r["flag_leak"] == r["flag_off_ephemeris"] == r["flag_contradicted"] == "0"]
     print(f"table-named culprits the census could test: {len(tested)}, same star {sum(t[2] for t in tested)}")
-    basis = {
-        f[0]: f[7]
-        for line in open("out/census_all_xmatch.txt").read().splitlines()[1:]
-        if len(f := [x.strip() for x in line.split("|")]) > 7
-    }
+    with open("out/census_all_xmatch.txt") as fh:
+        basis = {
+            f[0]: f[7] for line in fh.read().splitlines()[1:] if len(f := [x.strip() for x in line.split("|")]) > 7
+        }
     by_comment = [t for t in tested if "comment" in basis[t[0]]]
     print(
         f"  named in a comment: {len(by_comment)}, same star {sum(t[2] for t in by_comment)}; ephemeris flag only:"
@@ -261,7 +268,8 @@ def agree() -> None:
         e = [x for x in tested if fn(x[0], x[1]) and x not in by_comment]
         print(f"  comment-named {lab}: {len(t) - sum(x[2] for x in t)} wrong of {len(t)}; "
               f"ephemeris-flag {lab}: {len(e) - sum(x[2] for x in e)} wrong of {len(e)}")  # fmt: skip
-    di = {r["koi"]: r for r in csv.DictReader(open("out/dicentroid.tsv"), delimiter="\t")}
+    with open("out/dicentroid.tsv") as fh:
+        di = {r["koi"]: r for r in csv.DictReader(fh, delimiter="\t")}
     measured = {
         "unnamed": corrected()[4],
         "calibrators": [k for k, r in di.items() if r["class"] == "same" and r["nearest"] not in ("", "nan", "-")],
@@ -285,7 +293,8 @@ def agree() -> None:
           f"{sum(float(r['sep_arcsec']) <= 2.3 for r in below)}; beyond: "
           + " ".join(f"{r['koi']}:{r['sep_arcsec']}:{r['culprit_depth_ppm']}/{r['koi_depth_ppm']}"
                      for r in below if float(r["sep_arcsec"]) > 2.3))  # fmt: skip
-    out = {r["koi"]: r for r in csv.DictReader(open(f"{OUT}/recheck_outside.tsv"), delimiter="\t")}
+    with open(f"{OUT}/recheck_outside.tsv") as fh:
+        out = {r["koi"]: r for r in csv.DictReader(fh, delimiter="\t")}
     gaia_only = [r["koi"] for r in cat if out[r["koi"]]["gaia_eb"] == "True" and "|EB*|" not in out[r["koi"]]["simbad"]]
     print(f"culprits in Gaia DR3's EB table but not typed EB by SIMBAD: {len(gaia_only)}")
     cand = [r for r in cat if r["planet_sized_vetting"] == "candidate"]
@@ -297,9 +306,10 @@ def agree() -> None:
         f"firm culprits whose certified row flags the centroid offset invalid: {sorted(inval & {r['koi'] for r in cat})}"
     )
     by_culprit: dict[str, list[str]] = {}
-    for line in open("out/census_all_classify.txt"):
-        if m := re.match(r"fp\s+(\S+)\s+P=\s*(\S+) .*-> neighbour nb (\S+)", line):
-            by_culprit.setdefault(m[3], []).append(f"{m[1]}:{m[2]}")
+    with open("out/census_all_classify.txt") as fh:
+        for line in fh:
+            if m := re.match(r"fp\s+(\S+)\s+P=\s*(\S+) .*-> neighbour nb (\S+)", line):
+                by_culprit.setdefault(m[3], []).append(f"{m[1]}:{m[2]}")
     print(f"neighbours blamed for more than one KOI: {[(c, v) for c, v in by_culprit.items() if len(v) > 1]}")
     res = np.array([float(r["centroid_to_culprit_arcsec"]) for r in cat])
     print(
@@ -313,8 +323,10 @@ def doubts() -> None:
     cat = {
         r["koi"]: r for r in _catalogue() if r["flag_leak"] == r["flag_off_ephemeris"] == r["flag_contradicted"] == "0"
     }
-    out = {r["koi"]: r for r in csv.DictReader(open(f"{OUT}/recheck_outside.tsv"), delimiter="\t")}
-    srcs = {r["koi"]: r["srcs"] for r in map(json.loads, open(f"{OUT}/census_all.jsonl")) if r["koi"] in cat}
+    with open(f"{OUT}/recheck_outside.tsv") as fh:
+        out = {r["koi"]: r for r in csv.DictReader(fh, delimiter="\t")}
+    with open(f"{OUT}/census_all.jsonl") as fh:
+        srcs = {r["koi"]: r["srcs"] for r in map(json.loads, fh) if r["koi"] in cat}
     sim = {k for k in cat if "|EB*|" in out[k]["simbad"]}
     close = {k for k in sim if float(cat[k]["sep_arcsec"]) < 2}
     print(f"SIMBAD EB {len(sim)}, culprit within 2 arcsec of the host {len(close)}: {sorted(close)}")
@@ -340,12 +352,14 @@ def doubts() -> None:
 def fpp() -> None:
     """Print each planet-like culprit's last TRICERATOPS FPP: the converged pooled value, else the first run's."""
     last: dict[str, str] = {}
-    for line in open(f"{OUT}/fpp_2026-11-14.txt"):
-        if m := re.match(r"\s+(K\d+\.\d+) \S+ FPP (\S+) (.+)$", line):
-            last[m[1]] = f"{float(m[2]):.2g} {m[3].strip()} (first run)"
-    for line in open(f"{OUT}/fpp_converge_read.txt"):
-        if m := re.match(r"(K\d+\.\d+): .* FPP (\S+) .*-> (.+)$", line):
-            last[m[1]] = f"{float(m[2]):.2g} {m[3].strip()} (converged)"
+    with open(f"{OUT}/fpp_2026-11-14.txt") as fh:
+        for line in fh:
+            if m := re.match(r"\s+(K\d+\.\d+) \S+ FPP (\S+) (.+)$", line):
+                last[m[1]] = f"{float(m[2]):.2g} {m[3].strip()} (first run)"
+    with open(f"{OUT}/fpp_converge_read.txt") as fh:
+        for line in fh:
+            if m := re.match(r"(K\d+\.\d+): .* FPP (\S+) .*-> (.+)$", line):
+                last[m[1]] = f"{float(m[2]):.2g} {m[3].strip()} (converged)"
     cat = [r for r in _catalogue() if r["flag_leak"] == r["flag_off_ephemeris"] == r["flag_contradicted"] == "0"]
     cand = sorted(r["koi"] for r in cat if r["planet_sized_vetting"] == "candidate")
     calls = [last.get(k, "none") for k in cand]
@@ -357,30 +371,34 @@ def fpp() -> None:
 
 def filtered() -> None:
     """Print comment-named agreement after the centroid filter, counting unmeasured and UKIRT-numbered parents."""
-    rec = {r["koi"]: r for r in map(json.loads, open("out/census_all.jsonl")) if r["set"] == "fp"}
-    rows = csv.DictReader(x for x in open("out/check-2026-10-29/dl/fpwg.csv") if not x.startswith("#"))
-    fp = {r["kepoi_name"]: r["fpwg_comment"] for r in rows}
-    di = {r["koi"]: r for r in csv.DictReader(open("out/dicentroid.tsv"), delimiter="\t")}
+    with open("out/census_all.jsonl") as fh:
+        rec = {r["koi"]: r for r in map(json.loads, fh) if r["set"] == "fp"}
+    with open("out/check-2026-10-29/dl/fpwg.csv") as fh:
+        rows = csv.DictReader(x for x in fh if not x.startswith("#"))
+        fp = {r["kepoi_name"]: r["fpwg_comment"] for r in rows}
+    with open("out/dicentroid.tsv") as fh:
+        di = {r["koi"]: r for r in csv.DictReader(fh, delimiter="\t")}
     tally: dict[tuple[str, str], int] = {}
-    for line in open("out/census_all_xmatch.txt").read().splitlines()[1:]:
-        f = [x.strip() for x in line.split("|")]
-        if len(f) <= 7 or "comment" not in f[7] or not f[7].startswith(("same", "different")):
-            continue
-        k, cat = f[0], "same"
-        if f[7].startswith("different"):
-            ids = {int(m) for m in re.findall(r"\d{6,9}", f[7])}
-            kic = {int(x["fname"][4:]): "snr" in x for x in rec[k]["srcs"] if x["fname"].startswith("kic-")}
-            if any(i >= 13_000_000 for i in ids):  # UKIRT-era Kepler IDs; no Gaia link here
-                cat = "ukirt"
-            elif "unobserved" in fp[k]:
-                cat = "parent unobserved"
-            else:
-                cat = "wrong, parent folded" if any(kic.get(i) for i in ids) else "parent not folded or not listed"
-        d = di.get(k)
-        near = "no centroid" if d is None or d["nearest"] in ("", "nan", "-") else str(d["culprit"] == d["nearest"])
-        tally[cat, near] = tally.get((cat, near), 0) + 1
-        if cat != "same" and near == "True":
-            print(f"  passes centroid: {k} {cat}, census culprit {f[1]}")
+    with open("out/census_all_xmatch.txt") as fh:
+        for line in fh.read().splitlines()[1:]:
+            f = [x.strip() for x in line.split("|")]
+            if len(f) <= 7 or "comment" not in f[7] or not f[7].startswith(("same", "different")):
+                continue
+            k, cat = f[0], "same"
+            if f[7].startswith("different"):
+                ids = {int(m) for m in re.findall(r"\d{6,9}", f[7])}
+                kic = {int(x["fname"][4:]): "snr" in x for x in rec[k]["srcs"] if x["fname"].startswith("kic-")}
+                if any(i >= 13_000_000 for i in ids):  # UKIRT-era Kepler IDs; no Gaia link here
+                    cat = "ukirt"
+                elif "unobserved" in fp[k]:
+                    cat = "parent unobserved"
+                else:
+                    cat = "wrong, parent folded" if any(kic.get(i) for i in ids) else "parent not folded or not listed"
+            d = di.get(k)
+            near = "no centroid" if d is None or d["nearest"] in ("", "nan", "-") else str(d["culprit"] == d["nearest"])
+            tally[cat, near] = tally.get((cat, near), 0) + 1
+            if cat != "same" and near == "True":
+                print(f"  passes centroid: {k} {cat}, census culprit {f[1]}")
     for (cat, near), n in sorted(tally.items()):
         print(f"{cat:32} nearest centroid {near:12} {n}")
 
@@ -388,23 +406,25 @@ def filtered() -> None:
 def trace() -> None:
     """Print the controls' leaked-depth medians by separation and the culprits outside their flux-ratio range."""
     ratios, flux = {b: [] for b in ((0, 5), (5, 7), (7, 10))}, []
-    for r in json.load(open("out/controls300.json")):
-        s = [x for x in r["srcs"] if "depth" in x]
-        host = next((x for x in s if x["dist"] == 0), None)
-        if not host or host["snr"] < 7 or host["depth"] <= 0:
-            continue
-        for x in s:
-            if x["dist"] > 0:
-                for lo, hi in ratios:
-                    if lo <= x["dist"] < hi:
-                        ratios[lo, hi].append(x["depth"] / host["depth"])
-                if x["snr"] >= 7 and x.get("flux", 0) > 0 and host.get("flux", 0) > 0:
-                    flux.append(x["flux"] / host["flux"])
+    with open("out/controls300.json") as fh:
+        for r in json.load(fh):
+            s = [x for x in r["srcs"] if "depth" in x]
+            host = next((x for x in s if x["dist"] == 0), None)
+            if not host or host["snr"] < 7 or host["depth"] <= 0:
+                continue
+            for x in s:
+                if x["dist"] > 0:
+                    for lo, hi in ratios:
+                        if lo <= x["dist"] < hi:
+                            ratios[lo, hi].append(x["depth"] / host["depth"])
+                    if x["snr"] >= 7 and x.get("flux", 0) > 0 and host.get("flux", 0) > 0:
+                        flux.append(x["flux"] / host["flux"])
     for b, v in ratios.items():
         print(f"control neighbours at {b[0]}-{b[1]} arcsec: median depth ratio {np.median(v):.2f} of {len(v)}")
     lo, hi = min(flux), max(flux)
     print(f"flux ratio of the {len(flux)} SNR-7 control neighbours: {lo:.3f}-{hi:.2f}")
-    rec = {r["koi"]: r for r in map(json.loads, open("out/census_all.jsonl"))}
+    with open("out/census_all.jsonl") as fh:
+        rec = {r["koi"]: r for r in map(json.loads, fh)}
     cat = [r for r in _catalogue() if r["flag_leak"] == r["flag_off_ephemeris"] == r["flag_contradicted"] == "0"]
     out = 0
     for r in cat:

@@ -46,8 +46,8 @@ def run(deadline_s: float) -> None:
             koi, fam, c = todo.pop(0)
             (OUT / f"c{c}").mkdir(parents=True, exist_ok=True)
             cmd = [sys.executable, "-m", "culprit_census.fpp.third_seed", "one", koi, fam, str(c)]
-            log = open(OUT / f"c{c}" / f"{koi}_{fam}.log", "w")
-            live.append(subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT))
+            with open(OUT / f"c{c}" / f"{koi}_{fam}.log", "w") as log:
+                live.append(subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT))
             continue
         if not live:
             break
@@ -72,8 +72,9 @@ def combine() -> None:
         for fam in fpp_split.FAMILIES:
             lnz = defaultdict(list)
             for c in range(k):
-                for r in csv.DictReader(open(OUT / f"c{c}" / f"scen_{kep[koi]}_{fam}.csv")):
-                    lnz[r["scenario"]].append(float(r["lnZ"]))
+                with open(OUT / f"c{c}" / f"scen_{kep[koi]}_{fam}.csv") as fh:
+                    for r in csv.DictReader(fh):
+                        lnz[r["scenario"]].append(float(r["lnZ"]))
             with open(OUT / f"scen_{kep[koi]}_{fam}.csv", "w", newline="") as f:
                 w = csv.writer(f)
                 w.writerow(["scenario", "lnZ"])

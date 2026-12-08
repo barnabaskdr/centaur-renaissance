@@ -61,27 +61,31 @@ def _obs(path: pathlib.Path) -> tuple[np.ndarray, dict[str, np.ndarray]]:
 # SP3-c/d: '*  yyyy mm dd hh mm ss' epochs, 'PG01 x y z clk' in km, GPS time.
 def _sp3(path: pathlib.Path) -> tuple[np.ndarray, dict[str, np.ndarray]]:
     t, pos, sec, day0 = [], {}, 0.0, None
-    for ln in gzip.open(path, "rt"):
-        if ln.startswith("* "):
-            f = ln.split()
-            day0 = day0 or f[3]
-            sec = (f[3] != day0) * 86400 + int(f[4]) * 3600 + int(f[5]) * 60 + float(f[6])  # last epoch is next 00:00
-            t.append(sec)
-        elif ln.startswith("PG"):
-            pos.setdefault(ln[1:4], []).append((sec, float(ln[4:18]), float(ln[18:32]), float(ln[32:46])))
+    with gzip.open(path, "rt") as fh:
+        for ln in fh:
+            if ln.startswith("* "):
+                f = ln.split()
+                day0 = day0 or f[3]
+                sec = (
+                    (f[3] != day0) * 86400 + int(f[4]) * 3600 + int(f[5]) * 60 + float(f[6])
+                )  # last epoch is next 00:00
+                t.append(sec)
+            elif ln.startswith("PG"):
+                pos.setdefault(ln[1:4], []).append((sec, float(ln[4:18]), float(ln[18:32]), float(ln[32:46])))
     return np.array(t), {k: np.array(v) for k, v in pos.items()}
 
 
 # IONEX auxiliary block: 'G01  bias rms  PRN / BIAS / RMS' and 'G  USUD domes  bias rms  STATION / BIAS / RMS', ns.
 def _biases(path: pathlib.Path, *, station: str) -> tuple[dict[str, float], float]:
     sat, sta = {}, None
-    for ln in gzip.open(path, "rt"):
-        if ln[60:].startswith("PRN / BIAS / RMS") and ln[3] == "G":
-            sat[ln[3:6]] = float(ln[6:16])
-        elif ln[60:].startswith("STATION / BIAS / RMS") and ln[3] == "G" and ln[6:10] == station:
-            sta = float(ln[26:36])
-        elif "END OF AUX DATA" in ln:
-            break
+    with gzip.open(path, "rt") as fh:
+        for ln in fh:
+            if ln[60:].startswith("PRN / BIAS / RMS") and ln[3] == "G":
+                sat[ln[3:6]] = float(ln[6:16])
+            elif ln[60:].startswith("STATION / BIAS / RMS") and ln[3] == "G" and ln[6:10] == station:
+                sta = float(ln[26:36])
+            elif "END OF AUX DATA" in ln:
+                break
     if sta is None:
         raise ValueError(f"{path}: no GPS bias for {station}")
     return sat, sta

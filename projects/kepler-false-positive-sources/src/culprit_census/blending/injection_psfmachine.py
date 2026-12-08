@@ -3,8 +3,10 @@ draws, eclipses, fold and rule, with each quarter's photometry from psfmachine 1
 Kepler TPF within 90 arcsec, Gaia DR3 sources to G 19 and the FFI shape model, as Kepler Bonus ran it.
 Arguments: fetch|run|read PRF_DIR; run from the probe folder in the Python 3.11 venv probe.md names"""
 
+import functools
 import json
 import math
+import operator
 import random
 import sys
 import time
@@ -57,7 +59,7 @@ def fetch() -> None:
     NB.mkdir(parents=True, exist_ok=True)
     done = NB / "done.txt"
     seen = set(done.read_text().split()) if done.exists() else set()
-    for r in sum(_draw(), []):
+    for r in functools.reduce(operator.iadd, _draw(), []):
         for p in sorted((TPFS / f"{int(r['kepid']):09d}").glob("*.fits.gz")):
             if p.name in seen:
                 continue
@@ -200,11 +202,11 @@ def run() -> None:
     """Extract, inject and classify every drawn star whose neighbour TPFs are fetched; resumable."""
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / "results.jsonl"
-    done = {json.loads(x)["koi"] for x in open(path)} if path.exists() else set()
+    done = {json.loads(x)["koi"] for x in path.read_text().splitlines()} if path.exists() else set()
     fetched = set((NB / "done.txt").read_text().split())
     todo = [
         r
-        for r in sum(_draw(), [])
+        for r in functools.reduce(operator.iadd, _draw(), [])
         if r["kepoi_name"] not in done
         and all(p.name in fetched for p in (TPFS / f"{int(r['kepid']):09d}").glob("*.fits.gz"))
     ]
@@ -217,7 +219,8 @@ def run() -> None:
 
 def read() -> None:
     """Print injection_standin.py's frozen tallies for this extractor."""
-    rows = [json.loads(x) for x in open(OUT / "results.jsonl")]
+    with open(OUT / "results.jsonl") as fh:
+        rows = [json.loads(x) for x in fh]
     cal = [r for r in rows if r["kind"] == "calibrate" and r["cls"] != "unmeasured"]
     right = sum(r["cls"] == "neighbour" and r["named"] == r["target"] for r in cal)
     print(f"calibrators measured {len(cal)}; named the table's culprit {right}")

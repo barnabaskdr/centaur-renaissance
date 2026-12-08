@@ -40,7 +40,7 @@ def _kp_storm(first: dt.date, *, n: int) -> np.ndarray:
 
 def _series(arr: np.ndarray, *, lat: float, lon: float) -> np.ndarray:
     y, x = (lat - LA1) / DLA, (lon - LO1) / DLO
-    y0, x0 = int(math.floor(y)), int(math.floor(x))
+    y0, x0 = math.floor(y), math.floor(x)
     fy, fx = y - y0, x - x0
     x1 = (x0 + 1) % arr.shape[3]
     cells = arr[:, :, y0 : y0 + 2][:, :, :, [x0, x1]].astype(float)

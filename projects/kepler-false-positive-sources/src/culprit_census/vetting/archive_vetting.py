@@ -29,12 +29,13 @@ def _tap(url: str, *, query: str) -> list[dict]:
 
 def _planet_sized(path: str) -> list[dict]:
     out = []
-    for line in open(path):
-        f = line.split()
-        if len(f) > 10 and f[2] == "P" and "Rp" in f:
-            at = {k: float(f[f.index(k) + 1]) for k in ("R*", "Rp", "S")}
-            out.append({"koi": f[0], "culprit": f[1], "P": float(f[3]), "rs": at["R*"], "rp": at["Rp"], "S": at["S"],
-                        "hz": f[-1] == "HZ"})  # fmt: skip
+    with open(path) as fh:
+        for line in fh:
+            f = line.split()
+            if len(f) > 10 and f[2] == "P" and "Rp" in f:
+                at = {k: float(f[f.index(k) + 1]) for k in ("R*", "Rp", "S")}
+                out.append({"koi": f[0], "culprit": f[1], "P": float(f[3]), "rs": at["R*"], "rp": at["Rp"], "S": at["S"],
+                            "hz": f[-1] == "HZ"})  # fmt: skip
     return out
 
 
@@ -52,16 +53,18 @@ def fetch(planets: str, census: str, eb_tsv: str, out: str) -> None:
     """Gather each culprit's Gaia fit, catalogued binaries, archive planets, TOIs, SIMBAD type and KOI duration."""
     rows = _planet_sized(planets)
     gaia_id = {}
-    for line in open(census):
-        rec = json.loads(line)
-        for s in rec["srcs"]:
-            gaia_id[(rec["koi"], s["fname"])] = s.get("gaia", "").split()[-1] if s.get("gaia") else ""
+    with open(census) as fh:
+        for line in fh:
+            rec = json.loads(line)
+            for s in rec["srcs"]:
+                gaia_id[(rec["koi"], s["fname"])] = s.get("gaia", "").split()[-1] if s.get("gaia") else ""
     ids = sorted({gaia_id[(r["koi"], r["culprit"])] for r in rows} - {""})
     g = {x["source_id"]: x for x in _tap(GAIA, query="SELECT source_id, ra, dec, ruwe, non_single_star, phot_g_mean_mag "
                                          f"FROM gaiadr3.gaia_source WHERE source_id IN ({','.join(ids)})")}  # fmt: skip
     veb = {x["source_id"] for x in _tap(GAIA, query="SELECT source_id FROM gaiadr3.vari_eclipsing_binary "
                                         f"WHERE source_id IN ({','.join(ids)})")}  # fmt: skip
-    ebs = [x for x in csv.DictReader((ln for ln in open(eb_tsv) if not ln.startswith("#")), delimiter="\t")]
+    with open(eb_tsv) as fh:
+        ebs = list(csv.DictReader((ln for ln in fh if not ln.startswith("#")), delimiter="\t"))
     toi = _tap(NEA, query="SELECT toi, tfopwg_disp, ra, dec, pl_orbper FROM toi")
     ps = _tap(NEA, query="SELECT pl_name, ra, dec, pl_orbper FROM ps WHERE default_flag = 1")
     kois = ",".join(f"'{r['koi']}'" for r in rows)
@@ -89,12 +92,14 @@ def fetch(planets: str, census: str, eb_tsv: str, out: str) -> None:
             time.sleep(0.3)
         facts[f"{r['koi']} {r['culprit']}"] = f
         print(r["koi"], r["culprit"], len(f["eb"]), len(f["toi"]), len(f["ps"]), len(f["simbad"]), flush=True)
-    json.dump(facts, open(out, "w"), indent=1)
+    with open(out, "w") as fh:
+        json.dump(facts, fh, indent=1)
 
 
 def score(planets: str, facts_path: str) -> None:
     """Apply the frozen kills in order and print each culprit's verdict and the tally."""
-    facts = json.load(open(facts_path))
+    with open(facts_path) as fh:
+        facts = json.load(fh)
     tally: dict[str, int] = {}
     for r in _planet_sized(planets):
         f = facts[f"{r['koi']} {r['culprit']}"]

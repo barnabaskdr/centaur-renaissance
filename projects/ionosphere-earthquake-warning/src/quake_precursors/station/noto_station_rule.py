@@ -36,11 +36,12 @@ def _km(a: tuple[float, float], *, b: tuple[float, float]) -> float:
 # GFZ Kp file: 'YYYY MM DD days days_m Bsr dB Kp1..Kp8 ap1..ap8 Ap SN F10.7obs F10.7adj D', '#' comments.
 def _kp_f107(path: str) -> dict[dt.date, tuple[float, float]]:
     out = {}
-    for ln in open(path):
-        if ln.startswith("#"):
-            continue
-        f = ln.split()
-        out[dt.date(int(f[0]), int(f[1]), int(f[2]))] = (max(map(float, f[7:15])), float(f[25]))
+    with open(path) as fh:
+        for ln in fh:
+            if ln.startswith("#"):
+                continue
+            f = ln.split()
+            out[dt.date(int(f[0]), int(f[1]), int(f[2]))] = (max(map(float, f[7:15])), float(f[25]))
     return out
 
 
@@ -48,24 +49,26 @@ def _kp_f107(path: str) -> dict[dt.date, tuple[float, float]]:
 def _dst(folder: str) -> dict[dt.date, float]:
     out = {}
     for p in sorted(pathlib.Path(folder).glob("dst*.txt")):
-        for ln in open(p):
-            if not ln.startswith("DST"):
-                continue
-            day = dt.date(2000 + int(ln[3:5]), int(ln[5:7]), int(ln[8:10]))
-            v = [int(ln[20 + 4 * i : 24 + 4 * i]) for i in range(24)]
-            out[day] = min(x for x in v if x != 9999)
+        with open(p) as fh:
+            for ln in fh:
+                if not ln.startswith("DST"):
+                    continue
+                day = dt.date(2000 + int(ln[3:5]), int(ln[5:7]), int(ln[8:10]))
+                v = [int(ln[20 + 4 * i : 24 + 4 * i]) for i in range(24)]
+                out[day] = min(x for x in v if x != 9999)
     return out
 
 
 def _quakes(paths: list[str]) -> list[dt.date]:
     out = set()
     for p in paths:
-        for r in csv.DictReader(open(p)):
-            if (
-                float(r["mag"]) >= MIN_MAG
-                and _km(STATION, b=(float(r["latitude"]), float(r["longitude"]))) <= EXCLUDE_KM
-            ):
-                out.add(dt.date.fromisoformat(r["time"][:10]))
+        with open(p) as fh:
+            for r in csv.DictReader(fh):
+                if (
+                    float(r["mag"]) >= MIN_MAG
+                    and _km(STATION, b=(float(r["latitude"]), float(r["longitude"]))) <= EXCLUDE_KM
+                ):
+                    out.add(dt.date.fromisoformat(r["time"][:10]))
     return sorted(out)
 
 

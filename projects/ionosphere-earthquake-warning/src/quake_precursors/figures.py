@@ -69,7 +69,8 @@ def rates() -> None:
     """Plot each stratum's event against control firing rates per rule."""
     fig, axs = plt.subplots(1, 2, figsize=(7.0, 3.4), sharey=True, constrained_layout=True)
     for ax, (stem, title) in zip(axs, STRATA, strict=False):
-        rows = list(csv.DictReader(open(f"out/{stem}.csv")))
+        with open(f"out/{stem}.csv") as fh:
+            rows = list(csv.DictReader(fh))
         n = len(rows)
         ax.fill_between([0, 1], [0, 1], [1.02, 1.02], color=BLUE, alpha=0.06, lw=0)
         ax.plot([0, 1], [0, 1], color=INK2, lw=0.8)
@@ -165,7 +166,8 @@ def usud() -> None:
 def spatial() -> None:
     """Plot the spatial test's station P against distance from the epicentre."""
     pat = re.compile(r"^([A-Z0-9]{4})\s+(\d+)\s+([\d.]+)\s+True")
-    rows = [m.groups() for ln in open("out/k_spatial.log") if (m := pat.match(ln))]
+    with open("out/k_spatial.log") as fh:
+        rows = [m.groups() for ln in fh if (m := pat.match(ln))]
     km = [float(r[1]) for r in rows]
     pna = [float(r[2]) for r in rows]
     lat = [float(np.load(f"out/spatial/{r[0].lower()}.npz")["pos"][0]) for r in rows]

@@ -88,3 +88,27 @@
   fetched: 2026-11-24
   size_kb: 15
   sha256: c12ed54f4d6031dada129d1c9598844209bff8ca8f652c7047290deeb85131bd
+- name: Verbunt & van Gent 2011, de Houtman's 1603 southern catalogue with Hipparcos identifications (VizieR J/A+A/530/A93 houtman, CfA asu-tsv, all columns)
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A%2BA/530/A93/houtman&-out.max=unlimited&-out.all
+  file: dl/houtman.tsv
+  fetched: 2026-12-07
+  size_kb: 34
+  sha256: 01e33324e717cfbcacff702ae5eb89b1dc8d1a6ec716bc8b414e0d05f8279ddd
+- name: Verbunt & van Gent 2011, Halley's 1678 southern catalogue with Hipparcos identifications (VizieR J/A+A/530/A93 halley, CfA asu-tsv, all columns)
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A%2BA/530/A93/halley&-out.max=unlimited&-out.all
+  file: dl/halley.tsv
+  fetched: 2026-12-07
+  size_kb: 60
+  sha256: 050bc99bf5c9055a3234caa5247428d6c6aed6c4ddc01fb2fccd500782e6aba9
+- name: Protte & Hoffmann 2020, Ptolemy magnitudes with Hipparcos identifications (VizieR J/AN/341/827 ptolemy, CfA asu-tsv, all columns)
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AN/341/827/ptolemy&-out.max=unlimited&-out.all
+  file: dl/protte/ptolemy.tsv
+  fetched: 2026-12-07
+  size_kb: 128
+  sha256: ce006ca9f1b42b156e75f3266ec28b929790dcb7f93e4c1138bface5945450d3
+- name: Protte & Hoffmann 2020, al-Sufi magnitudes with Hipparcos identifications (VizieR J/AN/341/827 sufi, CfA asu-tsv, all columns)
+  url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AN/341/827/sufi&-out.max=unlimited&-out.all
+  file: dl/protte/sufi.tsv
+  fetched: 2026-12-07
+  size_kb: 127
+  sha256: 404a316bbeec60ae736d24c4a28f506214b407fab941ef642c858f4f2c0a1bf0
