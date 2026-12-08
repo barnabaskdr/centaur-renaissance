@@ -142,7 +142,7 @@ Each script's docstring gives its usage. The view and fetch scripts read Quebec'
 | Preregistration |  | 2026-12-04 | [osf.io/ywrp3](https://osf.io/ywrp3) |
 | Preprint | 1.0.0 | 2026-12-07 | [10.22541/essoar.15013488/v1](https://doi.org/10.22541/essoar.15013488/v1) |
 
-The latest code release is 1.1.0, [10.5281/zenodo.24842059](https://doi.org/10.5281/zenodo.24842059).
+The latest code release is 1.1.0, [10.5281/zenodo.24842059](https://doi.org/10.5281/zenodo.24842059). A release is frozen and is what the paper and post cite; this folder carries later work on the same question, so a number here may differ from it until the next release.
 <!-- /records -->
 
 ## Citation
