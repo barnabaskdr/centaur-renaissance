@@ -45,28 +45,29 @@ def farms() -> list[dict]:
     shape = (ROWS.stop - ROWS.start, COLS.stop - COLS.start)
     r, c = np.mgrid[0 : shape[0], 0 : shape[1]].astype(float) + 0.5
     out = []
-    for f in json.load(open("dl/windfarmspoly.json"))["features"]:
-        p = f["properties"]
-        if not str(p["status"]).lower().startswith("prod"):
-            continue
-        mask, lonlat = np.zeros(shape, dtype=bool), []
-        for ring in _rings(f["geometry"]):
-            v = np.array(ring, dtype=float)
-            lonlat.append(v)
-            vr, vc = rowcol(v[:, 1], lon=v[:, 0])
-            vr, vc = vr - ROWS.start, vc - COLS.start
-            inside = np.zeros(shape, dtype=bool)
-            for i in range(len(vr) - 1):
-                cross = (vr[i] > r) != (vr[i + 1] > r)
-                at = vc[i] + (r - vr[i]) * (vc[i + 1] - vc[i]) / (vr[i + 1] - vr[i] + 1e-12)
-                inside ^= cross & (c < at)
-            mask |= inside
-            ok = (vr >= 0) & (vr < shape[0]) & (vc >= 0) & (vc < shape[1])
-            mask[vr[ok].astype(int), vc[ok].astype(int)] = True
-        if mask.any():
-            v = np.concatenate(lonlat)
-            out.append({"name": p["name"], "year": int(p["year"] or 0), "mw": float(p["power_mw"] or 0),
-                        "lon": float(v[:, 0].mean()), "lat": float(v[:, 1].mean()), "mask": mask})  # fmt: skip
+    with open("dl/windfarmspoly.json") as fh:
+        for f in json.load(fh)["features"]:
+            p = f["properties"]
+            if not str(p["status"]).lower().startswith("prod"):
+                continue
+            mask, lonlat = np.zeros(shape, dtype=bool), []
+            for ring in _rings(f["geometry"]):
+                v = np.array(ring, dtype=float)
+                lonlat.append(v)
+                vr, vc = rowcol(v[:, 1], lon=v[:, 0])
+                vr, vc = vr - ROWS.start, vc - COLS.start
+                inside = np.zeros(shape, dtype=bool)
+                for i in range(len(vr) - 1):
+                    cross = (vr[i] > r) != (vr[i + 1] > r)
+                    at = vc[i] + (r - vr[i]) * (vc[i + 1] - vc[i]) / (vr[i + 1] - vr[i] + 1e-12)
+                    inside ^= cross & (c < at)
+                mask |= inside
+                ok = (vr >= 0) & (vr < shape[0]) & (vc >= 0) & (vc < shape[1])
+                mask[vr[ok].astype(int), vc[ok].astype(int)] = True
+            if mask.any():
+                v = np.concatenate(lonlat)
+                out.append({"name": p["name"], "year": int(p["year"] or 0), "mw": float(p["power_mw"] or 0),
+                            "lon": float(v[:, 0].mean()), "lat": float(v[:, 1].mean()), "mask": mask})  # fmt: skip
     return out
 
 
@@ -199,9 +200,9 @@ def main(check: bool) -> None:
         fakes = []
         for dr in range(-shape[0], shape[0] + 1, PLACEBO_STEP):
             for dc in range(-shape[1], shape[1] + 1, PLACEBO_STEP):
-                if not (0 <= top + dr and top + dr + win[0] <= shape[0]):
+                if not (top + dr >= 0 and top + dr + win[0] <= shape[0]):
                     continue
-                if not (0 <= left + dc and left + dc + win[1] <= shape[1]):
+                if not (left + dc >= 0 and left + dc + win[1] <= shape[1]):
                     continue
                 if farm_dist[fr0 + dr, fc0 + dc].min() < FARM_FREE_KM:
                     continue

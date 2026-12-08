@@ -95,12 +95,14 @@ def _best(sts: list[tuple[float, float]], *, bearings: list[float], sound: list,
 
 def null(drop: dict[str, str] | None = None) -> None:
     """Print, per check, the observed distance and the share of rule-passing random-bearing draws as close or closer."""
-    where = {r["station"]: (float(r["lat"]), float(r["lon"])) for r in csv.DictReader(
-        open(OUT / "fireball_stations.tsv"), delimiter="\t") if r["lat"]}  # fmt: skip
+    with open(OUT / "fireball_stations.tsv") as fh:
+        where = {r["station"]: (float(r["lat"]), float(r["lon"])) for r in csv.DictReader(
+            fh, delimiter="\t") if r["lat"]}  # fmt: skip
     lat, lon = _geocode("Kisvarsány")
     refs = {"Kisvarsány": (float(lat), float(lon)), "Orosháza": where["Orosháza"], "Nyírábrány": NYIRABRANY}
     print(f"Kisvarsány geocoded at {float(lat):.4f}N {float(lon):.4f}E")
-    codes = list(csv.DictReader(open(OUT / "fireball_triangulation_codes.tsv"), delimiter="\t"))
+    with open(OUT / "fireball_triangulation_codes.tsv") as fh:
+        codes = list(csv.DictReader(fh, delimiter="\t"))
     grid, rng = _grid(), np.random.default_rng(SEED)
     for event, name in CHECKS.items():
         if drop is not None and event not in drop:
@@ -134,9 +136,11 @@ def null(drop: dict[str, str] | None = None) -> None:
 
 def drop() -> None:
     """Print each path event rescored without its contested report, then the null check for 1935 without it."""
-    where = {r["station"]: (float(r["lat"]), float(r["lon"])) for r in csv.DictReader(
-        open(OUT / "fireball_stations.tsv"), delimiter="\t") if r["lat"]}  # fmt: skip
-    codes = list(csv.DictReader(open(OUT / "fireball_triangulation_codes.tsv"), delimiter="\t"))
+    with open(OUT / "fireball_stations.tsv") as fh:
+        where = {r["station"]: (float(r["lat"]), float(r["lon"])) for r in csv.DictReader(
+            fh, delimiter="\t") if r["lat"]}  # fmt: skip
+    with open(OUT / "fireball_triangulation_codes.tsv") as fh:
+        codes = list(csv.DictReader(fh, delimiter="\t"))
     for event, station in DROPS.items():
         rows = [r for r in codes if r["event"] == event and r["station"] != station]
         print(f"{event} without {station}: {_event(rows, where=where)}")
@@ -150,9 +154,11 @@ def _first(rows: list[dict], *, e: dict) -> str:
 
 def bearings() -> None:
     """Print, for each path event, whether each coded vanishing bearing points at its end-point centre (Table 2)."""
-    where = {r["station"]: (float(r["lat"]), float(r["lon"])) for r in csv.DictReader(
-        open(OUT / "fireball_stations.tsv"), delimiter="\t") if r["lat"]}  # fmt: skip
-    codes = list(csv.DictReader(open(OUT / "fireball_triangulation_codes.tsv"), delimiter="\t"))
+    with open(OUT / "fireball_stations.tsv") as fh:
+        where = {r["station"]: (float(r["lat"]), float(r["lon"])) for r in csv.DictReader(
+            fh, delimiter="\t") if r["lat"]}  # fmt: skip
+    with open(OUT / "fireball_triangulation_codes.tsv") as fh:
+        codes = list(csv.DictReader(fh, delimiter="\t"))
     for event, centre in CENTRES.items():
         rows = [r for r in codes if r["event"] == event and r["vanish"] and r["station"] in where]
         hits = 0
@@ -174,7 +180,8 @@ def table() -> None:
     """Print per decade the primary, journal-only and storm-flagged counts and write the supplementary table."""
     keep, per_day = [], 0
     for decade, name in TABLES.items():
-        rows = list(csv.DictReader(open(OUT / name, newline=""), delimiter="\t"))
+        with open(OUT / name, newline="") as fh2:
+            rows = list(csv.DictReader(fh2, delimiter="\t"))
         events: dict[str, dict] = {}
         for r in rows:  # an event's domestic row speaks for it, so a successor-state row cannot hide its own event
             if r["event"] not in events or _rank(r) < _rank(events[r["event"]]):
@@ -183,7 +190,7 @@ def table() -> None:
             e: min(r["date"] for r in rows if r["event"] == e and DATED.match(r["date"]))
             for e in events
             if DATED.match(events[e]["date"])
-        }  # noqa: E501 the earliest dated report dates the event
+        }
         papers: dict[str, set[str]] = {}
         names: dict[str, set[str]] = {}
         for r in rows:

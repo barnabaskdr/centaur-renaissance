@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
 COUNTRIES = ("CZ", "CH")
 FIRST_YEAR, START = 1760, 1780  # instrumental start; tested months begin here so a gap can reach 20 years
 NOTABLE = 1.0  # |standardized instrumental anomaly| a tested month must reach

@@ -20,12 +20,13 @@ STATS = ("max", "z", "top")
 def labels(dev: Path) -> dict[str, str]:
     """Map each scored onset to flare or null from blind.jsonl."""
     out = {}
-    for line in open(dev / "blind.jsonl"):
-        row = json.loads(line)
-        for kind in ("flare", "null"):
-            r = row.get(kind, {})
-            if r.get("status") == "scored":
-                out[r["onset"].replace(":", "")] = kind
+    with open(dev / "blind.jsonl") as fh:
+        for line in fh:
+            row = json.loads(line)
+            for kind in ("flare", "null"):
+                r = row.get(kind, {})
+                if r.get("status") == "scored":
+                    out[r["onset"].replace(":", "")] = kind
     return out
 
 

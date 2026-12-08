@@ -29,8 +29,9 @@ if len(sys.argv) > 2 and sys.argv[2] == "ssand":
     CAT = "comcat_ssand_h10.csv"
 ev = {}
 
-for r in csv.DictReader(open(wf.parent / CAT)):
-    ev[r["time"][:23]] = (float(r["latitude"]), float(r["longitude"]))
+with open(wf.parent / CAT) as fh:
+    for r in csv.DictReader(fh):
+        ev[r["time"][:23]] = (float(r["latitude"]), float(r["longitude"]))
 
 
 for t1s, t2s, plag in PAIRS:

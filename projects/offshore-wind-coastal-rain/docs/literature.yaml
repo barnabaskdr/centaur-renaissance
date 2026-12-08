@@ -94,3 +94,23 @@
   depth: abstract
   claim: ERA5 hourly data on pressure levels, Copernicus Climate Data Store; the 850 hPa wind for the sea reruns
   role: method
+- probe: offshore-wind-coastal-rain
+  id: 10.1007/s42865-020-00012-7
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: Al Fahel and Archer 2020, a difference-in-differences of treatment and control stations before and after Walney and Burbo Bank finds significant onshore changes of the order of 11% of the average or less
+  role: precedent
+- probe: offshore-wind-coastal-rain
+  id: 10.1038/s41598-022-22868-9
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Akhtar, Geyer and Schrum 2022, a regional climate model of proposed large North Sea wind farms changes the near-surface
+    climate over and around them; the same group's earlier model study
+  role: precedent
+- probe: offshore-wind-coastal-rain
+  id: 10.1088/1742-6596/3131/1/012005
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Ivanova et al. 2025, compares IMERG, ERA5, NORA3 and WRF precipitation over Europe's offshore wind zones for blade
+    erosion; context for IMERG's use at sea
+  role: limit

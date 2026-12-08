@@ -1,6 +1,6 @@
-"""Draw the paper's end-point figure into out/fig/: each coded station's ±22.5° vanishing sector for the three events
-that meet the path rule and the 17 July 1914 near-miss, the overlap area, the check position and present-day borders.
-Run with lab.py run and the plots group."""
+"""Draw the paper's figures into out/fig/: the catalogue's events per year from the supplementary table, and each
+coded station's ±22.5° vanishing sector for the three path events and the 17 July 1914 near-miss over present-day
+borders. Run with lab.py run and the plots group."""
 
 import csv
 import json
@@ -30,18 +30,49 @@ CHECK = {"1914-05-24": ("Kisvarsány", 48.145, 22.298), "1935-04-01": ("Orosház
 
 def _rings() -> list[np.ndarray]:
     out = []
-    for f in json.load(open(BORDERS))["features"]:
-        g = f["geometry"]
-        polys = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
-        out += [np.array(p[0]) for p in polys if 13 < np.mean(np.array(p[0])[:, 0]) < 32]
+    with open(BORDERS) as fh:
+        for f in json.load(fh)["features"]:
+            g = f["geometry"]
+            polys = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
+            out += [np.array(p[0]) for p in polys if 13 < np.mean(np.array(p[0])[:, 0]) < 32]
     return out
+
+
+def catalogue_years() -> None:
+    """Draw the catalogue's events per year, newspaper-reported and journal-only, marking Hajdúsámson 1921."""
+    with open("out/catalogue_s1.tsv") as fh:
+        rows = list(csv.DictReader(fh, delimiter="\t"))
+    years = np.arange(1870, 1940)
+    press = np.array([sum(r["date"][:4] == str(y) and r["journal_only"] == "no" for r in rows) for y in years])
+    journal = np.array([sum(r["date"][:4] == str(y) and r["journal_only"] == "yes" for r in rows) for y in years])
+    fig, ax = plt.subplots(figsize=(7.0, 2.4), constrained_layout=True)
+    ax.bar(years, press, width=0.8, color=figstyle.BLUE)
+    ax.bar(years, journal, width=0.8, bottom=press, color=figstyle.ORANGE)
+    top = int((press + journal).max())
+    figstyle.label_at(ax, 1870.5, top + 1.5, f"newspapers ({press.sum()})", figstyle.BLUE)
+    figstyle.label_at(ax, 1870.5, top - 0.5, f"journals only ({journal.sum()})", figstyle.ORANGE)
+    sam = next(r for r in rows if r["place"] == "Hajdúsámson")
+    y = int(sam["date"][:4])
+    ax.annotate("Hajdúsámson fall", (y, press[y - 1870] + journal[y - 1870] + 0.2), xytext=(0, 14),
+                textcoords="offset points", ha="center", fontsize=7, color=INK,
+                arrowprops={"arrowstyle": "-", "color": INK2, "lw": 0.6})  # fmt: skip
+    ax.set_xlim(1869, 1940)
+    ax.set_ylim(0, top + 2.5)
+    ax.set_ylabel("fireballs per year")
+    os.makedirs(OUT, exist_ok=True)
+    for ext in ("png", "pdf"):
+        fig.savefig(f"{OUT}/fig1_catalogue.{ext}")
+    plt.close(fig)
 
 
 def end_points() -> None:
     """Draw each event's station sectors, overlap, check position and borders."""
-    logged = {m.group(1): m.groups()[1:] for ln in open("out/triangulate.log") if (m := LOGGED.match(ln))}
-    where = {r["station"]: r for r in csv.DictReader(open("out/fireball_stations.tsv"), delimiter="\t") if r["lat"]}
-    codes = list(csv.DictReader(open("out/fireball_triangulation_codes.tsv"), delimiter="\t"))
+    with open("out/triangulate.log") as fh:
+        logged = {m.group(1): m.groups()[1:] for ln in fh if (m := LOGGED.match(ln))}
+    with open("out/fireball_stations.tsv") as fh:
+        where = {r["station"]: r for r in csv.DictReader(fh, delimiter="\t") if r["lat"]}
+    with open("out/fireball_triangulation_codes.tsv") as fh:
+        codes = list(csv.DictReader(fh, delimiter="\t"))
     rings = _rings()
     fig, axs = plt.subplots(2, 2, figsize=(7.0, 6.6), constrained_layout=True)
     labels: list[tuple[plt.Axes, str, float, float]] = []
@@ -129,4 +160,5 @@ def _place(fig: plt.Figure, *, labels: list[tuple[plt.Axes, str, float, float]])
 
 if __name__ == "__main__":
     figstyle.apply()
+    catalogue_years()
     end_points()

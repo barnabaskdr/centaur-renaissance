@@ -18,9 +18,10 @@ def weak() -> None:
     """Plot each weak-flare flare and null score against the frozen threshold."""
     pat = re.compile(r"^(flare|null)\s+(\d{8}_\d{4})\s+(?:[MX][\d.]+\s+)?([\d.]+)")
     vals: dict[str, dict[str, float]] = {"flare": {}, "null": {}}
-    for ln in open(SCORE):
-        if m := pat.match(ln):
-            vals[m[1]][m[2]] = float(m[3])
+    with open(SCORE) as fh:
+        for ln in fh:
+            if m := pat.match(ln):
+                vals[m[1]][m[2]] = float(m[3])
     fig, ax = plt.subplots(figsize=(3.4, 3.0), constrained_layout=True)
     ids = sorted(set(vals["flare"]) | set(vals["null"]), key=lambda e: vals["flare"].get(e, vals["null"].get(e, 0)))
     dx = {eid: (i / max(len(ids) - 1, 1) - 0.5) * 0.3 for i, eid in enumerate(ids)}  # by flare value, so no point hides

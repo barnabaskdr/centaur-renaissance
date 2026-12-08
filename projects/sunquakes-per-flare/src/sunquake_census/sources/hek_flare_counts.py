@@ -64,4 +64,5 @@ for y in range(int(sys.argv[1]), int(sys.argv[2]) + 1):
         disk[(y, "nopos")],
     )
 print("total M+X", sum(out.values()), "within 0.85R", sum(v for k, v in disk.items() if k[1] != "nopos"))
-json.dump(rows, open(sys.argv[3], "w"))
+with open(sys.argv[3], "w") as fh:
+    json.dump(rows, fh)

@@ -39,7 +39,8 @@ def wave(n_t: int, *, i0: int, taus: list[int]) -> np.ndarray:
 def main() -> None:
     """Print the score of each onset with no injection and at each amplitude."""
     frames, keys, lon_w, lat, taus = sys.argv[1], _keys(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4]), None
-    taus = json.load(open(sys.argv[5]))
+    with open(sys.argv[5]) as fh:
+        taus = json.load(fh)
     files = [f for f in sorted(glob.glob(f"{frames}/dop_*.fits")) if _trec(f) in keys]
     raw, times = patch(files, keys=keys, lon_w=lon_w, lat=lat)
     psi = bandpass(raw)

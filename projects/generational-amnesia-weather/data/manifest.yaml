@@ -197,3 +197,25 @@
   size_kb: 1019
   sha256: 1278bc774350c93f6c0ef4d88a2bfb8aaaa6f1e76280ba071187bfe24714b9d3
   terms: NOAA NCEI, open; cite Menne et al. 2012 (doi 10.1175/JTECH-D-11-00103.1) and Klein Tank et al. 2002 (doi 10.1002/joc.773)
+- name: Song et al. 2026 Supplementary Data 1, WDI series (H-WDI chronicle classes and N-WDI tree-ring composite)
+  url: https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-78922-x/MediaObjects/41467_2026_78922_MOESM3_ESM.xlsx
+  file: dl/song2026/supplementary_data_1.xlsx
+  fetched: 2026-12-07
+  size_kb: 38
+  sha256: 4d9e89f1e669b44d6b01881838866cbc4132064308e864005cd5adfc1d85e011
+  terms: Nature Communications supplementary data, CC BY 4.0; cite Song et al. 2026 (doi 10.1038/s41467-026-78922-x)
+- name: DOCU-CLIM V1.0 (Burgdorf et al. 2023) hydroclimate indices, Burgundian Low Countries summer (000121; Camenisch 2015), Ebro Valley, NE Spain Mediterranean and NE Spain Mountain drought (000401-000403; Tejedor et al. 2019), Czech Lands annual (000404; Dobrovolný et al. 2015), Switzerland June, July, August (000757-000759; Pfister 1992)
+  url: https://doi.org/10.48620/167
+  file: dl/DOCU_CLIM_000121_V1.0_BurgundianLowCountries_Precipitation_Index_summer.txt, dl/DOCU_CLIM_000401_V1.0_Hydroclimate_Ebro_Valley_Index_drought.txt, dl/DOCU_CLIM_000402_V1.0_Hydroclimate_NE_Spain_Mediterranean_Index_drought.txt, dl/DOCU_CLIM_000403_V1.0_Hydroclimate_NE_Spain_Mountain_Index_drought.txt, dl/DOCU_CLIM_000404_V1.0_Hydroclimate_Czech_Lands_Precip_index_Annual.txt, dl/DOCU_CLIM_000757_V1.0_Hydroclimate_Switzerland_Precip_index_JUN.txt, dl/DOCU_CLIM_000758_V1.0_Hydroclimate_Switzerland_Precip_index_JUL.txt, dl/DOCU_CLIM_000759_V1.0_Hydroclimate_Switzerland_Precip_index_AUG.txt
+  fetched: 2026-12-07
+  size_kb: 612
+  rows: 2326
+  sha256: 0aa3f64b363c69ba78bba67d6b6d4ebb48878a9a5b619efb97d20b183d6a6349, df43016da5e103bcf2971dd2ea00da480ba9be61e7e8858efe749d3f57a603fd, 47aacc964e2799a48013cc330b6f0f50863a7a85f5d1c4f8cc5fbe4312de873a, d333f059173d52fb07e27751d3ad9f4861baa3d8c97f9a2c882c6f3306330903, 78b233405c3a686db9fd6b6f6f17a93dcbd37d919506aae5c6bf498c047b9642, 66b819b4556c428007cec771cf49674e2197bff2d09bffc46f3b02ce322998fb, 7adebbb689aae3872da16645bce0cc914597c22e3f3e934ec930507d0b604b97, b50dcc5e56823cf18427f8c9423648781f00d9fda3702e2ee4520a66c9b539dd
+  terms: extracted from the DOCU-CLIM zip the author downloaded (results/hand/); cite Burgdorf et al. 2023, doi 10.1038/s41597-023-02303-y, and each series' compilers
+- name: Old World Drought Atlas (Cook et al. 2015), June–August scPDSI, 0.5° grid, years 0–2012 (NOAA)
+  url: https://www.ncei.noaa.gov/pub/data/paleo/treering/reconstructions/europe/owda.nc
+  file: dl/owda.nc
+  fetched: 2026-12-07
+  size_kb: 222877
+  sha256: c044aa52e9e81932841b642b6977fa6f84beb9fe73c3db502b90f4295b1d65bd
+  terms: NOAA paleo archive, open; cite Cook et al. 2015 (doi 10.1126/sciadv.1500561); pdsi is stored (lon, lat, time)

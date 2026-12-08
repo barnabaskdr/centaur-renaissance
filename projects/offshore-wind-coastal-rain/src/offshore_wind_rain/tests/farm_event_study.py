@@ -23,13 +23,14 @@ DRAWS, SEED = 10_000, 20261124
 def farms() -> list[dict]:
     """Five largest producing farms with a year, by capacity; centroid is the mean polygon vertex."""
     out = []
-    for f in json.load(open("dl/windfarmspoly.json"))["features"]:
-        p = f["properties"]
-        if not (str(p["status"]).lower().startswith("prod") and p["country"] in COUNTRIES and p["year"]):
-            continue
-        pts = np.array(_vertices(f["geometry"]["coordinates"]))
-        out.append({"name": p["name"], "year": int(p["year"]), "mw": float(p["power_mw"] or 0),
-                    "lon": float(pts[:, 0].mean()), "lat": float(pts[:, 1].mean())})  # fmt: skip
+    with open("dl/windfarmspoly.json") as fh:
+        for f in json.load(fh)["features"]:
+            p = f["properties"]
+            if not (str(p["status"]).lower().startswith("prod") and p["country"] in COUNTRIES and p["year"]):
+                continue
+            pts = np.array(_vertices(f["geometry"]["coordinates"]))
+            out.append({"name": p["name"], "year": int(p["year"]), "mw": float(p["power_mw"] or 0),
+                        "lon": float(pts[:, 0].mean()), "lat": float(pts[:, 1].mean())})  # fmt: skip
     return sorted(out, key=lambda f: -f["mw"])[:N_FARMS]
 
 

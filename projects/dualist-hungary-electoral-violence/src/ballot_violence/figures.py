@@ -33,9 +33,10 @@ def tests() -> None:
     """Draw incident shares with Wilson intervals for each frozen test's pair of groups."""
     found = {}
     for log in {t[0] for t in TESTS}:
-        for ln in open(f"out/{log}.log"):
-            if m := TEST.match(ln):
-                found[(log, m.group(1))] = m.groups()[1:]
+        with open(f"out/{log}.log") as fh:
+            for ln in fh:
+                if m := TEST.match(ln):
+                    found[(log, m.group(1))] = m.groups()[1:]
     fig, axs = plt.subplots(1, len(TESTS), figsize=(6.7, 2.8), sharey=True, constrained_layout=True)
     for ax, (log, name, label, a, b) in zip(axs, TESTS, strict=True):
         ka, na, kb, nb, p = found[(log, name)]
@@ -72,13 +73,14 @@ def gaps() -> None:
     """Draw the post-hoc checks' gaps with their bootstrap intervals."""
     rows: dict[str, dict[str, tuple[float, float, float]]] = {}
     name, ci = "", (0.0, 0.0)
-    for ln in open("out/robust.log"):
-        if re.match(r"^\d[a-z]?\. ", ln):
-            name = ln.split(". ", 1)[1].strip()
-        elif m := NEWCOMBE.match(ln):
-            ci = (float(m.group(2)), float(m.group(3)))
-        elif m := GAP.match(ln):
-            rows.setdefault(name, {})[m.group(1)] = (float(m.group(2)), *ci)
+    with open("out/robust.log") as fh:
+        for ln in fh:
+            if re.match(r"^\d[a-z]?\. ", ln):
+                name = ln.split(". ", 1)[1].strip()
+            elif m := NEWCOMBE.match(ln):
+                ci = (float(m.group(2)), float(m.group(3)))
+            elif m := GAP.match(ln):
+                rows.setdefault(name, {})[m.group(1)] = (float(m.group(2)), *ci)
     labels = {
         "contested vs unopposed": "Contested vs unopposed",
         "government-won": "Government-won vs opposition",

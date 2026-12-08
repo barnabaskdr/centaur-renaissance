@@ -17,7 +17,10 @@ from pathlib import Path
 URL = "https://nominatim.openstreetmap.org/search"
 AGENT = "centaur-renaissance-research/1.0 (historical fireball catalogue, one-off batch)"
 POINTS: dict[str, float] = {
-    p: i * 22.5 for i, p in enumerate("N NNE NE ENE E ESE SE SSE S SSW SW WSW W WNW NW NNW".split())
+    p: i * 22.5
+    for i, p in enumerate(
+        ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"]
+    )
 }
 HALF, MIN_SPREAD, MAX_KM2, TRAVEL_TOL, SOUND_KM = 22.5, 30.0, 2500.0, 45.0, 100.0
 REACH_KM, CELL_KM = 1000.0, 5.0

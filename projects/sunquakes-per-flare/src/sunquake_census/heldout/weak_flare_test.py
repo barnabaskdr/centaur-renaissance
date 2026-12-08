@@ -20,9 +20,10 @@ def plan(events: str, out: str) -> None:
     vars(strong)["MIN_CLASS"] = 0.0
     with tempfile.NamedTemporaryFile(suffix=".yaml") as tmp:
         strong.plan(events=events, out=tmp.name)
-        rows = [e for e in yaml.safe_load(open(tmp.name))["events"] if strong._class(e["goes"]) < cut]
-    yaml.safe_dump(
-        {"seed": strong.blind.SEED, "held_out_weak": len(rows), "events": rows}, open(out, "w"), sort_keys=False
+        with open(tmp.name) as fh:
+            rows = [e for e in yaml.safe_load(fh)["events"] if strong._class(e["goes"]) < cut]
+    Path(out).write_text(
+        yaml.safe_dump({"seed": strong.blind.SEED, "held_out_weak": len(rows), "events": rows}, sort_keys=False)
     )
     print(f"✅ {len(rows)} held-out flares below M4.7, {sum(len(e['nulls']) for e in rows)} nulls")
 

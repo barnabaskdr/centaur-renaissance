@@ -104,7 +104,7 @@ def _band(tr, *, fs_out: float) -> np.ndarray:
     tr.detrend("demean")
     tr.taper(0.01)
     tr.filter("bandpass", freqmin=BAND[0], freqmax=BAND[1], corners=4, zerophase=True)
-    step = int(round(tr.stats.sampling_rate / fs_out))
+    step = round(tr.stats.sampling_rate / fs_out)
     return tr.data[::step].astype(np.float32)
 
 
@@ -134,7 +134,7 @@ def _template(row: pd.Series, sta: str, tp: float) -> tuple | None:
         return None
     tr = st[0]
     x = _band(tr, fs_out=FS)
-    i0 = int(round((t + tp - LEAD - tr.stats.starttime) * FS))
+    i0 = round((t + tp - LEAD - tr.stats.starttime) * FS)
     w = x[i0 : i0 + int(TLEN * FS)]
     if len(w) < int(TLEN * FS) or not np.isfinite(w).all() or w.std() == 0:
         return None
@@ -177,10 +177,10 @@ def scan(sta: str, *, year: int) -> None:
     z = np.load(OUT / f"templates_{sta}.npz")
     w = z["w"] - z["w"].mean(axis=1, keepdims=True)
     w /= np.linalg.norm(w, axis=1, keepdims=True)
-    n, L = w.shape
+    _n, L = w.shape
     ft = torch.fft.rfft(torch.from_numpy(w.astype(np.float32)).to(dev), n=NFFT).conj()
     log = OUT / f"scan_{sta}_{year}.jsonl"
-    done = {json.loads(s)["day"] for s in open(log)} if log.exists() else set()
+    done = {json.loads(s)["day"] for s in log.read_text().splitlines()} if log.exists() else set()
     days = [UTCDateTime(year, 1, 1) + 86400 * k for k in range(366)]
     days = [d for d in days if d.year == year and str(d.date) not in done]
     with ThreadPoolExecutor(1) as ex:
@@ -238,7 +238,7 @@ def _scan_day(st: Stream, *, day: UTCDateTime, ft: torch.Tensor, L: int, z, dev,
     with db:
         for tid, ws, v, amp in rows:
             key = f"det/{sta}/{ws.strftime('%Y%m%dT%H%M%S.%f')[:-4]}/{z['ids'][tid]}"
-            i0 = int(round((ws + LEAD - PPRE - t0) * PFS))
+            i0 = round((ws + LEAD - PPRE - t0) * PFS)
             seg = x20[max(i0, 0) : i0 + int((PPRE + PPOST) * PFS)]
             if i0 < 0 or len(seg) < int((PPRE + PPOST) * PFS):
                 continue
@@ -263,12 +263,13 @@ def merge() -> None:
     rows = []
     for sta in STATIONS:
         for f in sorted(OUT.glob(f"det_{sta}_*.jsonl")):
-            for s in open(f):
-                d = json.loads(s)
-                ev = cat.loc[d["tid"]]
-                origin = UTCDateTime(d["ws"]) - offs[(sta, d["tid"])]
-                mag = ev.mag + np.log10(max(d["amp"], 1e-6))
-                rows.append(dict(t=origin.timestamp, sta=sta, tid=d["tid"], cc=d["cc"], mag=mag, key=d["key"]))
+            with open(f) as fh:
+                for s in fh:
+                    d = json.loads(s)
+                    ev = cat.loc[d["tid"]]
+                    origin = UTCDateTime(d["ws"]) - offs[(sta, d["tid"])]
+                    mag = ev.mag + np.log10(max(d["amp"], 1e-6))
+                    rows.append(dict(t=origin.timestamp, sta=sta, tid=d["tid"], cc=d["cc"], mag=mag, key=d["key"]))
     det = pd.DataFrame(rows).sort_values("t").reset_index(drop=True)
     ct = np.array([UTCDateTime(t).timestamp for t in cat.time])
     order = np.argsort(ct)

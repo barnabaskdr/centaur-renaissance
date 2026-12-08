@@ -92,7 +92,8 @@ def _save(fig, *, name: str, pdf: bool = True) -> None:
 
 def _tests(ax) -> None:
     for y, (_label, path) in enumerate(TESTS[::-1]):
-        v, lo, hi = (float(x) for x in POOLED.findall(open(path).read())[0])
+        with open(path) as fh:
+            v, lo, hi = (float(x) for x in POOLED.findall(fh.read())[0])
         _row(ax, y=y, v=v, lo=lo, hi=hi, colour=BLUE)
     ax.axvline(0, color=INK2, lw=0.8)
     ax.set_yticks(range(len(TESTS)), labels=[t[0] for t in TESTS[::-1]], fontsize=7)
@@ -100,7 +101,8 @@ def _tests(ax) -> None:
 
 
 def _events(ax) -> None:
-    text = open("out/imerg.txt").read()
+    with open("out/imerg.txt") as fh:
+        text = fh.read()
     events = EVENT.findall(text)
     for y, (_name, _year, v, lo, hi) in enumerate(events[::-1]):
         _row(ax, y=y, v=float(v), lo=float(lo), hi=float(hi), colour=BLUE)

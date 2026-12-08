@@ -123,12 +123,14 @@ def x93(frames: str, *, keys_path: str, lon_w: float, lat: float, onset: str, ke
 def _jobs() -> list[tuple[str, str, list[float], str]]:
     out = []
     for run, plan in RUNS.items():
-        hpc = {e["id"]: (e["onset"], e["hpc"]) for e in yaml.safe_load(open(plan))["events"]}
-        for line in open(f"out/h1/{run}/blind.jsonl"):
-            row = json.loads(line)
-            for side in ("flare", "null"):
-                if row.get(side, {}).get("status") == "scored":
-                    out.append((f"{row['id']}_{side}", row[side]["onset"], hpc[row["id"]][1], hpc[row["id"]][0]))
+        with open(plan) as fh:
+            hpc = {e["id"]: (e["onset"], e["hpc"]) for e in yaml.safe_load(fh)["events"]}
+        with open(f"out/h1/{run}/blind.jsonl") as fh:
+            for line in fh:
+                row = json.loads(line)
+                for side in ("flare", "null"):
+                    if row.get(side, {}).get("status") == "scored":
+                        out.append((f"{row['id']}_{side}", row[side]["onset"], hpc[row["id"]][1], hpc[row["id"]][0]))
     return out
 
 
@@ -144,7 +146,7 @@ def save(shard: str, *, cubes: Path, scratch: Path) -> None:
 
     def fetch(paths: list[str], names: list[Path]) -> None:
         (ref, k0) = site[-1]
-        row = int(round(float(k0["CRPIX2"]) - 1 - ref[1] / float(k0["CDELT1"])))
+        row = round(float(k0["CRPIX2"]) - 1 - ref[1] / float(k0["CDELT1"]))
         todo = [(p, n) for p, n in zip(paths, names, strict=True) if not n.exists()]
         with ThreadPoolExecutor(max_workers=8) as pool:
             list(

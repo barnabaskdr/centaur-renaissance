@@ -1,7 +1,7 @@
 """Draw the note's figures into out/fig/: the tested summers of the four primary regions on local oak (fig1_summers,
 read from dl/ by lowland_difference_test's loaders), and memory-minus-placebo slopes against both benchmarks
-(fig2_benchmarks, from memory_diff.txt, memory_lowcountries.txt, memory_hungary.txt and memory_lowland.txt).
-Needs the plots group."""
+(fig2_benchmarks, from memory_diff.txt, memory_lowcountries.txt, memory_hungary.txt and memory_lowland.txt), and
+trailing against forward windows for Song et al.'s data and five European indices (fig3_song_window). Needs plots."""
 
 import os
 import re
@@ -27,13 +27,14 @@ MIN_CI = 19
 
 def _read(path: str, *, reported: bool = False) -> dict[str, tuple[float, float, float, int, float]]:
     out = {}
-    for ln in open(path):
-        head = re.match(r"^(\w\w)(?: \(\w+(, reported only)?\))?: (?:n (\d+)|.*?tested (\d+))", ln)
-        est = EST.search(ln)
-        if head and est and (reported or not head.group(2)) and "any" not in ln.split(":")[0]:
-            n = int(head.group(3) or head.group(4))
-            v, lo, hi, p = (float(x) for x in est.groups())
-            out[head.group(1)] = (v, lo, hi, n, p)
+    with open(path) as fh:
+        for ln in fh:
+            head = re.match(r"^(\w\w)(?: \(\w+(, reported only)?\))?: (?:n (\d+)|.*?tested (\d+))", ln)
+            est = EST.search(ln)
+            if head and est and (reported or not head.group(2)) and "any" not in ln.split(":")[0]:
+                n = int(head.group(3) or head.group(4))
+                v, lo, hi, p = (float(x) for x in est.groups())
+                out[head.group(1)] = (v, lo, hi, n, p)
     return out
 
 
@@ -89,6 +90,7 @@ def benchmarks() -> None:
     fig, ax = plt.subplots(figsize=(3.4, 2.7), constrained_layout=True)
     for i, (code, _) in enumerate(REGIONS):
         y = len(REGIONS) - 1 - i
+        short: list[float] = []
         for dy, data, colour, marker, label in ((0.15, alpine, ORANGE, "D", "Alpine tree rings"),
                                                 (-0.15, oak, BLUE, "o", "Local oak δ¹⁸O")):  # fmt: skip
             if code not in data:
@@ -96,19 +98,63 @@ def benchmarks() -> None:
             v, lo, hi, n, _ = data[code]
             if n >= MIN_CI:
                 ax.plot([lo, hi], [y + dy, y + dy], color=colour, lw=1.2)
-            ax.plot(v, y + dy, marker, color=colour, ms=4, label=label if i == 0 else None)
-            if n < MIN_CI and dy < 0:
-                ax.annotate("no interval:\nunder 19 summers", (v, y + dy), xytext=(8, -2), textcoords="offset points",
-                            fontsize=6.5, color=INK2, va="center")  # fmt: skip
+            else:
+                short.append(v)
+            ax.plot(v, y + dy, marker, color=colour, ms=4)
+            if i == 0:
+                figstyle.label_at(ax, max(v, hi) + 0.06, y + dy, label, colour)
+        if short:
+            ax.annotate("no interval:\nunder 19 summers", (max(short), y), xytext=(8, 0), textcoords="offset points",
+                        fontsize=7, color=INK2, va="center")  # fmt: skip
     ax.axvline(0, color=INK2, lw=0.8, ls="--")
     ax.set_yticks(range(len(REGIONS)), labels=[r[1] for r in REGIONS[::-1]])
     ax.set_xlim(-1.0, 1.4)
     ax.set_xlabel("Memory minus placebo slope of rating error\n(index units per log year)")
-    ax.legend(frameon=False, fontsize=7, loc="lower center", bbox_to_anchor=(0.4, 1.0), ncol=2, handletextpad=0.2)
     _save(fig, name="fig2_benchmarks")
+
+
+def _curves(path: str) -> list[tuple[str, dict[str, tuple[np.ndarray, np.ndarray]]]]:
+    out: list[tuple[str, dict[str, tuple[np.ndarray, np.ndarray]]]] = []
+    name, side = "Song et al. (2026)", ""
+    with open(path) as fh:
+        for ln in fh:
+            head = re.match(r"^(.+?)(?: JJA| annual)?: \d+ years ", ln)
+            if head and head.group(1) != "sample":
+                name = head.group(1)
+            if ln.lstrip().startswith(("trailing:", "forward:")):
+                side = ln.split(":")[0].strip()
+            if ln.lstrip().startswith("tau(w):"):
+                pairs = [p.split(":") for p in ln.split("tau(w):")[1].split()]
+                w = np.array([float(a) for a, _ in pairs])
+                t = np.array([float(b) for _, b in pairs])
+                if not out or out[-1][0] != name:
+                    out.append((name, {}))
+                out[-1][1][side] = (w, t)
+    return out
+
+
+def song_window() -> None:
+    """Draw tau against window length, trailing and forward, for Song et al.'s data and the European indices."""
+    curves = _curves("out/song_window_placebo.txt")[:1] + _curves("out/europe_song_window.txt")
+    fig, axs = plt.subplots(2, 3, figsize=(7.0, 4.0), sharex=True, constrained_layout=True)
+    for ax, (name, sides) in zip(axs.flat, curves, strict=True):
+        for side, colour in (("trailing", BLUE), ("forward", ORANGE)):
+            w, t = sides[side]
+            ax.plot(w, t, color=colour, lw=1.2)
+        if ax is axs[0, 0]:
+            figstyle.label_at(ax, 60, 0.19, "Past window", BLUE)
+            figstyle.label_at(ax, 30, 0.105, "Future window", ORANGE)
+        ax.axvspan(14, 40, color=INK2, alpha=0.08, lw=0)
+        ax.set_title(name, loc="left", fontsize=7.5, color=INK)
+        ax.set_xlim(0, 100)
+    for ax in axs[:, 0]:
+        ax.set_ylabel("Kendall τ, record\nagainst benchmark", fontsize=7)
+    fig.supxlabel("Window length (years) defining the normal a year is judged against", fontsize=7.5)
+    _save(fig, name="fig3_song_window")
 
 
 if __name__ == "__main__":
     figstyle.apply()
     summers()
     benchmarks()
+    song_window()

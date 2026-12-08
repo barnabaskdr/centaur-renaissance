@@ -11,7 +11,8 @@ ROW = re.compile(r"^\s*K\d{4}\s+\d{4}\s+(?:\((.*?)\s{2,})?(\d{4})\s+(\d{4}-\d{2}
 
 def main() -> None:
     """Write one row per mandate, keyed by the county and district headings above it."""
-    lines = open(sys.argv[1]).read().splitlines()
+    with open(sys.argv[1]) as fh2:
+        lines = fh2.read().splitlines()
     county, district, name, rows = "", "", "", []
     for i, line in enumerate(lines):
         nxt = next((x for x in lines[i + 1 : i + 4] if x.strip()), "")

@@ -18,24 +18,25 @@ ROW = re.compile(
 def rows(tex: str) -> list[dict]:
     """Table rows: start time, class, AR, disk-centre distance and the three method flags."""
     out = []
-    for line in open(tex):
-        m = ROW.match(line)
-        if not m:
-            continue
-        d, mo, y, h, mi, cls, ar, dist, rest = m.groups()
-        flags = [c.strip() for c in rest.split("&")[:3]]
-        start = datetime(int(y), int(mo), int(d), int(h), int(mi))
-        out.append(
-            {
-                "start": start.isoformat(),
-                "goes": cls,
-                "ar": int(ar),
-                "dist": int(dist),
-                "movie": flags[0],
-                "holog": flags[1],
-                "td": flags[2],
-            }
-        )
+    with open(tex) as fh:
+        for line in fh:
+            m = ROW.match(line)
+            if not m:
+                continue
+            d, mo, y, h, mi, cls, ar, dist, rest = m.groups()
+            flags = [c.strip() for c in rest.split("&")[:3]]
+            start = datetime(int(y), int(mo), int(d), int(h), int(mi))
+            out.append(
+                {
+                    "start": start.isoformat(),
+                    "goes": cls,
+                    "ar": int(ar),
+                    "dist": int(dist),
+                    "movie": flags[0],
+                    "holog": flags[1],
+                    "td": flags[2],
+                }
+            )
     return out
 
 
@@ -77,7 +78,8 @@ def main() -> None:
         r = round((p["hpc"][0] ** 2 + p["hpc"][1] ** 2) ** 0.5) if p else None
         print(ev["start"], ev["goes"], ev["holog"] or "-", "table", ev["dist"], "hek", r, flush=True)
         time.sleep(0.5)
-    json.dump(evs, open(sys.argv[2], "w"), indent=1)
+    with open(sys.argv[2], "w") as fh:
+        json.dump(evs, fh, indent=1)
     print(f"rows {len(evs)}; positioned {sum(e['pos'] is not None for e in evs)}")
 
 

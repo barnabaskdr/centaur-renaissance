@@ -100,3 +100,9 @@
   depth: abstract
   claim: Heliophysics Events Knowledgebase, source of the flare listings used for the null rule
   role: data
+- probe: sunquakes-per-flare
+  id: 10.1051/0004-6361/201832896
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: Detects a sunquake by statistical significance of egression power, verified with directional holography and a time-distance diagram
+  role: method

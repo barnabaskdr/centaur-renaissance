@@ -52,7 +52,7 @@ def run(plan: str, kernels: str, out: Path, scratch: Path) -> None:
         MAPS.clear()
         row = window(*a, **k)
         if MAPS:
-            n = sum(1 for _ in open(out / "bands.jsonl")) if (out / "bands.jsonl").exists() else 0
+            n = len((out / "bands.jsonl").read_text().splitlines()) if (out / "bands.jsonl").exists() else 0
             (out / "maps").mkdir(exist_ok=True)
             np.savez_compressed(out / "maps" / f"{n:03d}_{row['onset'].replace(':', '')}.npz", **MAPS[0])
         with open(out / "bands.jsonl", "a") as f:
@@ -67,7 +67,7 @@ def run(plan: str, kernels: str, out: Path, scratch: Path) -> None:
 
 def kernels(kdir: Path, dest: str) -> None:
     """Write acoustic_holography.py's cached disk-centre kernels as YAML for h1, which ships tracked text only."""
-    yaml.safe_dump({b: np.load(kdir / f"kernels_{b}.npy").round(5).tolist() for b in BANDS}, open(dest, "w"))
+    Path(dest).write_text(yaml.safe_dump({b: np.load(kdir / f"kernels_{b}.npy").round(5).tolist() for b in BANDS}))
 
 
 if __name__ == "__main__":

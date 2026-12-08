@@ -12,7 +12,8 @@ T_CC = 0.6
 S_PER_K = -5.46  # Wu et al. 2023's H08 sensitivity at 2 Hz, s per K of path-mean temperature
 YEAR = 365.25
 
-rows = [r for r in csv.DictReader(open(sys.argv[1])) if r["band"] == BAND and float(r["t_cc"]) >= T_CC]
+with open(sys.argv[1]) as fh:
+    rows = [r for r in csv.DictReader(fh) if r["band"] == BAND and float(r["t_cc"]) >= T_CC]
 t0 = np.datetime64("2015-01-01T00:00")
 
 

@@ -11,14 +11,15 @@ from astropy.io import fits
 t0 = time.time()
 files = sorted(glob.glob(sys.argv[1] + "/dop_*.fits"))
 # SUMS segments carry no WCS; use the DRMS keywords (CROTA2 near 180, so both axes flip)
-meta = json.load(open(sys.argv[5]))
+with open(sys.argv[5]) as fh:
+    meta = json.load(fh)
 k = {x["name"]: x["values"] for x in meta["keywords"]}
 lam, phi, B0 = np.radians(float(sys.argv[2])), np.radians(float(sys.argv[3])), np.radians(float(k["CRLT_OBS"][0]))
 R, cd = float(k["RSUN_OBS"][0]), float(k["CDELT1"][0])
 X = R * np.sin(lam) * np.cos(phi)
 Y = R * (np.sin(phi) * np.cos(B0) - np.cos(phi) * np.cos(lam) * np.sin(B0))
-x0 = int(round(float(k["CRPIX1"][0]) - 1 - X / cd))
-y0 = int(round(float(k["CRPIX2"][0]) - 1 - Y / cd))
+x0 = round(float(k["CRPIX1"][0]) - 1 - X / cd)
+y0 = round(float(k["CRPIX2"][0]) - 1 - Y / cd)
 H = 160
 cubes, times = [], []
 for f in files:

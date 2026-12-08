@@ -145,7 +145,7 @@ def _report(name: str, *, units: list[dict], split: str, rng: random.Random) -> 
             _perm(sub, split=split, key=key, strata="year", rng=rng),
             _perm(sub, split=split, key=key, strata="county", rng=rng),
         )
-        eq = "inside" if -LINE < lo and hi < LINE else "not inside"
+        eq = "inside" if lo > -LINE and hi < LINE else "not inside"
         mlo, mhi = _cluster_ci(sub, split=split, key=key, rng=rng)
         nlo, nhi = _newcombe([u[key] for u in sub if u[split]], b=[u[key] for u in sub if not u[split]])
         print(f"  {label}: Newcombe 95% CI {nlo:+.3f} to {nhi:+.3f}")

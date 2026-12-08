@@ -14,7 +14,7 @@ Each test's rule was frozen, dated, before it ran; each script's docstring names
 | `farm_event_study.py`, `farm_free_control.py` | The coastal E-OBS gauge test and its post hoc farm-free-coast control |
 | `radar_event_study.py`, `sea_event_study.py`, `dutch_coast_test.py run`, `imerg_event_study.py run` | The RADOLAN, EURADCLIM, KNMI coast and IMERG event studies |
 | `referee_checks.py` | Post hoc checks: design power, coast-matched placebos, station winds, nearby openings and ERA5 reruns |
-| `figures.py` | The note's figures, from the result files in `out/` |
+| `figures.py` | The figures, from the result files in `out/` |
 
 ## Layout
 
@@ -23,14 +23,14 @@ src/offshore_wind_rain/
   sources/      fetchers for the radar, satellite, gauge and reanalysis inputs
   calibration/  the reproduce check of the wind-sector method on Scottish coastal rain
   tests/        the frozen event studies, the farm-free control and the post hoc checks
-  figures.py    the note's figures, from the result files
+  figures.py    the figures, from the result files
 data/           every source's URL, version and checksum (`data/manifest.yaml`)
 docs/           cited works
 ```
 
 ## AI use
 
-The code was written and run by Claude Code on Anthropic's Claude Opus 5 models under my direction, and the note's text was drafted by the same models from the result files. No model chose a test, set a rule after seeing its data or produced a number other than by running these scripts. I checked every number against the output files and every reference against its source, and I am responsible for every claim.
+The code was written and run by Claude Code on Anthropic's Claude Opus 5 models under my direction, and the Substack post's text was drafted by the same models from the result files. No model chose a test, set a rule after seeing its data or produced a number other than by running these scripts. I checked every number against the output files and every reference against its source, and I am responsible for every claim.
 
 ## Data and licence
 

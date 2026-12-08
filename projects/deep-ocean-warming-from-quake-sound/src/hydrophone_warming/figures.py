@@ -31,7 +31,8 @@ def warming() -> None:
     t1, t2, b = r["t1"], r["t2"], r["beta"]
     season = b[1] * (np.sin(w * t2) - np.sin(w * t1)) + b[2] * (np.cos(w * t2) - np.cos(w * t1))
     mk = 1000 / S_PER_K
-    log = open("out/argo.log").read()
+    with open("out/argo.log") as fh:
+        log = fh.read()
     a_trend, a_amp, a_peak = (float(x) for x in ARGO.findall(log)[0])
     s_amp, s_peak = (float(x) for x in SEISMIC.findall(log)[0])
     fig, axs = plt.subplots(1, 2, figsize=(7.0, 2.9), constrained_layout=True)

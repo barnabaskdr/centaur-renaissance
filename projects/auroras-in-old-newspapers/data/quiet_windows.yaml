@@ -1,0 +1,33 @@
+# 40 read ranges excluded; cut 20.0 nT; +-45 days; 3 per storm; seed 20261208
+# 1882-10-01: 59 quiet days in season, 3 picked
+- {storm: 1882-10-01, onset: 1881-08-27, query: [1881-08-26, 1881-09-10], peak_aa24: 14.8}
+- {storm: 1882-10-01, onset: 1883-10-09, query: [1883-10-08, 1883-10-23], peak_aa24: 14.4}
+- {storm: 1882-10-01, onset: 1883-11-09, query: [1883-11-08, 1883-11-23], peak_aa24: 18.2}
+# 1882-11-16: 25 quiet days in season, 3 picked
+- {storm: 1882-11-16, onset: 1881-10-21, query: [1881-10-20, 1881-11-04], peak_aa24: 17.6}
+- {storm: 1882-11-16, onset: 1881-12-31, query: [1881-12-30, 1882-01-14], peak_aa24: 18.5}
+- {storm: 1882-11-16, onset: 1883-12-31, query: [1883-12-30, 1884-01-14], peak_aa24: 9.1}
+# 1892-02-12: 34 quiet days in season, 3 picked
+- {storm: 1892-02-12, onset: 1891-01-07, query: [1891-01-06, 1891-01-21], peak_aa24: 16.2}
+- {storm: 1892-02-12, onset: 1891-02-24, query: [1891-02-23, 1891-03-10], peak_aa24: 18.0}
+- {storm: 1892-02-12, onset: 1892-01-22, query: [1892-01-21, 1892-02-05], peak_aa24: 16.2}
+# 1892-08-11: 37 quiet days in season, 3 picked
+- {storm: 1892-08-11, onset: 1891-08-08, query: [1891-08-07, 1891-08-22], peak_aa24: 19.1}
+- {storm: 1892-08-11, onset: 1893-07-09, query: [1893-07-08, 1893-07-23], peak_aa24: 8.4}
+- {storm: 1892-08-11, onset: 1893-09-21, query: [1893-09-20, 1893-10-05], peak_aa24: 18.8}
+# 1898-09-08: 63 quiet days in season, 3 picked
+- {storm: 1898-09-08, onset: 1897-08-04, query: [1897-08-03, 1897-08-18], peak_aa24: 13.5}
+- {storm: 1898-09-08, onset: 1898-08-07, query: [1898-08-06, 1898-08-21], peak_aa24: 15.2}
+- {storm: 1898-09-08, onset: 1899-08-13, query: [1899-08-12, 1899-08-27], peak_aa24: 12.9}
+# 1903-10-30: 90 quiet days in season, 3 picked
+- {storm: 1903-10-30, onset: 1902-10-03, query: [1902-10-02, 1902-10-17], peak_aa24: 7.4}
+- {storm: 1903-10-30, onset: 1902-11-16, query: [1902-11-15, 1902-11-30], peak_aa24: 11.6}
+- {storm: 1903-10-30, onset: 1904-09-28, query: [1904-09-27, 1904-10-12], peak_aa24: 14.0}
+# 1905-11-14: 77 quiet days in season, 3 picked
+- {storm: 1905-11-14, onset: 1904-12-28, query: [1904-12-27, 1905-01-11], peak_aa24: 16.6}
+- {storm: 1905-11-14, onset: 1906-11-05, query: [1906-11-04, 1906-11-19], peak_aa24: 16.2}
+- {storm: 1905-11-14, onset: 1906-11-26, query: [1906-11-25, 1906-12-10], peak_aa24: 12.9}
+# 1909-09-24: 42 quiet days in season, 3 picked
+- {storm: 1909-09-24, onset: 1908-10-22, query: [1908-10-21, 1908-11-05], peak_aa24: 10.1}
+- {storm: 1909-09-24, onset: 1909-11-05, query: [1909-11-04, 1909-11-19], peak_aa24: 13.0}
+- {storm: 1909-09-24, onset: 1910-11-03, query: [1910-11-02, 1910-11-17], peak_aa24: 17.5}

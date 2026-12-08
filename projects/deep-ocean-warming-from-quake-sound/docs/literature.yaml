@@ -209,3 +209,9 @@
   depth: abstract
   claim: "SciPy 1.0"
   role: method
+- probe: ocean-warming-hydrophones
+  id: github:joernc/SOT
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: public Julia code for seismic ocean thermometry by the Wu et al. group, GPL-3.0, created 2020-11-02
+  role: precedent

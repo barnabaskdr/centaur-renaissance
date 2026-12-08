@@ -59,4 +59,4 @@ The Zenodo deposit of this release is to follow.
 
 ## Citation
 
-Kádár, B. (2026). *Code, window lists and logs for: Automated sunquake detectors fail held-out tests* (1.0.0). Zenodo. DOI to follow.
+Kádár, B. (2026). *Code, window lists and logs for: From-scratch sunquake detectors fail held-out tests* (1.0.0). Zenodo. DOI to follow.

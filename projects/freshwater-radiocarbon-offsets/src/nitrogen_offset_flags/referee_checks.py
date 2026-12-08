@@ -1,13 +1,14 @@
-"""Post-hoc checks cold reads of note.md asked for; none was preregistered, the frozen rule is unchanged. refs: flags'
-sources and collagen; period: select on period; inland: inland vs coastal rates; uncert: noise, spacing and a post-500
-baseline; audit: the 10 km rule on Mývatn, each flag's herbivores, age and tissue, reruns on adult bone and contexts.
-Arguments: refs|period|inland|uncert|audit|local|calib HAND_DIR"""
+"""Post-hoc checks cold reads of note.md asked for; none preregistered, the frozen rule unchanged. refs: flags' sources
+and collagen; period: select on period; inland: inland vs coastal; uncert: noise, spacing, a post-500 baseline; audit:
+the 10 km rule on Mývatn, flags' herbivores, age and tissue, adult bone and contexts; gorzuvity: dates against the tomb.
+Arguments: refs|period|inland|uncert|audit|local|calib|gorzuvity HAND_DIR"""
 
 import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from scipy.stats import spearmanr
 
 from nitrogen_offset_flags.linked_individuals import AFTER_CE, EUROPE, SAME_BP, SAME_KM, TOOTH, cima, individuals, num
 from nitrogen_offset_flags.near_baseline_flags import (
@@ -269,25 +270,55 @@ def audit(hand: Path) -> None:
     _screen(name="without them", t=t[~pre], herb=herb)
 
 
-def calib(hand: Path) -> None:
-    """Print each flag's IntCal20 95% highest-density range beside its burial context, with no offset applied."""
+def _ranges(*, bp: float, sd: float) -> list[np.ndarray]:
     cal = np.loadtxt("dl/intcal20.14c", delimiter=",", comments="#")[::-1]  # cal BP, 14C BP, 1σ, ...
     years = np.arange(0, 3000)  # cal BP
     mu, sig = np.interp(years, cal[:, 0], cal[:, 1]), np.interp(years, cal[:, 0], cal[:, 2])
+    var = sig**2 + sd**2
+    p = np.exp(-((bp - mu) ** 2) / (2 * var)) / np.sqrt(var)
+    order = np.argsort(p)[::-1]
+    keep = np.sort(years[order[: np.searchsorted(np.cumsum(p[order]) / p.sum(), 0.95) + 1]])
+    ce = 1950 - keep[::-1]
+    return np.split(ce, np.where(np.diff(ce) > 1)[0] + 1)
+
+
+def calib(hand: Path) -> None:
+    """Print each flag's IntCal20 95% highest-density range beside its burial context, with no offset applied."""
     x = _x(hand=hand)
     t = _frozen(hand=hand, x=x)
     t["excess"] = excess(h=t, herb=herbivores(hand=hand, x=x))
     for _, r in t[t["excess"] >= FLAG_PERMIL].sort_values("excess", ascending=False).iterrows():
-        var = sig**2 + r["sd"] ** 2
-        p = np.exp(-((r["bp"] - mu) ** 2) / (2 * var)) / np.sqrt(var)
-        order = np.argsort(p)[::-1]
-        keep = np.sort(years[order[: np.searchsorted(np.cumsum(p[order]) / p.sum(), 0.95) + 1]])
-        ce = 1950 - keep[::-1]
-        runs = np.split(ce, np.where(np.diff(ce) > 1)[0] + 1)
-        span = ", ".join(f"{a[0]}-{a[-1]}" for a in runs)
+        span = ", ".join(f"{a[0]}-{a[-1]}" for a in _ranges(bp=r["bp"], sd=r["sd"]))
         print(
             f"{r['site']} {r['lab']} {r['bp']:.0f}±{r['sd']:.0f} BP: {span} CE; context {r['ctx_lo']}-{r['ctx_hi']} CE"
         )
+
+
+def gorzuvity(hand: Path) -> None:
+    """Print each dated Gorzuvity human's 95% range and δ15N excess, and whether pre-1000 CE dates run high in δ15N."""
+    h = pd.read_csv(hand / "neena" / "neena_humans-v1.csv", low_memory=False)
+    h = h[(h["Site_Name"] == "Gorzuvity") & h["Sample_ID"].notna()]
+    t = pd.DataFrame({"ctx": h["Context_ID"], "lab": h["14C_lab_ID"], "bp": num(h["C14"]),
+                      "sd": num(h["C14_unc"]), "n15": num(h["d15N_Collagen"]),
+                      "lat": num(h["Latitude"]), "lon": num(h["Longitude"])})  # fmt: skip
+    a = pd.read_csv(hand / "neena" / "neena_animals-v1.csv", low_memory=False)
+    a = a[a["Trophic_Category"] == "Herbivorous"]
+    nh = pd.DataFrame({"lat": num(a["Latitude"]), "lon": num(a["Longitude"]), "n15": num(a["d15N_Collagen"])})
+    t["excess"] = excess(h=t, herb=pd.concat([herbivores(hand=hand, x=_x(hand=hand)), nh.dropna()]))
+    t["latest"] = 0
+    for i, r in t.iterrows():
+        runs = _ranges(bp=r["bp"], sd=r["sd"])
+        t.loc[i, "latest"] = runs[-1][-1]
+        span = ", ".join(f"{s[0]}-{s[-1]}" for s in runs)
+        print(f"{r['ctx']:<16} {r['lab']} {r['bp']:.0f}±{r['sd']:.0f} BP: {span} CE; "
+              f"δ15N {r['n15']:.1f}, excess {r['excess']:+.2f}")  # fmt: skip
+    early = t["latest"] < 1000  # the church tomb's context opens at 1000 CE
+    print(f"\nmax excess over the 10 km herbivore baseline {t['excess'].max():+.2f}")
+    print(f"{len(t)} dated; {int(early.sum())} end before 1000 CE at 95%")
+    old, new = t.loc[early, "n15"].median(), t.loc[~early, "n15"].median()
+    print(f"median δ15N: predating {old:.2f}, within context {new:.2f}")
+    rho, p = spearmanr(t["bp"], t["n15"])
+    print(f"Spearman 14C age vs δ15N: rho {rho:+.2f}, p {p:.2f}")
 
 
 def local(hand: Path) -> None:
@@ -322,4 +353,5 @@ if __name__ == "__main__":
         "audit": audit,
         "local": local,
         "calib": calib,
+        "gorzuvity": gorzuvity,
     }[sys.argv[1]](hand=Path(sys.argv[2]))

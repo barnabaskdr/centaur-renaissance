@@ -4,8 +4,10 @@ import collections
 import json
 import sys
 
-rows = json.load(open(sys.argv[1]))
-lab = json.load(open(sys.argv[2]))
+with open(sys.argv[1]) as fh:
+    rows = json.load(fh)
+with open(sys.argv[2]) as fh:
+    lab = json.load(fh)
 by = {"1872": lab["labels"], "1882": lab["labels_1882"], "1921": lab["labels_1921"]}
 for y, s in by.items():
     docs = [r for r in rows if r["date"].startswith(y)]

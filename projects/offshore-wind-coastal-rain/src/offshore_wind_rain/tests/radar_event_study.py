@@ -45,25 +45,26 @@ def farms(shape: tuple[int, int]) -> list[tuple[str, np.ndarray]]:
     """Each producing farm's name and its filled polygon as a crop mask of 1 km cells (ray casting on outer rings)."""
     r, c = np.mgrid[0 : shape[0], 0 : shape[1]].astype(float) + 0.5
     out = []
-    for f in json.load(open("dl/windfarmspoly.json"))["features"]:
-        p = f["properties"]
-        if not str(p["status"]).lower().startswith("prod"):
-            continue
-        mask = np.zeros(shape, dtype=bool)
-        for ring in _rings(f["geometry"]):
-            v = np.array(ring, dtype=float)
-            vr, vc = rowcol(v[:, 1], lon=v[:, 0])
-            vr, vc = vr - ROWS.start, vc - COLS.start
-            inside = np.zeros(shape, dtype=bool)
-            for i in range(len(vr) - 1):
-                cross = (vr[i] > r) != (vr[i + 1] > r)
-                at = vc[i] + (r - vr[i]) * (vc[i + 1] - vc[i]) / (vr[i + 1] - vr[i] + 1e-12)
-                inside ^= cross & (c < at)
-            mask |= inside
-            ir, ic = np.clip(vr.astype(int), 0, shape[0] - 1), np.clip(vc.astype(int), 0, shape[1] - 1)
-            mask[ir, ic] = True
-        if mask.any():
-            out.append((p["name"], mask))
+    with open("dl/windfarmspoly.json") as fh:
+        for f in json.load(fh)["features"]:
+            p = f["properties"]
+            if not str(p["status"]).lower().startswith("prod"):
+                continue
+            mask = np.zeros(shape, dtype=bool)
+            for ring in _rings(f["geometry"]):
+                v = np.array(ring, dtype=float)
+                vr, vc = rowcol(v[:, 1], lon=v[:, 0])
+                vr, vc = vr - ROWS.start, vc - COLS.start
+                inside = np.zeros(shape, dtype=bool)
+                for i in range(len(vr) - 1):
+                    cross = (vr[i] > r) != (vr[i + 1] > r)
+                    at = vc[i] + (r - vr[i]) * (vc[i + 1] - vc[i]) / (vr[i + 1] - vr[i] + 1e-12)
+                    inside ^= cross & (c < at)
+                mask |= inside
+                ir, ic = np.clip(vr.astype(int), 0, shape[0] - 1), np.clip(vc.astype(int), 0, shape[1] - 1)
+                mask[ir, ic] = True
+            if mask.any():
+                out.append((p["name"], mask))
     return out
 
 

@@ -124,7 +124,7 @@
   retrieved: 2026-12-01
   depth: full
   # Set aside on 2026-10-19 on its title; the full text was read in the paper's citation audit, after the edge test.
-  claim: "Aurora at Ogyalla observatory (47.88N 18.19E) on 9 Sep 1898 and 31 Oct 1903; for 1898 also Prague and Moravian towns, all further north. Konkoly founded Ogyalla; regular geomagnetic readings from June 1893 in Ogyalla mean time; handed to the state 30 Sep 1900"
+  claim: "Aurora at Ogyalla observatory (47.88N 18.19E) on 9 Sep 1898 and 31 Oct 1903; for 1898 also Prague and Moravian towns, all further north; 30-31 Mar 1894 at Ceska Lipa, Warnsdorf, Ceska Kamenice and Marianske Lazne, from Seydl 1954. Konkoly founded Ogyalla; regular geomagnetic readings from June 1893 in Ogyalla mean time; handed to the state 30 Sep 1900"
   role: limit
 - probe: hungarian-newspaper-auroras
   id: 10.1029/92rg01571
@@ -189,15 +189,17 @@
   claim: 'Catalogue entries 162-175 for 1873-1918; entry 166 (1898-09) Fokszabadi, Maramarossziget, Ogyalla, Szepesseg; 169 (1905-11) 17 places'
   role: limit
 - probe: hungarian-newspaper-auroras
-  id: 'Seydl 1955, Travaux Inst. Geophys. Acad. Tchecosl. 17'
-  retrieved: 2026-12-01
+  id: 'Seydl 1954, Travaux Inst. Geophys. Acad. Tchecosl. 17, 159-194'
+  retrieved: 2026-12-07
   depth: title
-  claim: 'Bohemian, Moravian and Slovak aurora list, known only as cited in Rethly-Berkes and the NGDC readme; not consulted'
+  # Year and pages as Valach et al. 2024 cite it; no digitised copy found in web searches on 2026-12-07.
+  claim: '"A list of 402 Northern Lights observed in Bohemia, Moravia and Slovakia from 1013 till 1951"; not consulted'
   role: limit
 - probe: hungarian-newspaper-auroras
   id: 'Schroder 1966, Gerlands Beitr. Geophys. 75'
   retrieved: 2026-12-01
   depth: title
+  # No scan found on 2026-12-07; HathiTrust holds Gerlands Beitraege search-only.
   claim: 'German aurora catalogue 1882-1956, known only as cited in the NGDC readme; not consulted'
   role: limit
 - probe: hungarian-newspaper-auroras
@@ -308,3 +310,10 @@
   depth: full
   claim: Buzinkay 1993 (Haza es Haladas Alapitvany); Leopold Gyula's lithographed Altalanos Tudosito from 1896 gave Budapest journalists' articles free to provincial papers; county news still came from volunteer correspondents
   role: limit
+- probe: hungarian-newspaper-auroras
+  id: 10.3390/atmos16050615
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Carrasco and Vaquero 2025 recover the 19 March 1950 aurora australis from Australian newspapers, absent from modern
+    catalogues; press-based recovery of a catalogue gap
+  role: precedent

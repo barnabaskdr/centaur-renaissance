@@ -1,6 +1,6 @@
 """Draw a seeded sample of press hits the model coded and write a blind recoding page (paper, issue and page only) plus
 its key, so a human recode gives the human-model agreement the 2026-11-29 cold read asked for; score reads his CSV.
-Usage: coder_agreement.py page | coder_agreement.py score CSV (from the probe folder; page writes out/agreement.html)"""
+Usage: coder_agreement.py page|page2 | score CSV | score2 CSV (from the probe folder; page2 is the 2026-12-08 redraw)"""
 
 import base64
 import csv
@@ -15,6 +15,7 @@ from scipy import stats
 
 OUT = Path("out")
 SEED, PER_KIND = 20261129, 30
+SEED2, STRUCK2, DECOYS2 = 20261208, 60, 15  # second draw, frozen in probe.md 2026-12-08; decoys keep it blind
 KEPT, STRUCK = {"event", "placed"}, {"rejected", "not-event"}
 WORDS = 'meteor OR tűzgömb OR tűzgolyó OR "égi tünemény" OR hullócsillag'
 
@@ -49,25 +50,60 @@ def _dated() -> list[dict[str, str]]:
     return [r for r in _hits() if _issue(paper=r["papers"].split(";")[0].strip(), when=r["when"], file=r["file"])[1]]
 
 
-def page() -> None:
-    """Write out/agreement.html and out/agreement_key.tsv from a seeded, kind-balanced sample."""
+def _first_draw(rows: list[dict[str, str]]) -> list[dict[str, str]]:
     rng = random.Random(SEED)
-    rows = _dated()
     sample = rng.sample([r for r in rows if r["kind"] in KEPT], PER_KIND)
     sample += rng.sample([r for r in rows if r["kind"] in STRUCK], PER_KIND)
     rng.shuffle(sample)
+    return sample
+
+
+def _write(*, sample: list[dict[str, str]], prefix: str, name: str, store: str) -> None:
     items = []
     for i, r in enumerate(sample):
-        name, day = _issue(paper=r["papers"].split(";")[0].strip(), when=r["when"], file=r["file"])
-        items.append({"id": f"h{i:02d}", "papers": name, "when": day, "url": _search(day)})
-    with (OUT / "agreement_key.tsv").open("w", encoding="utf-8", newline="") as fh:
+        paper, day = _issue(paper=r["papers"].split(";")[0].strip(), when=r["when"], file=r["file"])
+        items.append({"id": f"{prefix}{i:02d}", "papers": paper, "when": day, "url": _search(day)})
+    with (OUT / f"{name}_key.tsv").open("w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, delimiter="\t", lineterminator="\n")
         w.writerow(["id", "model", "file", "place", "when"])
         w.writerows([i["id"], "event" if r["kind"] in KEPT else "not", r["file"], r["place"], r["when"]] for i, r in
                     zip(items, sample, strict=True))  # fmt: skip
     data = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
-    (OUT / "agreement.html").write_text(TEMPLATE.replace("__DATA__", data), encoding="utf-8")
-    print(f"wrote {len(items)} items to out/agreement.html and the key to out/agreement_key.tsv")
+    html = TEMPLATE.replace("__DATA__", data).replace("'fbrec2'", f"'{store}'").replace("__N__", str(len(items)))
+    (OUT / f"{name}.html").write_text(html, encoding="utf-8")
+    print(f"wrote {len(items)} items to out/{name}.html and the key to out/{name}_key.tsv")
+
+
+def page() -> None:
+    """Write out/agreement.html and out/agreement_key.tsv from a seeded, kind-balanced sample."""
+    _write(sample=_first_draw(_dated()), prefix="h", name="agreement", store="fbrec2")
+
+
+def page2() -> None:
+    """Write out/agreement2.html: a fresh seeded draw of struck rows plus kept decoys, none from the first draw."""
+    rows = _dated()
+    seen = {id(r) for r in _first_draw(rows)}
+    rng = random.Random(SEED2)
+    sample = rng.sample([r for r in rows if r["kind"] in STRUCK and id(r) not in seen], STRUCK2)
+    sample += rng.sample([r for r in rows if r["kind"] in KEPT and id(r) not in seen], DECOYS2)
+    rng.shuffle(sample)
+    _write(sample=sample, prefix="k", name="agreement2", store="fbrec3")
+
+
+def score2() -> None:
+    """Print the second draw's and the pooled struck-row miss share with exact 95% intervals."""
+    with open(OUT / "agreement2_key.tsv") as fh:
+        key = {r["id"]: r["model"] for r in csv.DictReader(fh, delimiter="\t")}
+    with open(sys.argv[2]) as fh:
+        his = {r["id"]: r["event"] for r in csv.DictReader(fh) if r["event"] in ("event", "not")}
+    struck = [i for i in his if key[i] == "not"]
+    found = sum(his[i] == "event" for i in struck)
+    decoys = [i for i in his if key[i] == "event"]
+    print(f"decoys (model kept) read as events: {sum(his[i] == 'event' for i in decoys)} of {len(decoys)}")
+    first_found, first_n = 4, 30  # agreement_score.log, first draw's struck rows
+    for label, k, n in (("second draw", found, len(struck)), ("pooled", found + first_found, len(struck) + first_n)):
+        lo, hi = stats.binomtest(k, n).proportion_ci(confidence_level=0.95)
+        print(f"{label}: struck rows read as domestic events {k} of {n} ({k / n:.2f}, 95% CI {lo:.2f}-{hi:.2f})")
 
 
 # Kept items whose place lies outside present-day Hungary (agreement_key.tsv's place, seed 20261129); the recode
@@ -77,8 +113,10 @@ OUTSIDE_TODAY = {"h04", "h09", "h17", "h20", "h21", "h26", "h30", "h41", "h42", 
 
 def score() -> None:
     """Print raw agreement and Cohen's kappa between the model's verdicts and the human CSV."""
-    key = {r["id"]: r["model"] for r in csv.DictReader(open(OUT / "agreement_key.tsv"), delimiter="\t")}
-    his = {r["id"]: r["event"] for r in csv.DictReader(open(sys.argv[2])) if r["event"] in ("event", "not")}
+    with open(OUT / "agreement_key.tsv") as fh:
+        key = {r["id"]: r["model"] for r in csv.DictReader(fh, delimiter="\t")}
+    with open(sys.argv[2]) as fh:
+        his = {r["id"]: r["event"] for r in csv.DictReader(fh) if r["event"] in ("event", "not")}
     for scope, outside in (("historic kingdom", set()), ("today's Hungary", OUTSIDE_TODAY)):
         pairs = [("not" if i in outside else key[i], v) for i, v in his.items()]
         n = len(pairs)
@@ -104,10 +142,11 @@ def score() -> None:
     outside = [(k, n) for k, n in kinds.most_common() if k not in KEPT | STRUCK]
     print(f"  row kinds outside the sampling frame ({sum(n for _, n in outside)}): "
           + ", ".join(f"{k} {n}" for k, n in outside))  # fmt: skip
-    for r in csv.DictReader(open(sys.argv[2])):
-        if r.get("date") or r.get("comment") or r.get("sighting") or r.get("place"):
-            print(f"{r['id']} ({key.get(r['id'], '?')}): sighting {r.get('sighting') or '-'}; place "
-                  f"{r.get('place') or '-'}; issue {r.get('date') or '-'}; {r.get('comment', '')}")  # fmt: skip
+    with open(sys.argv[2]) as fh:
+        for r in csv.DictReader(fh):
+            if r.get("date") or r.get("comment") or r.get("sighting") or r.get("place"):
+                print(f"{r['id']} ({key.get(r['id'], '?')}): sighting {r.get('sighting') or '-'}; place "
+                      f"{r.get('place') or '-'}; issue {r.get('date') or '-'}; {r.get('comment', '')}")  # fmt: skip
 
 
 TEMPLATE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Fireball recode</title>
@@ -125,13 +164,13 @@ border:1px solid var(--line);border-radius:4px;padding:4px 6px}button{font:inher
 code{background:var(--line);padding:0 4px;border-radius:3px}.bar{position:sticky;top:0;background:var(--bg);
 padding:8px 0;border-bottom:1px solid var(--line);z-index:1}td,th{padding:4px 8px;vertical-align:top;text-align:left}
 table{border-collapse:collapse}tr+tr td{border-top:1px solid var(--line)}</style></head><body lang="en">
-<h1>Fireball recode: 60 newspaper items</h1>
+<h1>Fireball recode: __N__ newspaper items</h1>
 
 <div class="box"><b>What this is for.</b> The fireball paper counts bright meteors ("fireballs") that old Hungarian
 newspapers reported between 1870 and 1939. A model read thousands of newspaper hits and decided, for each one,
 whether it reports a real fireball seen in Hungary. A referee asked the obvious question: <i>would a human reading
-the same items agree with the model?</i> You are that human. You read 60 items picked at random, half that the model
-kept and half that it threw out, and decide each one yourself. The model's answers are hidden, so you cannot be
+the same items agree with the model?</i> You are that human. You read __N__ items picked at random, some that the model
+kept and some that it threw out, and decide each one yourself. The model's answers are hidden, so you cannot be
 nudged. Afterwards I compare your answers with the model's: the share you agree on, and Cohen's kappa (agreement
 corrected for luck), go into the paper. Expect about 2 to 3 minutes an item, two to three hours in all; you can stop and come
 back, since everything is saved in this browser.</div>
@@ -219,4 +258,4 @@ a.download='fireball_recode.csv';a.click()};
 
 
 if __name__ == "__main__":
-    {"page": page, "score": score}[sys.argv[1]]()
+    {"page": page, "page2": page2, "score": score, "score2": score2}[sys.argv[1]]()

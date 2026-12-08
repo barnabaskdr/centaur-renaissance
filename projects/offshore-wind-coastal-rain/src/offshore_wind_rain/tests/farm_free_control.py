@@ -29,10 +29,11 @@ from offshore_wind_rain.tests.farm_event_study import (
 
 def _all_producing() -> np.ndarray:
     pts = []
-    for f in json.load(open("dl/windfarmspoly.json"))["features"]:
-        if str(f["properties"]["status"]).lower().startswith("prod"):
-            v = np.array(_vertices(f["geometry"]["coordinates"]))
-            pts.append((v[:, 1].mean(), v[:, 0].mean()))
+    with open("dl/windfarmspoly.json") as fh:
+        for f in json.load(fh)["features"]:
+            if str(f["properties"]["status"]).lower().startswith("prod"):
+                v = np.array(_vertices(f["geometry"]["coordinates"]))
+                pts.append((v[:, 1].mean(), v[:, 0].mean()))
     return np.array(pts)
 
 

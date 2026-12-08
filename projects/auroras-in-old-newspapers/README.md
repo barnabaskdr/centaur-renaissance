@@ -58,7 +58,7 @@ Rerunning the searches needs a subscription to Arcanum Ujsagok, whose terms allo
 |---|---|---|---|
 | Code release | 1.0.0 | 2026-12-06 | [10.5281/zenodo.24732760](https://doi.org/10.5281/zenodo.24732760) |
 
-The latest code release is 1.0.0, [10.5281/zenodo.24732760](https://doi.org/10.5281/zenodo.24732760).
+The latest code release is 1.0.0, [10.5281/zenodo.24732760](https://doi.org/10.5281/zenodo.24732760). A release is frozen and is what the paper and post cite; this folder carries later work on the same question, so a number here may differ from it until the next release.
 <!-- /records -->
 
 ## Citation

@@ -104,11 +104,12 @@ def radar() -> tuple[np.ndarray, np.ndarray, np.ndarray]:
 def farms() -> list[tuple[str, int, np.ndarray]]:
     """Each producing farm's name, year (0 if none) and polygon vertices as grid km."""
     out = []
-    for f in json.load(open("dl/windfarmspoly.json"))["features"]:
-        p = f["properties"]
-        if str(p["status"]).lower().startswith("prod"):
-            v = np.array(_vertices(f["geometry"]["coordinates"]), dtype=float)
-            out.append((p["name"], int(p["year"] or 0), np.column_stack(grid(v[:, 0], v[:, 1]))))
+    with open("dl/windfarmspoly.json") as fh:
+        for f in json.load(fh)["features"]:
+            p = f["properties"]
+            if str(p["status"]).lower().startswith("prod"):
+                v = np.array(_vertices(f["geometry"]["coordinates"]), dtype=float)
+                out.append((p["name"], int(p["year"] or 0), np.column_stack(grid(v[:, 0], v[:, 1]))))
     return out
 
 

@@ -196,3 +196,45 @@
   depth: metadata
   claim: "Zafra temperature indexes 1750-1840 from documentary sources; the compiler DOCU-CLIM's Zafra series metadata cite"
   role: data
+- probe: generational-amnesia-weather
+  id: "10.1002/joc.3957"
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Documentary-based seasonal and annual precipitation reconstruction for the Czech Lands from AD 1501; the DOCU-CLIM Czech annual precipitation index used in the window test"
+  role: data
+- probe: generational-amnesia-weather
+  id: "10.5194/cp-15-1647-2019"
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Rogation ceremony drought indices for northeastern Spain since 1650; the Ebro and NE Spain series used in the window test"
+  role: data
+- probe: generational-amnesia-weather
+  id: "10.1007/s00382-020-05433-w"
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Ludescher et al. find Büntgen 2011's Central European summer tree-ring series far more persistent than harvest dates, instruments and model output, so it exaggerates warm and cold periods."
+  role: precedent
+- probe: generational-amnesia-weather
+  id: "10.1175/JCLI-D-19-0184.1"
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Lücke et al. show that persistent memory matching tree-ring spectra changes the variability of pseudoproxy reconstructions."
+  role: precedent
+- probe: generational-amnesia-weather
+  id: "10.1038/s41467-019-09102-3"
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Fanta et al. find Czech settlements moved to safer sites for about a generation after extreme floods, so flood memory fades within about two generations."
+  role: precedent
+- probe: generational-amnesia-weather
+  id: "10.5194/cp-15-1485-2019"
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Labbé et al. rebuild Beaune grape harvest dates 1354-2018 from archives, calibrated on Paris April-July temperature; an unread, memory-free benchmark candidate"
+  role: precedent
+- probe: generational-amnesia-weather
+  id: "10.1007/s10584-017-1910-7"
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Fernández-Fernández et al. build the Zafra temperature indices 1750-1840 from documentary sources; the compiler of DOCU-CLIM series 001086-001088"
+  role: data

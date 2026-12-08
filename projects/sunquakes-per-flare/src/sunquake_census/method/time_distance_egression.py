@@ -27,7 +27,8 @@ SITE_MM = 10.0
 
 
 def _keys(path: str) -> dict[str, dict[str, float]]:
-    d = json.load(open(path))
+    with open(path) as fh:
+        d = json.load(fh)
     names = [k["name"] for k in d["keywords"]]
     rows = zip(*[k["values"] for k in d["keywords"]], strict=False)
     return {r[0]: {n: float(v) for n, v in zip(names[1:], r[1:], strict=False)} for r in rows}

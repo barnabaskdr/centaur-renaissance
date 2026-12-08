@@ -49,7 +49,8 @@ def _hek(start: datetime, *, end: datetime, frm: str) -> list[dict]:
 
 def plan(events: str, out: str) -> None:
     """Draw the seeded sample and list each event's flare-free null onsets in offset order."""
-    evs = json.load(open(events))
+    with open(events) as fh:
+        evs = json.load(fh)
     ok = [
         e
         for e in evs
@@ -72,7 +73,7 @@ def plan(events: str, out: str) -> None:
         rows.append({"id": t.strftime("%Y%m%d_%H%M"), "onset": e["start"], "goes": e["goes"], "ar": e["ar"],
                      "hpc": e["pos"]["hpc"], "nulls": nulls})  # fmt: skip
         print(rows[-1]["id"], e["goes"], e["ar"], "nulls", len(nulls), flush=True)
-    yaml.safe_dump({"seed": SEED, "eligible": len(ok), "events": rows}, open(out, "w"), sort_keys=False)
+    Path(out).write_text(yaml.safe_dump({"seed": SEED, "eligible": len(ok), "events": rows}, sort_keys=False))
 
 
 def _info(t0: datetime, *, span: str) -> tuple[list[dict], list[str]]:
@@ -112,7 +113,7 @@ def _fetch(paths: list[str], *, names: list[Path]) -> None:
 def _localise(files: list[Path], recs: list[dict], i0: int, ref: tuple[float, float]) -> tuple[float, float, float]:
     k = recs[i0]
     cd, half = float(k["CDELT1"]), int(LOC_ARCSEC / float(k["CDELT1"]))
-    cx, cy = int(round(float(k["CRPIX1"]) - 1 - ref[0] / cd)), int(round(float(k["CRPIX2"]) - 1 - ref[1] / cd))
+    cx, cy = round(float(k["CRPIX1"]) - 1 - ref[0] / cd), round(float(k["CRPIX2"]) - 1 - ref[1] / cd)
     yy, xx = np.indices((2 * half + 1, 2 * half + 1)) - half
     disk = np.hypot(yy, xx) <= half
     best, prev = (-1.0, 0, 0), None
@@ -172,9 +173,10 @@ def window(onset: datetime, ref_carr: tuple[float, float], taus: list[int], scra
 
 def run(plan_path: str, taus_path: str, out: Path, scratch: Path) -> None:
     """Score every event and its first usable null, appending rows to OUT_DIR/blind.jsonl; resumes by id."""
-    p, taus = yaml.safe_load(open(plan_path)), yaml.safe_load(open(taus_path))
+    with open(plan_path) as fh, open(taus_path) as fh2:
+        p, taus = yaml.safe_load(fh), yaml.safe_load(fh2)
     log = out / "blind.jsonl"
-    done = {r["id"] for r in map(json.loads, open(log))} if log.exists() else set()
+    done = {r["id"] for r in map(json.loads, log.read_text().splitlines())} if log.exists() else set()
     for e in p["events"]:
         if e["id"] in done:
             continue
@@ -198,9 +200,11 @@ def run(plan_path: str, taus_path: str, out: Path, scratch: Path) -> None:
 
 def tally(plan_path: str, *, out: Path) -> None:
     """Print recovery, false-alarm rate and the frozen verdict."""
-    rows = [json.loads(x) for x in open(out / "blind.jsonl")]
-    if len(rows) != len(yaml.safe_load(open(plan_path))["events"]):
-        raise SystemExit("run incomplete")
+    with open(out / "blind.jsonl") as fh:
+        rows = [json.loads(x) for x in fh]
+    with open(plan_path) as fh:
+        if len(rows) != len(yaml.safe_load(fh)["events"]):
+            raise SystemExit("run incomplete")
     for side in ("flare", "null"):
         s = [r[side]["ratio"] for r in rows if r.get(side, {}).get("status") == "scored"]
         hit = sum(v >= THRESHOLD for v in s)

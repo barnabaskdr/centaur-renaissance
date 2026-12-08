@@ -88,3 +88,23 @@
   depth: full
   claim: "Mészáros, Kereszturi and Ditrói-Puskás state Nyírábrány fell on 17 July 1914 and its single 1104 g stone was recovered by an eyewitness right after the fall, citing no source for the date."
   role: limit
+- probe: hungary-fireballs-meteorite-falls
+  id: 10.3847/2515-5172/ae4c8a
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Martínez-González 2026 publishes a single 1768 Spanish archival bolide account as a dated eyewitness record, set
+    beside the Lucé fall
+  role: precedent
+- probe: hungary-fireballs-meteorite-falls
+  id: 10.5194/hgss-16-23-2025
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Holtstam and Hassani 2025 reconcile inconsistent historical records of the 1880 Veramin fall
+  role: precedent
+- probe: hungary-fireballs-meteorite-falls
+  id: 10.3724/sp.j.1440-2807.2022.02.08
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Orchiston and Drummond 2022 assemble the evidence for the widely seen 1989 Opotiki fireball and its recovered
+    carbonaceous chondrite
+  role: precedent

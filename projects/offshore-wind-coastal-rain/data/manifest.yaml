@@ -4,6 +4,12 @@
   fetched: 2026-11-24
   size_kb: 1799
   sha256: d2930ea435a2cf43e6e69d9fd09e2452b01cae8fe58a2b5183ee72d419eb3383
+- name: EMODnet Human Activities offshore wind farm polygons, refetched for the IMERG footprint test (the 2026-11-24 file was swept; EMODnet has since changed it)
+  url: https://ows.emodnet-humanactivities.eu/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=emodnet:windfarmspoly&outputFormat=application/json
+  file: dl/windfarmspoly.json
+  fetched: 2026-12-07
+  size_kb: 1799
+  sha256: 5a722c9b9ee1ef712d88c832bbb16820dcc98d775e93cd2b6ac86a15419db15b
 - name: EMODnet Human Activities offshore wind farm points (WFS emodnet:windfarms), not used
   url: https://ows.emodnet-humanactivities.eu/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=emodnet:windfarms&outputFormat=application/json
   file: dl/windfarms.json

@@ -63,6 +63,18 @@ def main() -> None:
         f"own-town papers: {len(own)} sites in {len(own_storms)} storms, {sum(k <= 10 for k in own_storms)} in the "
         f"top ten; another town's paper: {len(counted) - len(own)} sites"
     )
+    # Sensitivity: a report dated only "in recent days" could fall before onset; Brassó 1905's like one is uncounted.
+    firm = [r for r in counted if r.get("dated") != "relative"]
+    firm_storms = {r["rank"] for r in firm}
+    firm_own = {r["rank"] for r in firm if r["report"] == "own"}
+    print(
+        f"without relatively dated reports ({', '.join(r['place'] for r in counted if r not in firm) or 'none'}): "
+        f"{len(firm)} sites at {len({r['place'] for r in firm})} towns in {len(firm_storms)} storms; own-town "
+        f"{sum(r['report'] == 'own' for r in firm)} sites in {len(firm_own)} storms, {sum(k <= 10 for k in firm_own)} "
+        "in the top ten"
+    )
+    south = min(firm, key=lambda r: places[r["place"]]["lat"])
+    print(f"  southernmost of those: {south['place']} {places[south['place']]['lat']:.1f} N")
     unplaced = sorted({r["place"] for r in counted if places.get(r["place"], {}).get("lat") is None})
     print(f"without coordinates: {', '.join(unplaced) or 'none'}")
     lats = [places[r["place"]]["lat"] for r in counted if places.get(r["place"], {}).get("lat") is not None]

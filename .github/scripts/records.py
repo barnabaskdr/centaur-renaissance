@@ -55,7 +55,9 @@ def record(project: dict) -> str:
     for o in project["outputs"]:
         rows.append(f"| {KIND[o['kind']]} | {o.get('version', '')} | {o['date']} | [{_label(o['url'])}]({o['url']}) |")
     if code := _latest(project["outputs"], "code"):
-        rows += ["", f"The latest code release is {code['version']}, [{_label(code['url'])}]({code['url']})."]
+        rows += ["", f"The latest code release is {code['version']}, [{_label(code['url'])}]({code['url']}). A release"
+                 " is frozen and is what the paper and post cite; this folder carries later work on the same question,"
+                 " so a number here may differ from it until the next release."]
     return "\n".join(rows)
 
 

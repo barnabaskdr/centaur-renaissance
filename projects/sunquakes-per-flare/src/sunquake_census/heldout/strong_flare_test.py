@@ -30,7 +30,8 @@ def _class(goes: str) -> float:
 
 def plan(events: str, out: str) -> None:
     """List the held-out rows at or above MIN_CLASS and each one's flare-free null onsets in offset order."""
-    evs = json.load(open(events))
+    with open(events) as fh:
+        evs = json.load(fh)
     ok = [
         e
         for e in evs
@@ -56,18 +57,22 @@ def plan(events: str, out: str) -> None:
         rows.append({"id": t.strftime("%Y%m%d_%H%M"), "onset": e["start"], "goes": e["goes"], "ar": e["ar"],
                      "hpc": e["pos"]["hpc"], "nulls": nulls})  # fmt: skip
         print(rows[-1]["id"], e["goes"], e["ar"], "nulls", len(nulls), flush=True)
-    yaml.safe_dump({"seed": blind.SEED, "held_out_strong": len(rows), "events": rows}, open(out, "w"), sort_keys=False)
+    Path(out).write_text(
+        yaml.safe_dump({"seed": blind.SEED, "held_out_strong": len(rows), "events": rows}, sort_keys=False)
+    )
 
 
 def tally(plan_path: str, *, out: Path) -> None:
     """Score each mapped window with the picked variant and print recovery, false alarms and the verdict."""
-    goes = {e["onset"].replace(":", ""): e["goes"] for e in yaml.safe_load(open(plan_path))["events"]}
+    with open(plan_path) as fh:
+        goes = {e["onset"].replace(":", ""): e["goes"] for e in yaml.safe_load(fh)["events"]}
     kinds = {}
-    for line in open(out / "blind.jsonl"):
-        row = json.loads(line)
-        for kind in ("flare", "null"):
-            if row.get(kind, {}).get("status") == "scored":
-                kinds[row[kind]["onset"].replace(":", "")] = (kind, row["id"])
+    with open(out / "blind.jsonl") as fh:
+        for line in fh:
+            row = json.loads(line)
+            for kind in ("flare", "null"):
+                if row.get(kind, {}).get("status") == "scored":
+                    kinds[row[kind]["onset"].replace(":", "")] = (kind, row["id"])
     fl, nu = [], []
     for p in sorted((out / "maps").glob("*.npz")):
         key = p.stem.split("_", 1)[1]

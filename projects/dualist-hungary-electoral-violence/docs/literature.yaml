@@ -232,3 +232,9 @@
   depth: title
   claim: "Cited in the draft: Ziblatt, Daniel. \"Shaping Democratic Practice and the Causes of Electoral Fraud: The Case of Nineteenth-Century Germany.\" *American Political Science Review* 103, no. 1 (2009): 1–2"
   role: precedent
+- probe: dualist-hungary-electoral-violence
+  id: 10.52202/075280-3000
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: Design-based supervised learning combines imperfect LLM labels with a gold subset drawn with known sampling probabilities to give unbiased estimates with valid intervals (R15's corrected shares).
+  role: method

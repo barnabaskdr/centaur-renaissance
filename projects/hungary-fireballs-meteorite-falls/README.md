@@ -53,4 +53,4 @@ The Zenodo deposit of this release is to follow.
 
 ## Citation
 
-Kádár, B. (2026). *Coded tables, rules and code for: Fireballs over Hungary in the press, 1870–1939* (1.0.0). Zenodo. DOI to follow.
+Kádár, B. (2026). *Coded tables, rules and code for: A press catalogue of fireballs over Hungary, 1870–1939* (1.0.0). Zenodo. DOI to follow.

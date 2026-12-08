@@ -57,4 +57,4 @@ The Zenodo deposit of this release is to follow.
 
 ## Citation
 
-Kádár, B. (2026). *Code and logs for: Did quiet spells make hot summers look hotter? Central Europe, 1500–1854* (1.0.0). Zenodo. DOI to follow.
+Kádár, B. (2026). *Code and logs for: Do Central European weather records judge extremes against living memory?* (1.0.0). Zenodo. DOI to follow.

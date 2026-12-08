@@ -45,6 +45,14 @@
   rows: 7168
   sha256: c9d602ee5aea8142334d3b0af3ffee2ab8dd1eaebb7e3ca560b8a718a95cff54
   terms: Pandora dataset licence; cite Cocozza et al. 2022, Scientific Data. Used only in herbivore_table_coverage.py's count; the frozen flags stay on the 29.05.2021 release. Humans table cima-humans-30.06.2025.xlsx sha256 1dd6bbe44fb250db…
+- name: NEENA v1 animal, human, plant and metadata tables, saved by the author from the descriptor's repository
+  url: https://doi.org/10.1038/s41597-025-06477-5
+  file: out/hand/neena/neena_animals-v1.csv
+  fetched: 2026-12-07
+  size_kb: 4443
+  rows: 5033
+  sha256: 2a7a070e49df0f5a85cf7bdedb30c8c4ffdd635acac0c3a2c24b917f8375602d
+  terms: cite the Scientific Data descriptor. Used by neena_coverage.py and neena_flags.py under the NEENA extension amendment. Humans table neena_humans-v1.xlsx sha256 1e2e8718643a3238947a8860abe6b2fe7530c623185ff623b25d43e83217e0ee
 - name: Isotòpia animal, human and plant tables (A Stable Isotope Database for Classical Antiquity, 2024 release), saved by the author past Pandora's bot check
   url: https://doi.org/10.48493/m0m0-b436
   file: out/hand/isotopia-animals-2024.xlsx

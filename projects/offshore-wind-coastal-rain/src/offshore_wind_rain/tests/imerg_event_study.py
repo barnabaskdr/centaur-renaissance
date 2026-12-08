@@ -155,26 +155,27 @@ def farms() -> list[dict]:
     """Each producing farm's name, year (0 if none), MW and crop footprint mask of 0.1 deg cells."""
     glat, glon = np.meshgrid(LAT, LON, indexing="ij")
     out = []
-    for f in json.load(open("dl/windfarmspoly.json"))["features"]:
-        p = f["properties"]
-        if not str(p["status"]).lower().startswith("prod"):
-            continue
-        mask = np.zeros((NLAT, NLON), dtype=bool)
-        for ring in _rings(f["geometry"]):
-            v = np.array(ring, dtype=float)
-            inside = np.zeros(mask.shape, dtype=bool)
-            for k in range(len(v) - 1):
-                (x0, y0), (x1, y1) = v[k], v[k + 1]
-                cross = (y0 > glat) != (y1 > glat)
-                inside ^= cross & (glon < x0 + (glat - y0) * (x1 - x0) / (y1 - y0 + 1e-12))
-            mask |= inside
-            i, j = np.round((v[:, 1] - LAT[0]) / 0.1).astype(int), np.round((v[:, 0] - LON[0]) / 0.1).astype(int)
-            ok = (i >= 0) & (i < NLAT) & (j >= 0) & (j < NLON)
-            mask[i[ok], j[ok]] = True
-        if mask.any():
-            v = np.concatenate([np.array(r, dtype=float) for r in _rings(f["geometry"])])
-            out.append({"name": p["name"], "year": int(p["year"] or 0), "mw": float(p["power_mw"] or 0),
-                        "lon": float(v[:, 0].mean()), "lat": float(v[:, 1].mean()), "mask": mask})  # fmt: skip
+    with open("dl/windfarmspoly.json") as fh:
+        for f in json.load(fh)["features"]:
+            p = f["properties"]
+            if not str(p["status"]).lower().startswith("prod"):
+                continue
+            mask = np.zeros((NLAT, NLON), dtype=bool)
+            for ring in _rings(f["geometry"]):
+                v = np.array(ring, dtype=float)
+                inside = np.zeros(mask.shape, dtype=bool)
+                for k in range(len(v) - 1):
+                    (x0, y0), (x1, y1) = v[k], v[k + 1]
+                    cross = (y0 > glat) != (y1 > glat)
+                    inside ^= cross & (glon < x0 + (glat - y0) * (x1 - x0) / (y1 - y0 + 1e-12))
+                mask |= inside
+                i, j = np.round((v[:, 1] - LAT[0]) / 0.1).astype(int), np.round((v[:, 0] - LON[0]) / 0.1).astype(int)
+                ok = (i >= 0) & (i < NLAT) & (j >= 0) & (j < NLON)
+                mask[i[ok], j[ok]] = True
+            if mask.any():
+                v = np.concatenate([np.array(r, dtype=float) for r in _rings(f["geometry"])])
+                out.append({"name": p["name"], "year": int(p["year"] or 0), "mw": float(p["power_mw"] or 0),
+                            "lon": float(v[:, 0].mean()), "lat": float(v[:, 1].mean()), "mask": mask})  # fmt: skip
     return out
 
 
