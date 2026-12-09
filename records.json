@@ -31,6 +31,12 @@
       "outputs": []
     },
     {
+      "folder": "populist-victimhood-spread",
+      "field": "🏛️ Society",
+      "question": "How often Orbán, Trump and four other populist leaders cast their dominant group as the victim in their speeches",
+      "outputs": []
+    },
+    {
       "folder": "sunquakes-per-flare",
       "field": "🔭 Space",
       "question": "Whether automated detectors can find the sunquakes some solar flares launch",

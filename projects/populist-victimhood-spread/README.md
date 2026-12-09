@@ -51,6 +51,8 @@ A fresh run starts from `sources/` and then `census/`; the coders need the `clau
 
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
+
+The Zenodo deposit of this release is to follow.
 <!-- /records -->
 
 ## Citation
