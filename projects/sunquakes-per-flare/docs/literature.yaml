@@ -106,3 +106,21 @@
   depth: abstract
   claim: Detects a sunquake by statistical significance of egression power, verified with directional holography and a time-distance diagram
   role: method
+- probe: sunquakes-per-flare
+  id: 10.3847/2041-8213/acb0d1
+  retrieved: 2026-12-09
+  depth: full
+  claim: 20 cycle-24 RHESSI flares with sunquake labels from Chen & Zhao 2021 (12 active, 8 quiet); electrons above 300 keV separate them; Table 1 lists quiet strong flares, about 6 unread by this probe
+  role: precedent
+- probe: sunquakes-per-flare
+  id: 10.3847/1538-4357/ac0139
+  retrieved: 2026-12-09
+  depth: abstract
+  claim: Sharykin & Kosovichev cycle-24 sunquake candidates checked in AIA 1600/1700 Å; few show a clear UV response, unrelated to GOES class
+  role: precedent
+- probe: sunquakes-per-flare
+  id: https://www.uksolphys.org/?p=12374
+  retrieved: 2026-12-09
+  depth: full
+  claim: Hull automated statistical holography test finds 12 of 18 near-disk cycle-24 X flares seismically active; per-flare table only as an image
+  role: competitor

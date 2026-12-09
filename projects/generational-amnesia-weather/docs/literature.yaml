@@ -191,12 +191,6 @@
   claim: "Cited in the draft: All series are open. NOAA's paleoclimate archive holds Dobrovolný et al. (2010, Büntgen et al. (2011,"
   role: data
 - probe: generational-amnesia-weather
-  id: "10.1007/s10584-017-1910-7"
-  retrieved: 2026-12-01
-  depth: metadata
-  claim: "Zafra temperature indexes 1750-1840 from documentary sources; the compiler DOCU-CLIM's Zafra series metadata cite"
-  role: data
-- probe: generational-amnesia-weather
   id: "10.1002/joc.3957"
   retrieved: 2026-12-08
   depth: abstract

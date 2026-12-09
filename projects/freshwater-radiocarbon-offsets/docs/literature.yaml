@@ -24,9 +24,9 @@
   role: precedent
 - probe: .
   id: 10.1016/j.quageo.2016.07.001
-  retrieved: 2026-11-24
-  depth: abstract
-  claim: Lake Mývatn's freshwater reservoir effect has been modelled with FRUITS for re-dating human remains there
+  retrieved: 2026-12-09
+  depth: full
+  claim: Lake Mývatn's freshwater reservoir effect has been modelled with FRUITS for re-dating human remains there; Table 4 gives all 46 Hofstaðir humans freshwater-corrected ages under two dietary models (accepted manuscript, eprints.gla.ac.uk/121200)
   role: precedent
 - probe: .
   id: 10.1038/s41597-023-02783-y
@@ -202,3 +202,15 @@
   depth: metadata
   claim: "KSIA issue 260 (2020), named as holding the Gorzuvity site report; contents not read"
   role: limit
+- probe: .
+  id: 10.1016/j.jas.2012.02.012
+  retrieved: 2026-12-09
+  depth: metadata
+  claim: "Ascough et al. 2012, radiocarbon reservoir effects in human bone collagen from northern Iceland; its sites are already in CIMA's 2021 human table, so Iceland offers no unread control"
+  role: precedent
+- probe: .
+  id: 10.15184/aqy.2026.10389
+  retrieved: 2026-12-09
+  depth: abstract
+  claim: "Motuzaitė Matuzevičiūtė et al. 2026, a multiproxy study of a late 13th–14th-century Vilnius cemetery; the outlook reviewer found no animal δ15N or reservoir assessment in it, so it is not a medieval control"
+  role: precedent

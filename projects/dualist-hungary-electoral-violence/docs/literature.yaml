@@ -238,3 +238,15 @@
   depth: abstract
   claim: Design-based supervised learning combines imperfect LLM labels with a gold subset drawn with known sampling probabilities to give unbiased estimates with valid intervals (R15's corrected shares).
   role: method
+- probe: dualist-hungary-electoral-violence
+  id: 'https://dspace.bcucluj.ro/bitstream/123456789/29795/1/BCUCLUJ_FP_P2514_1905_009_0003.pdf'
+  retrieved: 2026-12-08
+  depth: title
+  claim: 'Tribuna (Arad) 1905, Anul IX, digitised issue by issue on BCU Cluj dspace (collection P2514), free; runs 1904-1910 seen'
+  role: method
+- probe: dualist-hungary-electoral-violence
+  id: 'https://library.elte.hu/en/database/arcanum-digitalis-tudomanytar'
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: 'ELTE lists Arcanum Digitális Tudománytár, newspapers included, for its users on the university IP range; Hungarian universities hold institutional access'
+  role: method

@@ -61,4 +61,4 @@ The latest code release is 1.0.0, [10.5281/zenodo.25020417](https://doi.org/10.5
 
 ## Citation
 
-Kádár, B. (2026). *Coded tables, frozen rules and code for: Counting electoral violence in Hungary's press, 1896 and 1905* (1.0.0). Zenodo. DOI to follow.
+Kádár, B. (2026). *Coded tables, frozen rules and code for: Counting electoral violence in Hungary's press, 1896 and 1905* (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25020417

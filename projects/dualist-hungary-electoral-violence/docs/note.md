@@ -209,7 +209,7 @@ The county press of dualist Hungary can be read as a district-level record of ho
 
 ## Data availability
 
-Each district-election is a row giving the paper, issue, page, class and a paraphrase of the passage, beside the contest, party, vote and nationality variables. With the coding rules as frozen before reading, the test scripts and their logs, they will be deposited on Zenodo under a DOI reserved for this article, with an anonymised copy for the reviewers, and published on acceptance. The Arcanum page images are not included, since the collection is licensed to subscribers at [https://adt.arcanum.com/hu/](https://adt.arcanum.com/hu/). The archontology is open at [https://real.mtak.hu/188771/](https://real.mtak.hu/188771/).
+Each district-election is a row giving the paper, issue, page, class and a paraphrase of the passage, beside the contest, party, vote and nationality variables. With the coding rules as frozen before reading, the test scripts and their logs, they are deposited on Zenodo at [doi:10.5281/zenodo.25020417](https://doi.org/10.5281/zenodo.25020417). The Arcanum page images are not included, since the collection is licensed to subscribers at [https://adt.arcanum.com/hu/](https://adt.arcanum.com/hu/). The archontology is open at [https://real.mtak.hu/188771/](https://real.mtak.hu/188771/).
 
 ## Acknowledgements and disclosure
 

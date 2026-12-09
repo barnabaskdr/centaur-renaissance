@@ -61,4 +61,4 @@ The latest code release is 1.0.0, [10.5281/zenodo.25020430](https://doi.org/10.5
 
 ## Citation
 
-Kádár, B. (2026). *Code and logs for: Do Central European weather records judge extremes against living memory?* (1.0.0). Zenodo. DOI to follow.
+Kádár, B. (2026). *Code and logs for: Do Central European weather records judge extremes against living memory?* (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25020430

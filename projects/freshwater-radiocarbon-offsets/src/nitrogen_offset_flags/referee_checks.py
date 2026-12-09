@@ -1,14 +1,15 @@
 """Post-hoc checks cold reads of note.md asked for; none preregistered, the frozen rule unchanged. refs: flags' sources
-and collagen; period: select on period; inland: inland vs coastal; uncert: noise, spacing, a post-500 baseline; audit:
-the 10 km rule on Mývatn, flags' herbivores, age and tissue, adult bone and contexts; gorzuvity: dates against the tomb.
-Arguments: refs|period|inland|uncert|audit|local|calib|gorzuvity HAND_DIR"""
+and collagen; period, inland, uncert: selection, coastal split, noise; audit: Mývatn, herbivores, tissue, contexts;
+gorzuvity: dates against the tomb; sayle: Hofstaðir flags against Sayle et al. 2016's per-person FRUITS corrections.
+Arguments: refs|period|inland|uncert|audit|local|calib|gorzuvity|sayle HAND_DIR"""
 
+import re
 import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.stats import spearmanr
+from scipy.stats import mannwhitneyu, spearmanr
 
 from nitrogen_offset_flags.linked_individuals import AFTER_CE, EUROPE, SAME_BP, SAME_KM, TOOTH, cima, individuals, num
 from nitrogen_offset_flags.near_baseline_flags import (
@@ -24,6 +25,10 @@ from nitrogen_offset_flags.near_baseline_flags import (
 from nitrogen_offset_flags.wide_baseline_flags import MYVATN
 
 SEED, DRAWS, ANALYTICAL = 20261129, 2000, 0.2  # ‰, a typical one-sigma δ15N measurement error
+# The six flagged at Hofstaðir by near_baseline_flags.py, as referee_refs_dedup.log lists them.
+FLAGS = ("SUERC-39947", "SUERC-39957", "SUERC-44122", "SUERC-43994", "SUERC-39956", "SUERC-39952")
+AGE_ROW = re.compile(r"(SUERC-\d+)†?\s+SK\d+\s+–?([\d.]+)\s+([\d.]+)\s+([\d.]+)\s+(\d+) ± \d+")
+CORR_ROW = re.compile(r"(SUERC-\d+)\s+(\d+) ± \d+\s+cal AD.*?cal AD \d+–\d+\s+(\d+) ± \d+")
 OLD = ("Roman", "Iron", "Bronze", "Neolithic", "Mesolithic", "Copper")
 COLS = [
     "source",
@@ -344,6 +349,41 @@ def local(hand: Path) -> None:
     _screen(name="without them", t=t[~rep], herb=herb)
 
 
+def sayle(hand: Path) -> None:
+    """Print each Hofstaðir individual's FRUITS correction and the six flags' standing among the 46."""
+    text = (hand / "sayle2016" / "eprints-121200-layout.txt").read_text()
+    a = AGE_ROW.findall(text)
+    ages = pd.DataFrame({
+        "code": [r[0] for r in a], "d13c": [-float(r[1]) for r in a], "d15n": [float(r[2]) for r in a],
+        "d34s": [float(r[3]) for r in a], "bp": [int(r[4]) for r in a],
+    }).drop_duplicates("code")  # fmt: skip
+    k = CORR_ROW.findall(text)
+    corr = pd.DataFrame(
+        {"code": [r[0] for r in k], "corr_m1": [int(r[1]) for r in k], "corr_m2": [int(r[2]) for r in k]}
+    ).drop_duplicates("code")
+    t = ages.merge(corr, on="code", validate="one_to_one")
+    t["fw_m1"], t["fw_m2"] = t["bp"] - t["corr_m1"], t["bp"] - t["corr_m2"]
+    t["flag"] = t["code"].isin(FLAGS)
+    c = cima(hand=hand)
+    screened = c.loc[c["Site_Name"].astype(str).str.contains("Hofsta"), "bp"].astype(int)
+    t["screened"] = t["bp"].isin(screened)
+    print(f"Sayle 2016 rows: ages {len(ages)}, corrections {len(corr)}, joined {len(t)}; flags found {t['flag'].sum()}")
+    print(f"CIMA Hofstaðir individuals screened {len(screened)}; matched by age {t['screened'].sum()}")
+    for m in ("fw_m1", "fw_m2"):
+        t[f"rank_{m}"] = t[m].rank(ascending=False, method="min").astype(int)
+        f, o = t.loc[t["flag"], m], t.loc[~t["flag"], m]
+        u = mannwhitneyu(f, o, alternative="greater")
+        rho = spearmanr(t[m], t["d15n"])
+        print(f"{m}: flagged median {f.median():.0f} 14C yr vs other {len(o)} median {o.median():.0f}; "
+              f"AUC {u.statistic / (len(f) * len(o)):.2f}, one-sided p {u.pvalue:.3f}; "
+              f"Spearman with d15N over {len(t)} {rho.statistic:+.2f}")  # fmt: skip
+        s = t[t["screened"]]
+        ranks = s[m].rank(ascending=False, method="min")[s["flag"]].astype(int)
+        print(f"  among the {len(s)} screened: flag ranks {sorted(ranks)}")
+    cols = ["code", "bp", "d13c", "d15n", "d34s", "fw_m1", "rank_fw_m1", "fw_m2", "rank_fw_m2", "flag", "screened"]
+    print(t.sort_values("fw_m1", ascending=False)[cols].to_string(index=False))
+
+
 if __name__ == "__main__":
     {
         "refs": refs,
@@ -354,4 +394,5 @@ if __name__ == "__main__":
         "local": local,
         "calib": calib,
         "gorzuvity": gorzuvity,
+        "sayle": sayle,
     }[sys.argv[1]](hand=Path(sys.argv[2]))

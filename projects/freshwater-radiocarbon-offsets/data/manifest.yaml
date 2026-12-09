@@ -76,3 +76,10 @@
   rows: 9501
   sha256: 974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e
   terms: open; cite Reimer et al. 2020, Radiocarbon 62(4)
+- name: Sayle et al. 2016 accepted manuscript (Quaternary Geochronology), Tables 2 and 4, with its pdftotext -layout text
+  url: https://eprints.gla.ac.uk/121200/7/121200.pdf
+  file: out/hand/sayle2016/eprints-121200.pdf
+  fetched: 2026-12-09
+  size_kb: 2201
+  sha256: 5917757efc555c2a7ed06443b12d03e78c48cff1626329b9c2890ea86740541c
+  terms: University of Glasgow Enlighten accepted manuscript; cite doi:10.1016/j.quageo.2016.07.001. The text copy eprints-121200-layout.txt (pdftotext 26.11.0, sha256 6e09219f19025…) is what referee_checks.py sayle reads

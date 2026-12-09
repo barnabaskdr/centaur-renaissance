@@ -58,4 +58,4 @@ The latest code release is 1.0.0, [10.5281/zenodo.25020426](https://doi.org/10.5
 
 ## Citation
 
-Kádár, B. (2026). *Code, frozen rules and flag list for: A frozen nitrogen-isotope screen fails a medieval fish-eater check* (1.0.0). Zenodo. DOI to follow.
+Kádár, B. (2026). *Code, frozen rules and flag list for: A frozen nitrogen-isotope screen fails a medieval fish-eater check* (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25020426
