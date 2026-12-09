@@ -52,9 +52,13 @@ The fetch needs a KNMI Data Platform key (`KNMI_KEY`), a NASA Earthdata token (`
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
 
-The Zenodo deposit of this release is to follow.
+| Output | Version | Public since | Link |
+|---|---|---|---|
+| Code release | 1.0.0 | 2026-12-07 | [10.5281/zenodo.24916653](https://doi.org/10.5281/zenodo.24916653) |
+
+The latest code release is 1.0.0, [10.5281/zenodo.24916653](https://doi.org/10.5281/zenodo.24916653). A release is frozen and is what the paper and post cite; this folder carries later work on the same question, so a number here may differ from it until the next release.
 <!-- /records -->
 
 ## Citation
 
-Kádár, B. (2026). *Code, frozen rules and logs for: No sea rain change detected beside eight offshore wind farms* (1.0.0). Zenodo. DOI to follow.
+Kádár, B. (2026). *Code, rules and logs for: No sea rain change detected beside eight offshore wind farms* (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24916653

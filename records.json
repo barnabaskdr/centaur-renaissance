@@ -7,12 +7,6 @@
       "outputs": []
     },
     {
-      "folder": "offshore-wind-coastal-rain",
-      "field": "🌍 Earth",
-      "question": "Whether offshore wind farms change rainfall on the coast beside them",
-      "outputs": []
-    },
-    {
       "folder": "token-tax",
       "field": "🤖 AI",
       "question": "What the same content costs in tokens in each of the 24 EU official languages, at input and output",
@@ -174,6 +168,19 @@
           "version": "1.0.0",
           "date": "2026-12-06",
           "url": "https://doi.org/10.5281/zenodo.24881178"
+        }
+      ]
+    },
+    {
+      "folder": "offshore-wind-coastal-rain",
+      "field": "🌍 Earth",
+      "question": "Whether offshore wind farms change rainfall on the coast beside them",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-07",
+          "url": "https://doi.org/10.5281/zenodo.24916653"
         }
       ]
     },
