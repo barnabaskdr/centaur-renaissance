@@ -16,6 +16,7 @@ FINAL = {
     "06-output-side": "result.parquet",
     "07-render": "site/index.html",
     "08-reasoning-side": "result.parquet",
+    "09-input-metrics": "meta.json",
 }
 
 

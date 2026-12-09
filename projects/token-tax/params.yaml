@@ -26,6 +26,8 @@ corpus:
 
 axis1:
   gate_tolerance_pp: 5      # tolerance for the adapted-tokeniser replication in PROTOCOL.md
+  # Grouping for the fertility order check; Maltese, Greek, Uralic and Baltic are the registered expensive groups.
+  families: {germanic: [da, de, en, nl, sv], romance: [es, fr, it, pt, ro], slavic: [bg, cs, hr, pl, sk, sl], baltic: [lt, lv], uralic: [et, fi, hu], greek: [el], celtic: [ga], semitic: [mt]}
   ovcharov_shared: {llama-4-maverick: Llama 4 Maverick, gpt-oss-120b: GPT-4o}  # tokenisers both studies count (o200k_harmony is o200k plus special tokens)
   output_tasks_per_language: 13  # ten over an NTREX article, three administrative tasks over a EUR-Lex act
   act_max_chars: 10000      # an act task takes a whole act of at most this many English characters, lowest key first

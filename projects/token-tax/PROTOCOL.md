@@ -233,3 +233,10 @@ Every change after registration is added here with its date and reason.
   intervals, and the English-instruction test was extended from Hungarian to every output language, to measure
   how much the machine-drafted instructions drive answer length. Budget caps rose to 120 (Anthropic) and 60 (other)
   US dollars to cover them. Both were added after the first results were read and are reported as such.
+- **2026-12-09, input metrics completed.** The registered ratio over units present in every language is now computed
+  for the closed counters on legal segments, by recounting chunks built only from those units. Two exploratory
+  measures were added after a cold read: fertility grouped by language family, to test the typological clause of the
+  ordering prediction on every tokeniser, and the inputs' length in characters against English, to set the output
+  length ratios against the inputs'. Both came after the first results were read. Gemini 4 Argon has no all-unit
+  ratio: Google withdrew it from the count endpoint before the recount, so its legal-segment figures stay on the per-
+  language shared units.

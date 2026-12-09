@@ -36,3 +36,17 @@ def read_cell(cell: Cell) -> list[dict]:
 def word_count(text: str) -> int:
     """Count whitespace-delimited words, punctuation attached, as the fertility denominator."""
     return len(text.split())
+
+
+def chunks(units: list[str], *, texts: dict[str, str], limit: int) -> list[list[str]]:
+    """Group unit IDs in order into chunks whose joined English text stays within `limit` characters."""
+    out: list[list[str]] = [[]]
+    size = 0
+    for unit in units:
+        length = len(texts[unit]) + 1
+        if out[-1] and size + length > limit:
+            out.append([])
+            size = 0
+        out[-1].append(unit)
+        size += length
+    return [chunk for chunk in out if chunk]

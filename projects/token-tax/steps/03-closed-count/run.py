@@ -12,7 +12,7 @@ import httpx
 import polars as pl
 
 from token_tax.config import Model, models, params
-from token_tax.corpus import WHOLE_DOCUMENT, Cell, cells, read_cell
+from token_tax.corpus import WHOLE_DOCUMENT, Cell, cells, chunks, read_cell
 from token_tax.counters import BASELINE, KEYS, Counter
 from token_tax.store import step_dir, write_atomic, write_json
 
@@ -52,20 +52,6 @@ def plan(rows: list[dict], *, limit: int) -> list[list[str]]:
             articles.setdefault(row["doc_id"], []).append(row["unit_id"])
         return [articles[doc] for doc in sorted(articles)]
     return chunks(units=sorted(r["unit_id"] for r in rows), texts={r["unit_id"]: r["text"] for r in rows}, limit=limit)
-
-
-def chunks(units: list[str], *, texts: dict[str, str], limit: int) -> list[list[str]]:
-    """Group unit IDs in order into chunks whose joined English text stays within `limit` characters."""
-    out: list[list[str]] = [[]]
-    size = 0
-    for unit in units:
-        length = len(texts[unit]) + 1
-        if out[-1] and size + length > limit:
-            out.append([])
-            size = 0
-        out[-1].append(unit)
-        size += length
-    return [chunk for chunk in out if chunk]
 
 
 def paired(
