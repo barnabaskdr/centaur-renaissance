@@ -317,3 +317,9 @@
   claim: Carrasco and Vaquero 2025 recover the 19 March 1950 aurora australis from Australian newspapers, absent from modern
     catalogues; press-based recovery of a catalogue gap
   role: precedent
+- probe: hungarian-newspaper-auroras
+  id: https://meetingorganizer.copernicus.org/EGU24/EGU24-16216.html
+  retrieved: 2026-12-08
+  depth: title
+  claim: EGU24 abstract; on the morning of 15 May 1921 the auroral oval's equatorward boundary reached European mid-latitude observatories
+  role: precedent

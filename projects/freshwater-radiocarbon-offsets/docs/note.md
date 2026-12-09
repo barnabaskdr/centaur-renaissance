@@ -1,4 +1,4 @@
-# Can nitrogen isotopes flag fish-skewed medieval radiocarbon dates?
+# A frozen nitrogen-isotope screen fails a medieval fish-eater check
 
 
 **Barnabás Kádár**, Independent researcher, United Kingdom  
@@ -6,7 +6,7 @@ ORCID: [https://orcid.org/0009-0009-3699-6907](https://orcid.org/0009-0009-3699-
 
 ## Abstract
 
-People who ate much fish carry old carbon from lakes and seas in their bones, so their radiocarbon dates can come out centuries too old, and a high bone-collagen δ15N value is the usual sign of such a diet. I screened 847 European humans dated after 500 CE in two open isotope compilations, comparing each person's δ15N with plant-eating animals within 10 km. The rule, frozen before any European human was scored, passed a positive control dominated by one prehistoric Lake Baikal cemetery. But a check made after the run found it flags only 6 of 14 people around Lake Mývatn in Iceland, below the half the control required. It flags 10 of the 241 people it can screen (4.1%), about its rate among inland medieval humans (4.3%). The six at Hofstaðir on Mývatn come from that check, so they cannot validate the screen. At Copenhagen it flags one person and misses one the published model gives more marine food. Stará Boleslav's date calibrates two centuries younger than its burial context, the opposite of an offset, and the Malles and Westminster flags depend on which herbivores form the baseline. Of the 847, 606 have no herbivore values near enough to screen, and the flag count depends on the assumed diet-to-collagen spacing.
+People who ate much fish carry old carbon from lakes and seas in their bones, so their radiocarbon dates can come out centuries too old, and a high bone-collagen δ15N value is the usual sign of such a diet. Whether open isotope compilations can point to the medieval dates affected had not been tested. I screened 847 European humans dated after 500 CE in two compilations, comparing each person's δ15N with plant-eating animals within 10 km, under a rule frozen before any European human was scored. The frozen rule fails a medieval check. Its positive control passed only because one prehistoric Lake Baikal cemetery dominated it. A check made after the run found it flags 6 of 14 people around Lake Mývatn in Iceland, not all of whom need carry an offset, below the half the control required. Baselines of 30 and 100 km fail there too, and no spacing below 6‰ was checked there. It flags 10 of the 241 people it can screen (4.1%) and none of 20 added from a third compilation. The six flags at Hofstaðir on Mývatn come from that check. At Copenhagen it flags one person with a published offset and misses another, and the other three flags depend on the baseline or calibrate younger than their context. Of the 847, 606 have no herbivore values near enough to screen. A working screen needs new animal data near the burials and a medieval control, and the ten flags are only leads for paired dating.
 
 **Keywords:** radiocarbon; freshwater reservoir effect; stable isotopes; δ15N; medieval Europe; open data
 
@@ -18,7 +18,7 @@ For medieval Europe, Rasmussen et al. (2026) found burials at Danish monasteries
 
 ## Data
 
-The humans come from two open compilations: CIMA, a multi-isotope database for medieval Europe (Cocozza et al., 2022), which gives 614 individuals in Europe whose 95% date range starts after 500 CE, with both values, and IsoArcH (Salesse et al., 2018), which gives 265. CIMA's range follows the burial context or else a calibrated date, so the cut could drop a date pushed too old. Selecting on CIMA's medieval period labels instead keeps the same ten flags. IsoArcH rows are kept when their context starts in 500 CE or later or their radiocarbon age is under 1450 BP, which admits 22 with an earlier context, and dropping them changes no flag. Each IsoArcH individual keeps its youngest age, so there an offset date can be lost. Records of the two within 2 km whose ages agree to a year count as one, leaving 847. Where CIMA lists one individual on several rows, a bone row is kept before tooth increments, and a row with no individual ID counts as its own person. Both rules were set after the frozen run (623 individuals, 190 screened, 9 flagged) had been read, and they add the Malles flag, which a rerun on adult bone alone drops (9 flags). Dropping 17 CIMA rows that repeat a site, lab code and age leaves 830 individuals, 240 screened and the same ten flags. IsoArcH values for one individual are averaged. The herbivore baseline uses 8,566 δ15N values: CIMA's animals marked herbivorous, and IsoArcH's domestic and wild herbivore species.
+The humans come from two open compilations: CIMA, a multi-isotope database for medieval Europe (Cocozza et al., 2022), which gives 614 individuals in Europe whose 95% date range starts after 500 CE, with both values, and IsoArcH (Salesse et al., 2018), which gives 265. CIMA's range follows the burial context or else a calibrated date, so the cut could drop a date pushed too old. IsoArcH rows are kept when their context starts in 500 CE or later or their radiocarbon age is under 1450 BP, which admits 22 with an earlier context, and dropping them changes no flag. Each IsoArcH individual keeps its youngest age, so there an offset date can be lost. Records of the two within 2 km whose ages agree to a year count as one, leaving 847. Where CIMA lists one individual on several rows, a bone row is kept before tooth increments, and a row with no individual ID counts as its own person. Both rules were set after the frozen run (623 individuals, 190 screened, 9 flagged) had been read, and they add the Malles flag, which a rerun on adult bone alone drops (9 flags). IsoArcH values for one individual are averaged. The herbivore baseline uses 8,566 δ15N values: CIMA's animals marked herbivorous, and IsoArcH's domestic and wild herbivore species.
 
 ## Method
 
@@ -26,9 +26,9 @@ For each human, the baseline is the median δ15N of herbivores within 10 km, wit
 
 I chose the question and made every decision recorded here. Claude Code (Anthropic, Claude Opus 5.5) wrote and ran the analysis code and drafted this text. I checked every number against the outputs and every reference against its source, and I am responsible for the note. The transcripts are not kept, and the code and logs reproduce every result.
 
-## Flags
+## The ten flags, as leads
 
-Of the 847, 241 have a baseline and 10 are flagged (Table 1, Figure 1).
+Of the 847, 241 have a baseline and 10 are flagged (Table 1, Figure 1), none of them confirmed by the screen alone.
 
 **Table 1.** The ten flagged individuals, with each one's δ13C and the source of its date.
 
@@ -49,7 +49,7 @@ Of the 847, 241 have a baseline and 10 are flagged (Table 1, Figure 1).
 
 **Figure 1.** (a) The 847 dated individuals after 500 CE, over 8,566 herbivore values: screened when three or more herbivore δ15N values lie within 10 km, flagged (several per site) by the frozen line. (b) The 241 screened individuals' δ15N excess over the local herbivore median plus 6‰, 2‰ flag dashed.
 
-Hofstaðir's flags fall where an offset is known. Sayle et al. (2014) found radiocarbon ages there older than Iceland's settlement around 871 CE, which Sayle et al. (2016) modelled as a dietary offset, and the six flagged dates are theirs. Its 91 herbivores, from the site and Skútustaðir, overlap its centuries. But they are the 6 of 14 people around the lake that the Mývatn check flagged, none at Gautlönd or Ytri-Neslönd. Excess tracks neither radiocarbon age (Spearman's ρ +0.34, 10 people) nor δ34S (ρ −0.55, 9 people) clearly, and the highest excess falls on the date that calibrates nearest its context (895–1029 CE, IntCal20, Reimer et al., 2020), so the flags may mark the site more than the people most offset. They were not compared person by person with Sayle et al.'s (2016) modelled offsets.
+Hofstaðir's flags fall where an offset is known. Sayle et al. (2014) found radiocarbon ages there older than Iceland's settlement around 871 CE, which Sayle et al. (2016) modelled as a dietary offset, and the six flagged dates are theirs. But they are the 6 of 14 people around the lake that the Mývatn check flagged, none at Gautlönd or Ytri-Neslönd. Excess tracks neither radiocarbon age (Spearman's ρ +0.34, 10 people) nor δ34S (ρ −0.55, 9 people) clearly, and the highest excess falls on the date that calibrates nearest its context (895–1029 CE, IntCal20, Reimer et al., 2020), so the flags may mark the site more than the people most offset. They were not compared person by person with Sayle et al.'s (2016) modelled offsets.
 
 Copenhagen's LuS-10405 has a published offset that the flag does not confirm. Olsen et al. (2019, supplementary table) give it a modelled marine share and date range, the range CIMA records, and the rule misses another person they give a slightly larger share. Its baseline is 20 herbivores, 14 of them from Gammel Strand dated 1700–1900 CE, and against the 6 dated to the Middle Ages the excess is +2.65‰.
 
@@ -65,16 +65,16 @@ There is no clean negative control. Among medieval CIMA humans with a 10 km base
 
 ## Why the rest cannot be screened
 
-606 of the 847 have no three herbivores within 10 km. Two wider baselines, frozen before their excesses were read, fail at Mývatn too (8 of 19 flagged at 100 km and 7 of 18 at 30 km) and were not applied. MAIA (Farese et al., 2023), mostly prehistoric animals, CIMA's 2025 release and Isotòpia's 2024 table (Formichella et al., 2024) together give only 17 of the 606 a near baseline. NEENA (Haponava et al., 2026) adds a baseline for 1 more and 20 screened humans in Ukraine and Latvia, none flagged, and no animals near the Danish monasteries.
+606 of the 847 have no three herbivores within 10 km. Two wider baselines, frozen before their excesses were read, fail at Mývatn too (8 of 19 flagged at 100 km and 7 of 18 at 30 km) and were not applied. MAIA (Farese et al., 2023), mostly prehistoric animals, CIMA's 2025 release and Isotòpia's 2024 table (Formichella et al., 2024) together give only 17 of the 606 a near baseline. NEENA (Haponava et al., 2026) adds a baseline for 1 more and 20 screened humans in Ukraine and Latvia, none flagged, and no animals near the Danish monasteries. At Gorzuvity, 7 of 14 dated humans end before the church tomb's 1000 CE context. They are its lower-δ15N people (median 8.3‰ against 8.7‰), so they read as earlier use of the vault rather than missed offsets, though the site report was not read.
 
 
 ## Caveats
 
-δ15N and δ13C cannot say whether the food came from a lake, a river or the sea, and pork, manure and breastfeeding also raise δ15N. Each value is as the compilations record it, and as at Copenhagen a compilation may record a date already corrected for an offset. An unflagged date is not cleared. The 6‰ spacing sets a high line whose only working positive control is a prehistoric fishing cemetery.
+δ15N and δ13C cannot say whether the food came from a lake, a river or the sea, and pork, manure and breastfeeding also raise δ15N. Each value is as the compilations record it, and as at Copenhagen a compilation may record a date already corrected for an offset. An unflagged date is not cleared. The 6‰ spacing sets a high line whose only working positive control is a prehistoric fishing cemetery, and no lower spacing was checked at Mývatn.
 
 ## Conclusion
 
-A δ15N screen of open compilations fails a medieval check at Lake Mývatn, and none of its ten flags stands on the screen alone. For most dated medieval Europeans the open tables hold no local herbivores. A continental screen therefore needs new animal isotope data near the burials and a control from a medieval lake or coast, such as the Danish monastery burials dated before their foundation (Rasmussen et al., 2026).
+The frozen δ15N screen of open compilations fails its one medieval check, and none of its ten flags stands on the screen alone. Whether a lower spacing would pass that check without flagging many more people is untested, so compiled herbivore baselines give leads, not a reliable screen. A continental screen needs new animal isotope data near the burials and a control from a medieval lake or coast, such as the Danish monastery burials dated before their foundation (Rasmussen et al., 2026).
 
 ## Data and code
 

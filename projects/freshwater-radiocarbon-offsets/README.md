@@ -54,4 +54,4 @@ The Zenodo deposit of this release is to follow.
 
 ## Citation
 
-Kádár, B. (2026). *Code, frozen rules and flag list for: Can nitrogen isotopes flag fish-skewed medieval radiocarbon dates?* (1.0.0). Zenodo. DOI to follow.
+Kádár, B. (2026). *Code, frozen rules and flag list for: A frozen nitrogen-isotope screen fails a medieval fish-eater check* (1.0.0). Zenodo. DOI to follow.
