@@ -1,24 +1,6 @@
 {
   "projects": [
     {
-      "folder": "dualist-hungary-electoral-violence",
-      "field": "📜 History",
-      "question": "Where electoral violence was reported at Hungary's 1896 and 1905 elections, district by district, and what it tracked",
-      "outputs": []
-    },
-    {
-      "folder": "freshwater-radiocarbon-offsets",
-      "field": "📜 History",
-      "question": "Whether bone nitrogen isotopes can flag medieval European radiocarbon dates skewed old by a fish diet",
-      "outputs": []
-    },
-    {
-      "folder": "generational-amnesia-weather",
-      "field": "📜 History",
-      "question": "Whether quiet spells of weather made Central Europe's hot summers look hotter in the record, 1500–1854",
-      "outputs": []
-    },
-    {
       "folder": "hungary-fireballs-meteorite-falls",
       "field": "📜 History",
       "question": "Which fireballs the Hungarian press reported, 1870–1939, and whether witnesses' bearings place their end points",
@@ -28,18 +10,6 @@
       "folder": "offshore-wind-coastal-rain",
       "field": "🌍 Earth",
       "question": "Whether offshore wind farms change rainfall on the coast beside them",
-      "outputs": []
-    },
-    {
-      "folder": "populist-victimhood-spread",
-      "field": "🏛️ Society",
-      "question": "How often Orbán, Trump and four other populist leaders cast their dominant group as the victim in their speeches",
-      "outputs": []
-    },
-    {
-      "folder": "sunquakes-per-flare",
-      "field": "🔭 Space",
-      "question": "Whether automated detectors can find the sunquakes some solar flares launch",
       "outputs": []
     },
     {
@@ -204,6 +174,58 @@
           "version": "1.0.0",
           "date": "2026-12-06",
           "url": "https://doi.org/10.5281/zenodo.24881178"
+        }
+      ]
+    },
+    {
+      "folder": "dualist-hungary-electoral-violence",
+      "field": "📜 History",
+      "question": "Where electoral violence was reported at Hungary's 1896 and 1905 elections, district by district, and what it tracked",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-09",
+          "url": "https://doi.org/10.5281/zenodo.25020417"
+        }
+      ]
+    },
+    {
+      "folder": "freshwater-radiocarbon-offsets",
+      "field": "📜 History",
+      "question": "Whether bone nitrogen isotopes can flag medieval European radiocarbon dates skewed old by a fish diet",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-09",
+          "url": "https://doi.org/10.5281/zenodo.25020426"
+        }
+      ]
+    },
+    {
+      "folder": "generational-amnesia-weather",
+      "field": "📜 History",
+      "question": "Whether quiet spells of weather made Central Europe's hot summers look hotter in the record, 1500–1854",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-09",
+          "url": "https://doi.org/10.5281/zenodo.25020430"
+        }
+      ]
+    },
+    {
+      "folder": "sunquakes-per-flare",
+      "field": "🔭 Space",
+      "question": "Whether automated detectors can find the sunquakes some solar flares launch",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-09",
+          "url": "https://doi.org/10.5281/zenodo.25020454"
         }
       ]
     }

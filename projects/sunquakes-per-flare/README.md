@@ -54,7 +54,11 @@ Each script's docstring gives its usage. A held-out window is two hours of full-
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
 
-The Zenodo deposit of this release is to follow.
+| Output | Version | Public since | Link |
+|---|---|---|---|
+| Code release | 1.0.0 | 2026-12-09 | [10.5281/zenodo.25020454](https://doi.org/10.5281/zenodo.25020454) |
+
+The latest code release is 1.0.0, [10.5281/zenodo.25020454](https://doi.org/10.5281/zenodo.25020454). A release is frozen and is what the paper and post cite; this folder carries later work on the same question, so a number here may differ from it until the next release.
 <!-- /records -->
 
 ## Citation
