@@ -1,12 +1,6 @@
 {
   "projects": [
     {
-      "folder": "cholera-1873-spread-hungary",
-      "field": "📜 History",
-      "question": "How cholera reached Hungary's towns in 1872–73, dated from the press and the county gazettes",
-      "outputs": []
-    },
-    {
       "folder": "cicada-liber-primus",
       "field": "🔐 Ciphers",
       "question": "Which ciphers and keys the unsolved pages of Cicada 3301's Liber Primus rule out",
@@ -22,12 +16,6 @@
       "folder": "hungary-gm-crops-net-benefit",
       "field": "🏛️ Society",
       "question": "What GM-free premium Hungarian maize growers would need for the ban on Bt maize to pay",
-      "outputs": []
-    },
-    {
-      "folder": "lhc-open-data-new-physics",
-      "field": "⚛️ Physics",
-      "question": "Whether CMS open data hide a displaced muon-pair resonance that a model-agnostic machine-learning search can find",
       "outputs": []
     },
     {
@@ -270,6 +258,32 @@
           "version": "1.0.0",
           "date": "2026-12-09",
           "url": "https://doi.org/10.5281/zenodo.24279398"
+        }
+      ]
+    },
+    {
+      "folder": "cholera-1873-spread-hungary",
+      "field": "📜 History",
+      "question": "How cholera reached Hungary's towns in 1872–73, dated from the press and the county gazettes",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-11",
+          "url": "https://doi.org/10.5281/zenodo.25105071"
+        }
+      ]
+    },
+    {
+      "folder": "lhc-open-data-new-physics",
+      "field": "⚛️ Physics",
+      "question": "Whether CMS open data hide a displaced muon-pair resonance that a model-agnostic machine-learning search can find",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-11",
+          "url": "https://doi.org/10.5281/zenodo.25104865"
         }
       ]
     }

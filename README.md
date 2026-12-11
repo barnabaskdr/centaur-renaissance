@@ -8,11 +8,9 @@ Research projects I do with LLM agents. The agents do most of the searching, cod
 <!-- records: generated from records.json by .github/scripts/records.py -->
 | Field | Project | Question | Record |
 |---|---|---|---|
-| 📜 History | [cholera-1873-spread-hungary](projects/cholera-1873-spread-hungary/) | How cholera reached Hungary's towns in 1872–73, dated from the press and the county gazettes |  |
 | 🔐 Ciphers | [cicada-liber-primus](projects/cicada-liber-primus/) | Which ciphers and keys the unsolved pages of Cicada 3301's Liber Primus rule out |  |
 | 📜 History | [hungary-fireballs-meteorite-falls](projects/hungary-fireballs-meteorite-falls/) | Which fireballs the Hungarian press reported, 1870–1939, and whether witnesses' bearings place their end points |  |
 | 🏛️ Society | [hungary-gm-crops-net-benefit](projects/hungary-gm-crops-net-benefit/) | What GM-free premium Hungarian maize growers would need for the ban on Bt maize to pay |  |
-| ⚛️ Physics | [lhc-open-data-new-physics](projects/lhc-open-data-new-physics/) | Whether CMS open data hide a displaced muon-pair resonance that a model-agnostic machine-learning search can find |  |
 | 🤖 AI | [token-tax](projects/token-tax/) | What the same content costs in tokens in each of the 24 EU official languages, at input and output | [![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2F5E9UJ-blue)](https://doi.org/10.17605/OSF.IO/5E9UJ) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24784052-1682d4)](https://doi.org/10.5281/zenodo.24784052) |
 | 🔭 Space | [neowise-collision-afterglow-search](projects/neowise-collision-afterglow-search/) | Whether planetary collisions show as lasting infrared brightenings of Sun-like stars in NEOWISE | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24780128-1682d4)](https://doi.org/10.5281/zenodo.24780128) |
 | 🌍 Earth | [quebec-boreal-forest-ring-map](projects/quebec-boreal-forest-ring-map/) | Where Quebec's boreal forest rings sit, what ground lies under them and whether detectors can find them | [![OSF](https://img.shields.io/badge/OSF-osf.io%2Fywrp3-blue)](https://osf.io/ywrp3) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24842059-1682d4)](https://doi.org/10.5281/zenodo.24842059) [![preprint](https://img.shields.io/badge/preprint-10.22541%2Fessoar.15013488%2Fv1-b31b1b)](https://doi.org/10.22541/essoar.15013488/v1) |
@@ -30,6 +28,8 @@ Research projects I do with LLM agents. The agents do most of the searching, cod
 | 📜 History | [generational-amnesia-weather](projects/generational-amnesia-weather/) | Whether quiet spells of weather made Central Europe's hot summers look hotter in the record, 1500–1854 | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25020430-1682d4)](https://doi.org/10.5281/zenodo.25020430) |
 | 🔭 Space | [sunquakes-per-flare](projects/sunquakes-per-flare/) | Whether automated detectors can find the sunquakes some solar flares launch | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25020454-1682d4)](https://doi.org/10.5281/zenodo.25020454) |
 | 📜 History | [tunguska-krakatoa](projects/tunguska-krakatoa/) | How many Hungarian sightings of Krakatoa's red skies of 1883–84 the press records | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24279398-1682d4)](https://doi.org/10.5281/zenodo.24279398) |
+| 📜 History | [cholera-1873-spread-hungary](projects/cholera-1873-spread-hungary/) | How cholera reached Hungary's towns in 1872–73, dated from the press and the county gazettes | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25105071-1682d4)](https://doi.org/10.5281/zenodo.25105071) |
+| ⚛️ Physics | [lhc-open-data-new-physics](projects/lhc-open-data-new-physics/) | Whether CMS open data hide a displaced muon-pair resonance that a model-agnostic machine-learning search can find | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25104865-1682d4)](https://doi.org/10.5281/zenodo.25104865) |
 <!-- /records -->
 
 ## Repository layout

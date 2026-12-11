@@ -39,7 +39,7 @@ The data are CMS Open Data (CC0): the Run2016H DoubleMuon NanoAODv9 record (http
 
 ## Reproduce
 
-Put the Zenodo deposit's `data/deposit/skim_disp2_2016H/` folder into `dl/data/`, then, from this folder, with [uv](https://docs.astral.sh/uv/):
+Put the [Zenodo deposit](https://doi.org/10.5281/zenodo.25104865)'s `data/deposit/skim_disp2_2016H/` folder into `dl/data/`, then, from this folder, with [uv](https://docs.astral.sh/uv/):
 
 ```sh
 uv sync --frozen
@@ -52,9 +52,13 @@ The deposit's `logs/` and `check-2026-11-30/` hold every run's output; put them 
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
 
-The Zenodo deposit of this release is to follow.
+| Output | Version | Public since | Link |
+|---|---|---|---|
+| Code release | 1.0.0 | 2026-12-11 | [10.5281/zenodo.25104865](https://doi.org/10.5281/zenodo.25104865) |
+
+The latest code release is 1.0.0, [10.5281/zenodo.25104865](https://doi.org/10.5281/zenodo.25104865). A release is frozen and is what the paper and post cite; this folder carries later work on the same question, so a number here may differ from it until the next release.
 <!-- /records -->
 
 ## Citation
 
-Kádár, B. (2026). *Code, logs and skim for: A machine-learning hunt for displaced muon-pair resonances in CMS open data* (1.0.0). Zenodo. DOI to follow.
+Kádár, B. (2026). *Code, rules and logs for: A machine-learning hunt for displaced muon-pair resonances in CMS open data* (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25104865

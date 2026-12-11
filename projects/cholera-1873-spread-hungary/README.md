@@ -51,14 +51,18 @@ uv run python -m cholera_diffusion.diffusion.fetch_basemap
 uv run python -m cholera_diffusion.paper_figure
 ```
 
-Each script's docstring gives its arguments. The onset table and the logs behind every number in the note are in the Zenodo deposit.
+Each script's docstring gives its arguments. The onset table and the logs behind every number in the note are in the [Zenodo deposit](https://doi.org/10.5281/zenodo.25105071).
 
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
 
-The Zenodo deposit of this release is to follow.
+| Output | Version | Public since | Link |
+|---|---|---|---|
+| Code release | 1.0.0 | 2026-12-11 | [10.5281/zenodo.25105071](https://doi.org/10.5281/zenodo.25105071) |
+
+The latest code release is 1.0.0, [10.5281/zenodo.25105071](https://doi.org/10.5281/zenodo.25105071). A release is frozen and is what the paper and post cite; this folder carries later work on the same question, so a number here may differ from it until the next release.
 <!-- /records -->
 
 ## Citation
 
-Kádár, B. (2026). *Code, rules and logs for: How did cholera reach Hungary's towns in 1872–73?* (1.0.0). Zenodo. DOI to follow.
+Kádár, B. (2026). *Code, rules and data for: How cholera reached Hungary's towns in 1872–73* (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25105071
