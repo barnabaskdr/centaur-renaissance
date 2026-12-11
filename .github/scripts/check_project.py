@@ -5,6 +5,7 @@ pre-commit hook and the export tool all run it, so a new project meets the same 
 """
 
 import importlib.util
+import json
 import subprocess
 import sys
 from pathlib import Path, PurePosixPath
@@ -33,13 +34,19 @@ def tracked() -> list[PurePosixPath]:
     return [PurePosixPath(p) for p in out.split("\0") if p]
 
 
+def areas() -> dict[str, str]:
+    """Return the area folders under projects/ and their labels, from records.json."""
+    return json.loads(Path("records.json").read_text(encoding="utf-8"))["areas"]
+
+
 def project_roots(files: list[PurePosixPath]) -> list[PurePosixPath]:
-    """Return every project folder: a projects/ folder holding files, or each subfolder of one holding only folders."""
+    """Return every project: an area's folder holding files, or each subfolder of one holding only folders."""
     inner = [f.relative_to(PROJECTS) for f in files if f.is_relative_to(PROJECTS)]
-    tops = {f.parts[0] for f in inner if len(f.parts) > 1 and f.parts[0] != "common"}
-    flat = {f.parts[0] for f in inner if len(f.parts) == 2}
-    nested = {PurePosixPath(*f.parts[:2]) for f in inner if f.parts[0] in tops - flat}
-    return sorted(PROJECTS / r for r in {PurePosixPath(t) for t in tops & flat} | nested)
+    inner = [f for f in inner if f.parts[0] != "common" and len(f.parts) > 2]
+    tops = {PurePosixPath(*f.parts[:2]) for f in inner}
+    flat = {PurePosixPath(*f.parts[:2]) for f in inner if len(f.parts) == 3}
+    nested = {PurePosixPath(*f.parts[:3]) for f in inner if PurePosixPath(*f.parts[:2]) in tops - flat}
+    return sorted(PROJECTS / r for r in (tops & flat) | nested)
 
 
 def layout_problems(files: list[PurePosixPath]) -> list[str]:
@@ -51,8 +58,13 @@ def layout_problems(files: list[PurePosixPath]) -> list[str]:
     problems += [f"{f}: every folder but .github/ lives under projects/" for f in files
                  if len(f.parts) > 1 and f.parts[0] not in TOP_DIRS]  # fmt: skip
     problems += [f"{f}: projects/ holds only folders" for f in files if f.parent == PROJECTS]
+    # Each project sits in the area its post's field names; records.json lists them with their README labels.
+    under = [f.relative_to(PROJECTS) for f in files if f.is_relative_to(PROJECTS) and f.parent != PROJECTS]
+    strays = sorted({f.parts[0] for f in under} - {"common", *areas()})
+    problems += [f"projects/{a}/: not an area in records.json" for a in strays]
+    problems += [f"projects/{f}: an area holds only folders" for f in under if len(f.parts) == 2 and f.parts[0] != "common"]
     # An outcome nests its approaches only once it holds two; a lone one is the outcome's folder itself.
-    outcomes = [str(r.parent) for r in roots if len(r.parts) == 3]
+    outcomes = [str(r.parent) for r in roots if len(r.parts) == 4]
     problems += [
         f"{o}/: one nested project; move it up to {o}/" for o in sorted(set(outcomes)) if outcomes.count(o) == 1
     ]

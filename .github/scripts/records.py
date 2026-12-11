@@ -1,7 +1,7 @@
 """Render records.json into the root README's project table and each project README's Record section.
 
-records.json lists every project with its field label, its question and its public outputs (preregistration, code
-release, preprint, paper, post), each dated the day it went public. The generated text sits between `<!-- records -->`
+records.json lists the areas with their labels, then every project, its folder under its area, its question and its
+public outputs (preregistration, code release, preprint, paper, post), each dated the day it went public. The generated text sits between `<!-- records -->`
 markers; `--check` fails when a README differs from what this script would write. Stdlib only.
 """
 
@@ -37,14 +37,18 @@ def _badge(output: dict) -> str:
     return f"[![{name}](https://img.shields.io/badge/{name}-{text}-{colour})]({output['url']})"
 
 
-def table(projects: list[dict]) -> str:
-    """Return the root README's table: each project's field, folder, question and badges for its latest outputs."""
-    rows = ["| Field | Project | Question | Record |", "|---|---|---|---|"]
-    for p in projects:
-        latest = [o for kind in BADGE if (o := _latest(p["outputs"], kind))]
-        badges = " ".join(map(_badge, latest))
-        rows.append(f"| {p['field']} | [{p['folder']}](projects/{p['folder']}/) | {p['question']} | {badges} |")
-    return "\n".join(rows)
+def table(*, areas: dict[str, str], projects: list[dict]) -> str:
+    """Return the root README's projects, one table per area: folder, question and badges for its latest outputs."""
+    sections = []
+    for area, label in areas.items():
+        rows = [f"### {label}", "", "| Project | Question | Record |", "|---|---|---|"]
+        for p in (p for p in projects if p["folder"].split("/")[0] == area):
+            latest = [o for kind in BADGE if (o := _latest(p["outputs"], kind))]
+            name = p["folder"].split("/", 1)[1]
+            rows.append(f"| [{name}](projects/{p['folder']}/) | {p['question']} | {' '.join(map(_badge, latest))} |")
+        if len(rows) > 4:
+            sections.append("\n".join(rows))
+    return "\n\n".join(sections)
 
 
 def record(project: dict) -> str:
@@ -72,8 +76,9 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--check", action="store_true", help="fail when a README differs from records.json")
     args = ap.parse_args()
-    projects = json.loads((ROOT / "records.json").read_text())["projects"]
-    targets = [(ROOT / "README.md", table(projects))]
+    records = json.loads((ROOT / "records.json").read_text())
+    projects = records["projects"]
+    targets = [(ROOT / "README.md", table(areas=records["areas"], projects=projects))]
     targets += [(ROOT / "projects" / p["folder"] / "README.md", record(p)) for p in projects]
     stale = []
     for path, body in targets:

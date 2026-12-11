@@ -1,26 +1,29 @@
 {
+  "areas": {
+    "space": "🔭 Space & physics",
+    "earth": "🌍 Earth & climate",
+    "history": "📜 History",
+    "society": "🏛️ Society",
+    "computing": "💻 Computing"
+  },
   "projects": [
     {
-      "folder": "cicada-liber-primus",
-      "field": "🔐 Ciphers",
+      "folder": "computing/cicada-liber-primus",
       "question": "Which ciphers and keys the unsolved pages of Cicada 3301's Liber Primus rule out",
       "outputs": []
     },
     {
-      "folder": "hungary-fireballs-meteorite-falls",
-      "field": "📜 History",
+      "folder": "history/hungary-fireballs-meteorite-falls",
       "question": "Which fireballs the Hungarian press reported, 1870–1939, and whether witnesses' bearings place their end points",
       "outputs": []
     },
     {
-      "folder": "hungary-gm-crops-net-benefit",
-      "field": "🏛️ Society",
+      "folder": "society/hungary-gm-crops-net-benefit",
       "question": "What GM-free premium Hungarian maize growers would need for the ban on Bt maize to pay",
       "outputs": []
     },
     {
-      "folder": "token-tax",
-      "field": "🤖 AI",
+      "folder": "computing/token-tax",
       "question": "What the same content costs in tokens in each of the 24 EU official languages, at input and output",
       "outputs": [
         {
@@ -37,8 +40,7 @@
       ]
     },
     {
-      "folder": "neowise-collision-afterglow-search",
-      "field": "🔭 Space",
+      "folder": "space/neowise-collision-afterglow-search",
       "question": "Whether planetary collisions show as lasting infrared brightenings of Sun-like stars in NEOWISE",
       "outputs": [
         {
@@ -50,8 +52,7 @@
       ]
     },
     {
-      "folder": "quebec-boreal-forest-ring-map",
-      "field": "🌍 Earth",
+      "folder": "earth/quebec-boreal-forest-ring-map",
       "question": "Where Quebec's boreal forest rings sit, what ground lies under them and whether detectors can find them",
       "outputs": [
         {
@@ -80,47 +81,7 @@
       ]
     },
     {
-      "folder": "ancient-star-catalogues-vs-gaia",
-      "field": "🔭 Space",
-      "question": "Whether any bright star was seen brighter in the old naked-eye catalogues than its modern magnitude predicts",
-      "outputs": [
-        {
-          "kind": "code",
-          "version": "1.0.0",
-          "date": "2026-12-06",
-          "url": "https://doi.org/10.5281/zenodo.24881125"
-        }
-      ]
-    },
-    {
-      "folder": "auroras-in-old-newspapers",
-      "field": "📜 History",
-      "question": "How many aurora sites the Hungarian press adds to the catalogue for the largest storms of 1873–1918",
-      "outputs": [
-        {
-          "kind": "code",
-          "version": "1.0.0",
-          "date": "2026-12-06",
-          "url": "https://doi.org/10.5281/zenodo.24732760"
-        }
-      ]
-    },
-    {
-      "folder": "baby-sex-coin-flip",
-      "field": "📜 History",
-      "question": "Whether a child's sex tracks its older siblings' in nine US full-count censuses, 1850–1940",
-      "outputs": [
-        {
-          "kind": "code",
-          "version": "1.0.0",
-          "date": "2026-12-06",
-          "url": "https://doi.org/10.5281/zenodo.24881133"
-        }
-      ]
-    },
-    {
-      "folder": "deep-ocean-warming-from-quake-sound",
-      "field": "🌍 Earth",
+      "folder": "earth/deep-ocean-warming-from-quake-sound",
       "question": "Whether repeating-earthquake sound at Diego Garcia resolves the Indian Ocean's yearly cycle and warming, 2015–2025",
       "outputs": [
         {
@@ -132,21 +93,7 @@
       ]
     },
     {
-      "folder": "hungary-phd-brain-drain",
-      "field": "🏛️ Society",
-      "question": "What share of Hungary's doctoral graduates of 2000–2024 work abroad, from public ORCID records",
-      "outputs": [
-        {
-          "kind": "code",
-          "version": "1.0.0",
-          "date": "2026-12-06",
-          "url": "https://doi.org/10.5281/zenodo.24881153"
-        }
-      ]
-    },
-    {
-      "folder": "ionosphere-earthquake-warning",
-      "field": "🌍 Earth",
+      "folder": "earth/ionosphere-earthquake-warning",
       "question": "Whether published ionospheric earthquake-precursor rules fire more often before M7+ earthquakes than at random times",
       "outputs": [
         {
@@ -158,21 +105,7 @@
       ]
     },
     {
-      "folder": "kepler-false-positive-sources",
-      "field": "🔭 Space",
-      "question": "Which nearby star causes each Kepler false positive flagged for a displaced dip",
-      "outputs": [
-        {
-          "kind": "code",
-          "version": "1.0.0",
-          "date": "2026-12-06",
-          "url": "https://doi.org/10.5281/zenodo.24881174"
-        }
-      ]
-    },
-    {
-      "folder": "volcanic-skies-in-paintings",
-      "field": "📜 History",
+      "folder": "earth/volcanic-skies-in-paintings",
       "question": "Whether painted sunset skies turn redder after large volcanic eruptions in 9,936 dated landscapes",
       "outputs": [
         {
@@ -184,8 +117,79 @@
       ]
     },
     {
-      "folder": "offshore-wind-coastal-rain",
-      "field": "🌍 Earth",
+      "folder": "history/auroras-in-old-newspapers",
+      "question": "How many aurora sites the Hungarian press adds to the catalogue for the largest storms of 1873–1918",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24732760"
+        }
+      ]
+    },
+    {
+      "folder": "society/baby-sex-coin-flip",
+      "question": "Whether a child's sex tracks its older siblings' in nine US full-count censuses, 1850–1940",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24881133"
+        }
+      ]
+    },
+    {
+      "folder": "society/hungary-phd-brain-drain",
+      "question": "What share of Hungary's doctoral graduates of 2000–2024 work abroad, from public ORCID records",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24881153"
+        }
+      ]
+    },
+    {
+      "folder": "space/ancient-star-catalogues-vs-gaia",
+      "question": "Whether any bright star was seen brighter in the old naked-eye catalogues than its modern magnitude predicts",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24881125"
+        }
+      ]
+    },
+    {
+      "folder": "space/kepler-false-positive-sources",
+      "question": "Which nearby star causes each Kepler false positive flagged for a displaced dip",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.5281/zenodo.24881174"
+        }
+      ]
+    },
+    {
+      "folder": "earth/moving-heritage-monuments",
+      "question": "Which listed buildings in Hungary, the Netherlands and England sink faster than the ground around them, from Sentinel-1 radar",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-07",
+          "url": "https://doi.org/10.5281/zenodo.24948768"
+        }
+      ]
+    },
+    {
+      "folder": "earth/offshore-wind-coastal-rain",
       "question": "Whether offshore wind farms change rainfall on the coast beside them",
       "outputs": [
         {
@@ -197,34 +201,7 @@
       ]
     },
     {
-      "folder": "dualist-hungary-electoral-violence",
-      "field": "📜 History",
-      "question": "Where electoral violence was reported at Hungary's 1896 and 1905 elections, district by district, and what it tracked",
-      "outputs": [
-        {
-          "kind": "code",
-          "version": "1.0.0",
-          "date": "2026-12-09",
-          "url": "https://doi.org/10.5281/zenodo.25020417"
-        }
-      ]
-    },
-    {
-      "folder": "freshwater-radiocarbon-offsets",
-      "field": "📜 History",
-      "question": "Whether bone nitrogen isotopes can flag medieval European radiocarbon dates skewed old by a fish diet",
-      "outputs": [
-        {
-          "kind": "code",
-          "version": "1.0.0",
-          "date": "2026-12-09",
-          "url": "https://doi.org/10.5281/zenodo.25020426"
-        }
-      ]
-    },
-    {
-      "folder": "generational-amnesia-weather",
-      "field": "📜 History",
+      "folder": "earth/generational-amnesia-weather",
       "question": "Whether quiet spells of weather made Central Europe's hot summers look hotter in the record, 1500–1854",
       "outputs": [
         {
@@ -236,21 +213,31 @@
       ]
     },
     {
-      "folder": "sunquakes-per-flare",
-      "field": "🔭 Space",
-      "question": "Whether automated detectors can find the sunquakes some solar flares launch",
+      "folder": "history/dualist-hungary-electoral-violence",
+      "question": "Where electoral violence was reported at Hungary's 1896 and 1905 elections, district by district, and what it tracked",
       "outputs": [
         {
           "kind": "code",
           "version": "1.0.0",
           "date": "2026-12-09",
-          "url": "https://doi.org/10.5281/zenodo.25020454"
+          "url": "https://doi.org/10.5281/zenodo.25020417"
         }
       ]
     },
     {
-      "folder": "tunguska-krakatoa",
-      "field": "📜 History",
+      "folder": "history/freshwater-radiocarbon-offsets",
+      "question": "Whether bone nitrogen isotopes can flag medieval European radiocarbon dates skewed old by a fish diet",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-09",
+          "url": "https://doi.org/10.5281/zenodo.25020426"
+        }
+      ]
+    },
+    {
+      "folder": "history/tunguska-krakatoa",
       "question": "How many Hungarian sightings of Krakatoa's red skies of 1883–84 the press records",
       "outputs": [
         {
@@ -262,8 +249,19 @@
       ]
     },
     {
-      "folder": "cholera-1873-spread-hungary",
-      "field": "📜 History",
+      "folder": "space/sunquakes-per-flare",
+      "question": "Whether automated detectors can find the sunquakes some solar flares launch",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-09",
+          "url": "https://doi.org/10.5281/zenodo.25020454"
+        }
+      ]
+    },
+    {
+      "folder": "history/cholera-1873-spread-hungary",
       "question": "How cholera reached Hungary's towns in 1872–73, dated from the press and the county gazettes",
       "outputs": [
         {
@@ -275,8 +273,7 @@
       ]
     },
     {
-      "folder": "lhc-open-data-new-physics",
-      "field": "⚛️ Physics",
+      "folder": "space/lhc-open-data-new-physics",
       "question": "Whether CMS open data hide a displaced muon-pair resonance that a model-agnostic machine-learning search can find",
       "outputs": [
         {
