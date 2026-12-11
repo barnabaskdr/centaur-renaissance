@@ -51,6 +51,8 @@ The deposit's `logs/` and `check-2026-11-30/` hold every run's output; put them 
 
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
+
+The Zenodo deposit of this release is to follow.
 <!-- /records -->
 
 ## Citation

@@ -1,6 +1,18 @@
 {
   "projects": [
     {
+      "folder": "cholera-1873-spread-hungary",
+      "field": "📜 History",
+      "question": "How cholera reached Hungary's towns in 1872–73, dated from the press and the county gazettes",
+      "outputs": []
+    },
+    {
+      "folder": "cicada-liber-primus",
+      "field": "🔐 Ciphers",
+      "question": "Which ciphers and keys the unsolved pages of Cicada 3301's Liber Primus rule out",
+      "outputs": []
+    },
+    {
       "folder": "hungary-fireballs-meteorite-falls",
       "field": "📜 History",
       "question": "Which fireballs the Hungarian press reported, 1870–1939, and whether witnesses' bearings place their end points",
@@ -10,6 +22,12 @@
       "folder": "hungary-gm-crops-net-benefit",
       "field": "🏛️ Society",
       "question": "What GM-free premium Hungarian maize growers would need for the ban on Bt maize to pay",
+      "outputs": []
+    },
+    {
+      "folder": "lhc-open-data-new-physics",
+      "field": "⚛️ Physics",
+      "question": "Whether CMS open data hide a displaced muon-pair resonance that a model-agnostic machine-learning search can find",
       "outputs": []
     },
     {

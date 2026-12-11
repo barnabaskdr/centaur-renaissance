@@ -45,6 +45,8 @@ Place each input under `dl/raw/` at the path its `data/manifest.yaml` entry give
 
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
+
+The Zenodo deposit of this release is to follow.
 <!-- /records -->
 
 ## Citation

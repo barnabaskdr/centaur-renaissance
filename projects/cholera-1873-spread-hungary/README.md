@@ -55,6 +55,8 @@ Each script's docstring gives its arguments. The onset table and the logs behind
 
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
+
+The Zenodo deposit of this release is to follow.
 <!-- /records -->
 
 ## Citation
