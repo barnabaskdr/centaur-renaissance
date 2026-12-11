@@ -49,6 +49,12 @@ The counts and Fig. 1 need only the shipped data files. `fetch` downloads the th
 
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
+
+| Output | Version | Public since | Link |
+|---|---|---|---|
+| Code release | 1.0.0 | 2026-12-09 | [10.5281/zenodo.24279398](https://doi.org/10.5281/zenodo.24279398) |
+
+The latest code release is 1.0.0, [10.5281/zenodo.24279398](https://doi.org/10.5281/zenodo.24279398). A release is frozen and is what the paper and post cite; this folder carries later work on the same question, so a number here may differ from it until the next release.
 <!-- /records -->
 
 ## Citation

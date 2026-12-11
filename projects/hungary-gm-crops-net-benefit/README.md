@@ -50,6 +50,8 @@ These four read only `data/inputs.yaml`; `grower_premium` takes optional EUR/t q
 
 <!-- records: generated from records.json by .github/scripts/records.py -->
 ## Record
+
+The Zenodo deposit of this release is to follow.
 <!-- /records -->
 
 ## Citation

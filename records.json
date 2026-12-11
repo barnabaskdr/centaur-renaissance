@@ -7,6 +7,12 @@
       "outputs": []
     },
     {
+      "folder": "hungary-gm-crops-net-benefit",
+      "field": "🏛️ Society",
+      "question": "What GM-free premium Hungarian maize growers would need for the ban on Bt maize to pay",
+      "outputs": []
+    },
+    {
       "folder": "token-tax",
       "field": "🤖 AI",
       "question": "What the same content costs in tokens in each of the 24 EU official languages, at input and output",
@@ -233,6 +239,19 @@
           "version": "1.0.0",
           "date": "2026-12-09",
           "url": "https://doi.org/10.5281/zenodo.25020454"
+        }
+      ]
+    },
+    {
+      "folder": "tunguska-krakatoa",
+      "field": "📜 History",
+      "question": "How many Hungarian sightings of Krakatoa's red skies of 1883–84 the press records",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-09",
+          "url": "https://doi.org/10.5281/zenodo.24279398"
         }
       ]
     }
