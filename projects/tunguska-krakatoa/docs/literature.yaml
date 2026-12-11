@@ -1,0 +1,115 @@
+# Works a probe or bet relies on: probe, id (arXiv or DOI), retrieved, depth, the claim relied on, role.
+# The pre-1900 Hungarian and Royal Society sources have no DOI; note.md cites them by journal, year and page.
+- probe: tunguska-krakatoa
+  id: 10.5194/acp-24-2415-2024
+  retrieved: 2026-11-16
+  depth: full
+  # Checked in the article's introduction: it introduces Russell with "For example", not as a first report.
+  claim: Quotes the Royal Society volume's green twilights, Russell's 9 and 25 November 1883 sightings among them, and asserts no continental onset date
+  role: limit
+- probe: tunguska-krakatoa
+  id: 10.3931/e-rara-16337
+  retrieved: 2026-11-16
+  depth: full
+  # Full OCR text, ETH-Bibliothek scan; its index page numbers are mangled, so page references are not checkable in it.
+  claim: Credits the Nedanocz 22 November 1883 morning glow to the Vienna Zeitschrift für Meteorologie (XIX 28) and the Gothard spectrum to the same journal, and places no other dated Hungarian night
+  role: limit
+- probe: tunguska-krakatoa
+  id: 10.1080/07055900.2011.639736
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Hamilton reviews Bishop's and Russell's 1883–84 work on the glows and their spread, the modern account of the Royal Society report's chronology.
+  role: precedent
+- probe: tunguska-krakatoa
+  id: 10.5194/acp-7-4027-2007
+  retrieved: 2026-11-29
+  depth: abstract
+  claim: Zerefos et al. estimate post-Krakatau aerosol optical depth from red-to-green ratios of painted sunsets, a non-instrumental record of the same glows.
+  role: precedent
+- probe: tunguska-krakatoa
+  id: 10.3931/e-rara-56381
+  retrieved: 2026-11-29
+  depth: full
+  # p. 96 no. 702 (Sept 1884), "Kalocza (Ungarn) A-R. 20. 21. 27. 28. 29."
+  # p. 97 no. 713 (Oct 1884), "A-R. 12. 20. 21. 26. 28."
+  claim: Lists the Nedanócz morning of 22 November 1883 (no. 332) and no earlier Hungarian date, and Kalocsa afterglows on ten evenings of September and October 1884
+  role: limit
+- probe: tunguska-krakatoa
+  id: 10.1093/mnras/44.5.250a
+  retrieved: 2026-11-29
+  depth: full
+  # Read in the Internet Archive scan of MNRAS 44(5), issue of 1884-03-14.
+  claim: Konkoly at O-Gyalla took a spectrum of the red-coloured sunset sky on 9 January 1884 at 5h 20m
+  role: limit
+- probe: tunguska-krakatoa
+  id: https://real-eod.mtak.hu/1614/
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Gothard's 1884 Herény report (pp. 16-18, 36-39): glow appeared second half of November 1883; he first saw it early December, fine on 5 Dec, waited in vain on 6 Dec, later evenings sometimes grand, peak first days of January 1884; scarce March-April and summer; returned September 1884; pupil's log 15 Sep-15 Dec 1884: 90 days, 43 clouded, full displays on 8 evenings (15, 29, 30 Sep; 14 Oct; 5, 12 Nov; 9, 10 Dec)."
+  role: limit
+- probe: tunguska-krakatoa
+  id: https://real-eod.mtak.hu/1587/
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Gothard's 1883 Herény report, p. 25: the morning and evening glow continuously observable since November."
+  role: precedent
+- probe: tunguska-krakatoa
+  id: https://archive.org/details/krakatau1883thev0000unse
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Simkin and Fiske (1983), standard modern compilation of the eruption and its effects (record only)."
+  role: precedent
+- probe: tunguska-krakatoa
+  id: 10.17704/eshi.21.2.01511m19081816u4
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Historical review of atmospheric phenomena after Krakatoa and their literature."
+  role: precedent
+- probe: tunguska-krakatoa
+  id: 10.1098/rsnr.2000.0110
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Kiessling explained the twilights by diffraction through particles carried round the globe."
+  role: precedent
+- probe: tunguska-krakatoa
+  id: 10.5194/cp-10-1707-2014
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Two dated 1808 documentary observations of a volcanic aerosol veil."
+  role: method
+- probe: tunguska-krakatoa
+  id: 10.5194/cp-17-2607-2021
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Compiled dated reports of blue, purple and green suns in August 1831 to reconstruct an aerosol plume's transport."
+  role: method
+- probe: tunguska-krakatoa
+  id: 10.5281/zenodo.24279398
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: The observation file, the frozen reading and counting rules with a list of the calls decided later, the search strings with their hit counts, the transcribed Budapest 07:00 cloud r"
+  role: data
+- probe: tunguska-krakatoa
+  id: 10.1007/BF03325570
+  retrieved: 2026-12-01
+  depth: full
+  claim: "Schröder 1999: 1908 bright-night southern limit 45°N in Europe, 42°N in Central Asia (after Fesenkov 1963); no map or station table; sources Meteorol. Z. 25 (1908) and 27 (1910); no aurora, noctilucent clouds likely"
+  role: precedent
+- probe: tunguska-krakatoa
+  id: 10.1016/S0032-0633(97)00145-1
+  retrieved: 2026-12-02
+  depth: full
+  claim: "Vasilyev 1998 pp. 133-134: 1908 anomalies began 23-29 June (8 points on 29 June), peaked at 140+ points on 30 June-1 July, bounded by the Yenisei, the line Tashkent-Stavropol-Sevastopol-Bordeaux and the Atlantic; brightest in Germany; Fig. 7 maps the points unlabelled, with no station list (it defers to Krinov 1948, Fesenkov 1961-64, Vasilyev et al. 1965, Zotkin 1961-69, Romeiko 1982-91)"
+  role: precedent
+- probe: tunguska-krakatoa
+  id: 10.5194/egusphere-2026-5941
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Shapiro and Foelsche 2026 preprint: post-Krakatau Eurasian temperature and pressure from the Annalen des Physikalischen Centralobservatoriums; no twilight-glow chronology and no Hungarian optical record, so no scoop"
+  role: competitor
+- probe: tunguska-krakatoa
+  id: 10.19195/0301-7966.58.1
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Dobosiewicz 2020: reads the Royal Society report's twilight-glow descriptions and Victorian poems as cultural response; no dated Central European chronology"
+  role: precedent

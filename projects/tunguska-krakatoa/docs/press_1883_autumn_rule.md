@@ -1,0 +1,7 @@
+# Reading rule for the 1883 autumn window (frozen 2026-12-10, before any query over the window was run)
+
+- Source: Arcanum Újságok under the subscription, Hungarian-language issues dated 1883-09-15 to 1883-10-31, a window no earlier read touched. Queries: Q1, Q2 and Q3 exactly as worded in `press_1883_rule.md`, each limited to this date range.
+- Every hit page of all three queries is saved in full from Arcanum's page-save dialog before the subscription lapses on 2026-12-13, into `results/fetched_hand/arcanum/`, together with the hit lists' counts; reading may follow from the saved pages after the lapse. A snippet that is plainly verse, fiction, a fire or an unrelated red light may be dismissed, as in the Q3 rule, and the dismissal is logged.
+- A placed night is defined exactly as in the 1883 window rule, the day-word dating and the "nálunk" clause included. Each record goes to `data/sightings.yaml` with paper, issue date, page, night, place, time, direction and colours.
+- Line: the window passes if it yields at least one placed night inside the Kingdom of Hungary dated before 1883-11-21 that reports a twilight glow (not an aurora, fire or halo). A pass makes the Vistuk letter of 1 November part of a regional onset; a hit never re-scores the November-December count of placed nights.
+- Prediction: no placed glow night, since the issues of 1 to 20 November already returned none earlier than 21 November.

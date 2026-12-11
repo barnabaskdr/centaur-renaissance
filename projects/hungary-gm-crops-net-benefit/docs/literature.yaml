@@ -1,0 +1,282 @@
+- probe: hungary-gm-crops-net-benefit
+  id: 10.17221/53/2012-pps
+  retrieved: 2026-11-18
+  depth: abstract
+  claim: Czech field trials 2002-2008 on three sites; MON 810 removed all corn-borer tunnels and raised yield 15% over untreated control, Trichogramma 10%
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: 10.19041/apstract/2011/3-4/15
+  retrieved: 2026-11-18
+  depth: abstract
+  claim: Farm model of MON88017 (rootworm-resistant, glyphosate-tolerant) in Hungary; income surplus significant only with US-like yield gains
+  role: competitor
+- probe: hungary-gm-crops-net-benefit
+  id: 10.5424/sjar/2012104-448-11
+  retrieved: 2026-11-18
+  depth: full
+  claim: Ebro Valley 2009 survey; Bt partial gross margin EUR 95/ha above conventional, seed cost 218.44 vs 203.55 EUR/ha, yield 11.94 vs 10.60 t/ha; a EUR 17/t non-GM premium cuts Bt's advantage to even odds
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: 10.1556/AAgr.50.2002.4.8
+  retrieved: 2026-11-18
+  depth: abstract
+  claim: Hungarian corn-borer losses 250-1000 kg/ha by infestation, year and yield level; protection justified on 40% of commercial maize area
+  role: method
+- probe: hungary-gm-crops-net-benefit
+  id: 10.1038/nbt0408-384
+  retrieved: 2026-12-01
+  depth: full
+  claim: "Table 1: Bt gross-margin gain significant only in Zaragoza, EUR 105.77-135.08/ha (yield +1.03 to +1.19 t/ha, spray saving 20.04, seed premium 39.66-48.17); Albacete 9.49 and Lleida 3.17 EUR/ha, spray saving only; same EUR 0.13/kg price for both, no non-GM premium"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: 10.24425/jppr.2019.126045
+  retrieved: 2026-11-18
+  depth: full
+  claim: Corn borer occurs in about 20% of Hungarian fields, citing Meissle et al. 2009 (5-30% losses typical without control)
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: 10.1080/21645698.2026.2684804
+  retrieved: 2026-11-18
+  depth: full
+  claim: Tables of gene-edited products approved or marketed worldwide and of European field trials, to 2026
+  role: data
+- probe: hungary-gm-crops-net-benefit
+  id: 10.1016/j.nbt.2011.01.005
+  retrieved: 2026-12-01
+  depth: full
+  claim: "Table 4: Hungary forgoes EUR 6.2-12.4M a year (1.28 Mha x EUR 97/ha borrowed average x 5-10% affected in 2007); EU-12 total EUR 157-334M; Romania's upper bound misprinted (21.5 by formula); Monsanto part-funded"
+  role: competitor
+- probe: hungary-gm-crops-net-benefit
+  id: 10.1111/j.1439-0418.2009.01491.x
+  retrieved: 2026-11-18
+  depth: full
+  claim: Meissle et al. 2010 survey of maize pests in 11 European regions incl. Békés and Tolna; read as the open post-print, no per-country corn-borer losses
+  role: data
+- probe: hungary-gm-crops-net-benefit
+  id: 10.3354/cr00905
+  retrieved: 2026-11-18
+  depth: full
+  claim: Second-generation corn borer projected on 58.1% of Czech and Austrian arable land by 2050 under HadCM3-high, 0% at baseline
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: 10.1017/S0021859610001140
+  retrieved: 2026-12-01
+  depth: full
+  claim: "Table 2, whole domain only: two-generation corn-borer share of arable land 0.251 (1961-90) to 0.448/0.464/0.860 by 2050 (ECHAM/NCAR-PCM/HadCM high); the 61% is percentage points; text puts a third generation over a major part of Hungary under NCAR-PCM-high"
+  role: data
+- probe: hungary-gm-crops-net-benefit
+  id: 10.1017/S0021859612000433
+  retrieved: 2026-12-01
+  depth: full
+  claim: "Corrigendum to Kocmánková 2011: two Table 1 diapause parameters were transposed; Table 2 and the conclusions stand"
+  role: data
+- probe: hungary-gm-crops-net-benefit
+  id: 10.1080/21645698.2019.1614393
+  retrieved: 2026-12-05
+  depth: abstract
+  claim: "Bt maize in Spain and Portugal 1998-2018: +11.5% average yield, 285.4M EUR farm income gain over 1.65 Mha"
+  role: background
+- probe: hungary-gm-crops-net-benefit
+  id: 10.3390/su3050743
+  retrieved: 2026-12-05
+  depth: abstract
+  claim: "Meta-analysis of farm-level GM crop studies: Bt maize yield and gross-margin gains set against higher seed costs"
+  role: background
+- probe: hungary-gm-crops-net-benefit
+  id: 10.22434/IFAMR2017.0065
+  retrieved: 2026-12-05
+  depth: abstract
+  claim: "Hungary's GM ban explained as a stakeholder game from 67 interviews; a broad coalition sustains it"
+  role: background
+- probe: hungary-gm-crops-net-benefit
+  id: 10.11118/actaun202068010025
+  retrieved: 2026-12-05
+  depth: abstract
+  claim: "Czech farmers' Bt maize experience: promised benefits only partly realised"
+  role: background
+- probe: hungary-gm-crops-net-benefit
+  id: 10.22004/ag.econ.253903
+  retrieved: 2026-12-05
+  depth: abstract
+  claim: "Prospects of GM-free soy-based feeding in Hungary; GM-free soy carries a price premium"
+  role: background
+- probe: hungary-gm-crops-net-benefit
+  id: https://journal.uni-mate.hu/index.php/aak/article/download/1940/2464/2020
+  retrieved: 2026-12-05
+  depth: full
+  claim: "Light-trap catches place the corn borer's second generation on the Great Plain (Keszthelyi 2010)"
+  role: method
+- probe: hungary-gm-crops-net-benefit
+  id: https://www.donausoja.org/wp-content/uploads/2024/06/Market_Report_03_May_2024.pdf
+  retrieved: 2026-12-05
+  depth: full
+  claim: "Non-GM maize trades with no premium over GM maize in most EU regions (Donau Soja market report, May 2024); EU-wide, not grower-level Hungarian, so a near-miss under amendment 2026-12-05c"
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: https://www.agroinform.hu/szantofold/szepen-terem-a-kukorica-a-fold-masik-oldalan-88745-001
+  retrieved: 2026-12-05
+  depth: full
+  claim: "A Hungarian agronomist says the world market pays no separate price for GM-free maize (Agroinform, 24 December 2025)"
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: 10.17221/482/2024-AGRICECON
+  retrieved: 2026-12-08
+  depth: full
+  claim: "Background, not a survey result: for Spain's meat industry a direct benefit of Bt maize was higher grain quality from lower mycotoxin levels (Clop-Gallart et al. 2026, introduction)"
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: 10.1111/j.1477-9552.2008.00157.x
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Demont et al. 2008, J Agric Econ: ex ante value of GM crops in Hungary and the Czech Republic under imperfect information; says Hungary's de facto ban had no cost-benefit assessment"
+  role: competitor
+- probe: hungary-gm-crops-net-benefit
+  id: 10.1111/j.1746-692x.2007.00075.x
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Demont et al. 2007, EuroChoices: reviews the impact literature and the potential value of GM crops for European member states, Hungary included"
+  role: competitor
+- probe: hungary-gm-crops-net-benefit
+  id: 10.3390/insects2010001
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: "Darvas et al. 2011, Insects: in 2009's high ear infestation at Julianna-major, most ear damage on MON 810 came from Helicoverpa armigera; MON 810 controlled O. nubilalis in the stem, less in the ears"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: https://real-phd.mtak.hu/1310/2/Takacs_Eszter_tezis.pdf
+  retrieved: 2026-12-08
+  depth: full
+  claim: "Takács 2015 thesis summary, citing Darvas et al. 2007: in Hungary the corn borer reaches yield-damaging density once or twice a decade; MON 810's 0-5% yield gain over isogenic lines depends on borer damage"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: https://curia.europa.eu/site/upload/docs/application/pdf/2026-02/cp260009en.pdf
+  retrieved: 2026-12-08
+  depth: full
+  claim: "CJEU press release 9/26, Joined Cases C-364/24 and C-393/24 Fidenato, 5 Feb 2026: the Directive 2001/18 Art 26c scope-adjustment procedure is lawful and Italy's MON 810 ban stands"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: https://web.archive.org/web/2014/http://2010-2014.kormany.hu/download/1/bd/20000/GenetE.pdf
+  retrieved: 2026-12-10
+  depth: full
+  claim: "Füsti Molnár 2007, in Darvas & Székács (eds.) 2011, pp. 126-128: OMMI state trials of MON 810 hybrids MEB 470 BT and X0987ZT yielded 100.2% and 105.0% of parent control averaged over 2001-03 under strong borer and earworm pressure; 2004 gains of 5.3% and 7.6% over the control; no per-year control yields printed"
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: https://publications.jrc.ec.europa.eu/repository/handle/JRC40119
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Gómez-Barbero & Rodríguez-Cerezo 2008 (JRC), 402 Spanish farmers: Bt growers earned about EUR 81/ha more, read as the ceiling on coexistence costs growers would accept"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: https://agris.fao.org/search/en/records/64724c18e17b74d2224fafe5
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Wolf & Albisser Vögeli 2009, Agrarforschung 16(1): Bt raises Swiss maize yield up to 15% only under severe infestation, at about a third more seed cost"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: https://doi.org/10.1093/jee/83.4.1595
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Bode & Calvin 1990: yield loss per corn-borer larva by growth stage and economic injury levels, Pennsylvania field corn 1986-87"
+  role: method
+- probe: hungary-gm-crops-net-benefit
+  id: https://doi.org/10.1111/j.1574-0862.2010.00439.x
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Consmüller, Beckmann & Petrick 2010: regional MON 810 adoption in Germany is not explained by target-pest occurrence alone under the coexistence regime"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: isbn:978-80-7084-893-7
+  retrieved: 2026-12-10
+  depth: full
+  claim: "Křístková 2010 (Czech Ministry of Agriculture): 2007 survey seed cost 4,431 CZK/ha Bt maize vs 3,422 conventional-hybrid average (Table 7.1); ROSTĚNICE grower table DKC 4442YG 4,900 vs DKC 3511 3,760 CZK/ha; neither a matched comparator under amendment 2026-12-10d"
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: https://doi.org/10.11118/actaun202068010025
+  retrieved: 2026-12-10
+  depth: full
+  claim: "Chvátalová 2020: Bt seed costs about 30% more in Czechia, citing others with no figure of its own"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: https://hrcak.srce.hr/file/24327
+  retrieved: 2026-12-10
+  depth: full
+  claim: "Keszthelyi & Takács 2002, J. Central European Agriculture 3(3):169-178: 2001 Somogyszil survey, cob weight 21-24% lower on damaged plants; cites Dolinka 1961 (2.6-7.7% yield loss by hybrid group), Manninger 1960 (20% at 68% infestation), Hertelendy & Szabó 1976 (11% of potential yield, 740 kg/ha, at 69% stalk infestation)"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: https://konyvtar.uni-pannon.hu/doktori/2004/Keszthelyi_Sandor_dissertation.pdf
+  retrieved: 2026-12-10
+  depth: full
+  claim: "Keszthelyi 2004 PhD dissertation: same survey extended; per-hectare cob mass loss 639-946 kg/ha valued as forage, not grain yield"
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: https://doi.org/10.1556/AAgr.50.2002.4.8
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Szőke et al. 2002 review: losses of 250-1,000 kg/ha by infestation, year and yield level; no yield basis in the abstract"
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: http://real.mtak.hu/3083/1/1006482.pdf
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Keszthelyi et al. 2003, Gyakorlati Agrofórum 14(7), page 1 only: Hungarian loss 250-1,000 kg/ha, sometimes 2.6 t; no yield basis"
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: https://ag.fmc.com/hu/sites/default/files/documents/PR-FMC.pdf
+  retrieved: 2026-12-10
+  depth: full
+  claim: "FMC-Agro 2019 company talk: insecticide-protected maize saved 400-1,288 kg/ha over 4 years at 21 sites; no yield basis"
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: https://doi.org/10.1038/s41598-018-21284-2
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Pellegrino et al. 2018 Sci Rep meta-analysis of 21 years of field data: GE maize lower mycotoxins (-28.8%), fumonisins (-30.6%), trichothecenes (-36.5%); correction 10.1038/s41598-018-24840-y changes only the Fig 3 legend"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: https://doi.org/10.26327/RBL2018.138
+  retrieved: 2026-12-10
+  depth: full
+  claim: "Urechean & Bonea 2018 Rom Biotechnol Lett 23(4): MON 810 vs sweet corn at Simnic, Oltenia, 2012-13, borer attack and Fusarium; not an isogenic yield trial; cites Popov & Rosca losses 17.7% West Plain, 11.7% Baragan, 1.3% Dobrogea"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: https://gain.fas.usda.gov/Recent%20GAIN%20Publications/Agricultural%20Biotechnology%20Annual_Budapest_Hungary_1-8-2015.pdf
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "USDA GAIN 2015 Hungary biotech annual: neighbour-consent and isolation rules amount to a de facto cultivation ban; no net-benefit estimate"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: https://www.mze.gov.cz/public/portal/mze/-a59204---9liQkDlI/organizace-a-pestovani-gm-plodin-v-ceske-republice
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Czech MZe GM cultivation page: yearly Bt maize area and grower table (2005 150 ha/51 growers; 2006 1,290 ha/82 growers; later rows not read)"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: doi:10.1007/s42976-022-00258-1
+  retrieved: 2026-12-11
+  depth: full
+  claim: "Mesterházy et al. 2022: 17,011 SGS maize samples, Hungary 2012-2017; yearly mean (0.30-2.01 mg/kg) and maximum (1.71-11.89 mg/kg) total fumonisin, FB1 72.63%, FB2 20.34%, FB3 7.03%; no share over 4,000 µg/kg, no median"
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: doi:10.2307/1349890
+  retrieved: 2026-12-11
+  depth: abstract
+  claim: "Hyde et al. 1999: Bt corn's value exceeds Indiana seed premiums for farmers with above-average yields or a 40% or greater probability of corn-borer infestation; a probability break-even against the seed premium, US not EU"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: doi:10.19080/mabb.2018.03.555610
+  retrieved: 2026-12-11
+  depth: full
+  claim: "Nowinszky 2018: Hungarian Light-trap Network catches of the corn borer, 1959-2006, 131 traps, 321,795 moths; no yearly table, and catches are not damaging density"
+  role: limit
+- probe: hungary-gm-crops-net-benefit
+  id: doi:10.1111/j.1744-7348.2004.tb00376.x
+  retrieved: 2026-12-11
+  depth: abstract
+  claim: "Demont and Tollens 2004: bio-economic model of Bt maize (Compa CB) in Spain 1998-2003, 15.5 million EUR welfare gain; not cited, proportion"
+  role: precedent
+- probe: hungary-gm-crops-net-benefit
+  id: https://www.mze.gov.cz/public/portal/mze/-a59204---9liQkDlI/organizace-a-pestovani-gm-plodin-v-ceske-republice
+  retrieved: 2026-12-11
+  depth: full
+  claim: "The URL serves Trnková et al. 2019, Organizace a kontrola pěstování GM plodin v ČR, 4th edn, MZe, ISBN 978-80-7434-535-7 (title page read); its yearly area and grower table gives the 49.7 ha per grower pooled 2005-2016"
+  role: precedent

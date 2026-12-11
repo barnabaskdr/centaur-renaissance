@@ -1,0 +1,21 @@
+# Budapest morning sky, 20 Nov to 10 Dec 1883, read 2026-11-29 from the Pester Lloyd page images in ANNO.
+# table: the Budapest row's Bewölkung in the Central Institute's 07:00 report; line: page one's market-report Witterung.
+- {day: 1883-11-20, table: trüb, line: bewölkt}
+- {day: 1883-11-21, table: heiter, line: heiter}
+- {day: 1883-11-22, table: Nebel, line: heiter}
+- {day: 1883-11-23, table: "trüb (ditto mark, uncertain)", line: heiter}
+- {day: 1883-11-24, table: trüb, line: "bewölkt, Nebel"}
+- {day: 1883-11-25, table: null, line: "trüb, nebelig"}
+- {day: 1883-11-26, table: Nebel, line: Regen}
+- {day: 1883-11-27, table: Regen, line: trüb}
+- {day: 1883-11-28, table: trüb, line: bewölkt}
+- {day: 1883-11-29, table: meistens heiter, line: heiter}
+- {day: 1883-11-30, table: Nebel, line: "bewölkt, leichter Nebel"}
+- {day: 1883-12-01, table: Nebel, line: bewölkt}
+- {day: 1883-12-02, table: null, line: heiter}
+- {day: 1883-12-03, table: null, line: bewölkt}
+- {day: 1883-12-04, table: trüb, line: Regen}
+- {day: 1883-12-05, table: meistens heiter, line: "veränderlich, light snow in the morning"}
+- {day: 1883-12-06, table: meistens bewölkt, line: "heiter, kalt"}
+- {day: 1883-12-07, table: heiter, line: "heiter, kalt"}
+- {day: 1883-12-10, table: trüb, line: ziemlich heiter}

@@ -1,0 +1,5 @@
+# Reports found by the non-Magyar press census under docs/census_1884_rule.md, run 3 (results census_1884.log).
+# counted: true marks a new place-night pair; Turiec is a county, kept with flag: county as the report's only place.
+- {paper: Obzor, issue: 1883-12-20, page: 277, pid: "uuid:690ddaf8-0235-4858-ac76-ab402d039587", night: 1883-12-10, place: Turiec, flag: county, time: "dawn, 06:00–07:00", direction: null, colours: null, counted: true}
+- {paper: Obzor, issue: 1883-12-20, page: 277, pid: "uuid:690ddaf8-0235-4858-ac76-ab402d039587", night: 1883-12-10, place: Bytčica, time: "dawn, 06:00–07:00", direction: null, colours: null, counted: true}
+- {paper: Obzor, issue: 1883-12-20, page: 277, pid: "uuid:690ddaf8-0235-4858-ac76-ab402d039587", night: null, place: Turiec, flag: county, time: "two evenings before 6 December", direction: null, colours: "\"hrozné zore\"", counted: false}

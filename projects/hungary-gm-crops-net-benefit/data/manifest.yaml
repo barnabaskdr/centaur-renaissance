@@ -1,0 +1,133 @@
+- name: Commission Implementing Decision (EU) 2016/321, MON 810 cultivation scope (English XHTML)
+  url: http://publications.europa.eu/resource/celex/32016D0321
+  fetched: 2026-11-18
+  size_kb: 25
+  sha256: 420d90d055e4b91a3ef6a12f471c35845549e0d3cea1b5ac9330be76b40a27ac
+  note: EUR-Lex itself answers scripts with a WAF challenge (HTTP 202, empty body); the publications cellar serves the same act
+- name: Regulation (EU) 2026/1388 on plants obtained by certain new genomic techniques (English XHTML)
+  url: http://publications.europa.eu/resource/celex/32026R1388
+  fetched: 2026-11-18
+  size_kb: 348
+  sha256: ec7d4ac1445eb4354d31545e8bf44780fa4328de0f1902f2d36e0fc7ecc090a4
+- name: Riesgo, Areal and Rodríguez-Cerezo 2012, Spanish Journal of Agricultural Research 10(4), full-text PDF
+  url: https://sjar.revistas.csic.es/index.php/sjar/article/download/2119/1738
+  fetched: 2026-11-18
+  size_kb: 1841
+  sha256: f078c323729f707974604cd7526b60e62d434a92b6efbc60a505be0ebb5849e2
+- name: Eurostat apri_ap_crpouta, maize selling price, HU and ES, EUR per 100 kg, 2015-2024
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apri_ap_crpouta?format=JSON&geo=HU&geo=ES&currency=EUR&prod_veg=01500000&lang=EN&sinceTimePeriod=2015
+  fetched: 2026-11-18
+  sha256: 28b3488edcde35b914a8a07d4885a3ba046e125f14aff1548890d9fbf0ef7e2b
+- name: ProTerra/Donau Soja Non-GMO Market Report Q1 2025
+  url: https://www.proterrafoundation.org/wp-content/uploads/2025/04/Non-GMO-Market-Report-Q1-2025-1.pdf
+  fetched: 2026-11-18
+  size_kb: 10316
+  sha256: 8f9c6bd938252971acd82ae193784d15aafc060fd88b88aa0499513bb756ef5a
+- name: KSH STADAT 19.1.1.12 and 19.1.1.18, maize harvested area and average yield (updated 2026-09-30)
+  url: https://www.ksh.hu/stadat_files/mez/en/mez0018.html
+  fetched: 2026-11-18
+  note: values copied into data/inputs.yaml; read through a fetch agent, no file kept
+- name: Keszthelyi and Takács 2002, Journal of Central European Agriculture 3(3); Keszthelyi and Holló 2019, J. Plant Protection Research 59(1) (10.24425/jppr.2019.126045)
+  url: https://hrcak.srce.hr/file/24327 and https://journals.pan.pl//Content/109975/PDF/Sandor.pdf
+  fetched: 2026-11-18
+  note: read for background loss figures; not inputs
+- name: Szeőke Kálmán, A kukoricamoly Magyarországon (Magyar Kukorica Klub, 2019)
+  url: https://magyarkukoricaklub.hu/data/file/2019/07/25/a-kukoricamoly-es-kartetele.pdf
+  fetched: 2026-11-18
+  size_kb: 199
+  sha256: 16e0941b4d0a25114162eed41c98b8722053e4f92562b8f66c770f22e9babe02
+- name: FMC-Agro Hungary news page on 2021 corn-borer trial series
+  url: https://ag.fmc.com/hu/hu/hir/okos-megoldas-kartetel-toxinmentes-kukorica
+  fetched: 2026-11-18
+  note: manufacturer page; one figure used, 0.6 t/ha saved over 20 sites
+- name: Eurostat Comext DS-045409, Hungary exports of CN 10059000 by partner, annual 2020-2026, value and quantity
+  url: https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&reporter=HU&product=10059000&flow=2&freq=A&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&sinceTimePeriod=2020
+  version: dataset updated 2026-11-13
+  fetched: 2026-11-18
+  sha256: 189065982d291eed8059f3f3cb035fdc75203b98c36e43615198171fe6419550
+  path: fetched/comext_hu_maize_exports.json
+- name: Council of the EU, voting result on the NGT regulation, 4168th meeting, 21 April 2026 (ST 8508/26)
+  url: https://data.consilium.europa.eu/doc/document/ST-8508-2026-INIT/en/pdf
+  fetched: 2026-11-18
+  sha256: d22fe6a1e9906e8a84a07c481722dd73bddcba9c6ef697415f5cf4597e4c54f1
+- name: Act XXVII of 1998 on gene technology, consolidated text in force from 2025-10-28 (Jogtár)
+  url: https://net.jogtar.hu/jogszabaly?docid=99800027.tv
+  fetched: 2026-12-05
+  sha256: f292e313095af43156b6b34f252fa54aed5d13df28d6028289cbad27adccbbb5
+  path: fetched/act/jogtar_1998_27.html
+  note: njt.hu reset the connection; Jogtár serves the same consolidated text
+- name: Regulation (EU) 2026/1388 English XHTML, publications cellar
+  url: http://publications.europa.eu/resource/celex/32026R1388
+  fetched: 2026-11-18
+  sha256: ec7d4ac1445eb4354d31545e8bf44780fa4328de0f1902f2d36e0fc7ecc090a4
+- name: Lukasiewicz and Smulders 2026, Market introduction of plant varieties and products with gene-edited traits, PMC BioC JSON
+  url: https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC13290077/unicode
+  fetched: 2026-11-18
+  licence: CC BY
+- name: Eurostat apro_cpsh1, HU 2024 crop areas (AR_THS_HA)
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?format=JSON&geo=HU&time=2024&crops=C1110&crops=C1500&crops=I1120&crops=I1110&crops=C1300&crops=I1130
+  version: dataset updated 2026-11-17
+  fetched: 2026-11-18
+  sha256: c6942dae663b3f544dc4314287d0867468b9432e635e3ab3ad7236a2328ca489
+- name: Eurostat apro_cpsh1 and apri_ap_crpouta, grain maize area, yield and price, 2020-2024, 17 excluded member states
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1 and .../apri_ap_crpouta (prod_veg 01500000)
+  fetched: 2026-11-18
+  path: fetched/eurostat_eu_maize_area_yield.json, eurostat_eu_maize_price.json
+  sha256: fcbaaa60a5fa787c641277ac7c0a22a41a271ad1d8e48b1f969e58dc0c4a99ad, f6e7e4f246245f9d89e5fe7c648ec52931d484d30d8b20256d9a085039cf9b15
+- name: Eurostat HU soft wheat and rape area, yield and price, 2020-2024
+  fetched: 2026-11-18
+  path: fetched/eurostat_hu_wheat_rape.json, eurostat_hu_wheat_rape_price.json
+  sha256: 646b5eb3e42374073840ad8d21316e24ef04853b19c0f8b3a493da4021c43e56, 206a4d250d6a39a6c48260b3fdf34d3e5fc3ff4c2f0ecd59993a3ee5176ff7a3
+- name: Kocmánková et al. 2010, Climate Research 44:95-105
+  url: https://int-res.com/articles/cr_oa/c044p095.pdf
+  fetched: 2026-11-18
+  sha256: a466a1bd4f2a2eccf56733e36a6baf43346463972b42023faa8c26c0496cac5b
+- name: Keszthelyi and Somfalvi-Tóth 2020, North-Western Journal of Zoology 16(2)
+  url: https://biozoojournals.ro/nwjz/content/v16n2/nwjz_e191104_Keszthelyi.pdf
+  fetched: 2026-11-18
+  sha256: d688c0a1a874b522415eed03a3838f1d91ecc9020c3fb965a163b9dcdad83a04
+- name: Keszthelyi 2010, Acta Agraria Kaposváriensis 14(1)
+  url: https://journal.uni-mate.hu/index.php/aak/article/download/1940/2464/2020
+  fetched: 2026-11-18
+  sha256: 7852a299b6cb88d50eb3dfe414fab94b8bdebef2de048b40dbc989b7ff9a1622
+- name: Komáromi Judit 2016, PhD dissertation (Szent István University)
+  url: https://real-phd.mtak.hu/1351/1/Komaromi_Judit_ertekezes_DOI.pdf
+  fetched: 2026-11-18
+  sha256: c245948a8e445d1defbcc18bb112f59a5db1bda5134344fd9b04380fa9f5a476
+- name: Horváth J. (ed.) 1995, A szántóföldi növények betegségei (Mezőgazda), scan
+  url: https://real.mtak.hu/229879/1/horvat_szanto.pdf
+  fetched: 2026-11-18
+  sha256: d34ee7c6ef7f7461406415fa39c54cfeb14c3d70258b627d9f4e00d33c5e5f67
+- name: Donau Soja Non-GM Multicrop Report, Edition 12, October 2026
+  url: https://www.donausoja.org/wp-content/uploads/2026/11/Multicrop_Report_12_Oct_2026.pdf
+  fetched: 2026-11-18
+  size_kb: 10349
+  sha256: 5aaf80242857196e9209169dabec78d68621991b064eb020ea3141044d02da30
+- name: Meissle et al. 2010 authors' post-print (Paper 2009-11-11.doc), University of Pisa repository, read in Chrome
+  url: https://arpi.unipi.it/handle/11568/710064
+  fetched: 2026-11-18
+  size_kb: 295
+  sha256: 4b8bc4602d7308e469d5683b40f25269492d0e7f24c6a55c9b50e73129341f51
+- name: Decree 86/2006 (XII. 23.) FVM on coexistence of GM, conventional and organic crops, consolidated text (Jogtár)
+  url: https://net.jogtar.hu/jogszabaly?docid=a0600086.fvm
+  fetched: 2026-12-05
+  path: fetched/act/jogtar_fvm_86_2006.html
+  sha256: 8ab7049767e0b86c6a509b2346ec18328c7b5c5382e8223545f9e574ec4dc3d4
+- name: Eurostat apro_cpshr, HU32 and HU33 grain maize area, production and yield, 2020 on
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpshr?format=JSON&geo=HU32&geo=HU33&crops=C1500&strucpro=AR_THS_HA&strucpro=HPRD_HUMD_EU_THS_T&strucpro=YLD_HUMD_EU_T_HA&sinceTimePeriod=2020
+  fetched: 2026-12-05
+  path: fetched/apro_cpshr_hu_maize.json
+  size_kb: 4
+  sha256: 347bf58b6a2e6ac7e2e7a1ff5555183fbaac6fd77c3b6da9a9cd33fbfabf2774
+- name: KSH STADAT 19.1.2.5 (mez0072), crop area and production by region, 2025 column; re-encoded from ISO-8859-2 to UTF-8
+  url: https://www.ksh.hu/stadat_files/mez/hu/mez0072.html
+  fetched: 2026-12-05
+  path: fetched/ksh_mez0072.html
+  size_kb: 171
+  sha256: 8159ee95d5ba404fe7994f3d528c38dcf6c80d6a33b35b73be2ef8b2083e1d33
+- name: Czech agriculture ministry, Organizace a kontrola pěstování GM plodin v ČR (table of GM maize area and growers by year, 2005-2019)
+  url: https://www.mze.gov.cz/public/portal/mze/-a59204---9liQkDlI/organizace-a-pestovani-gm-plodin-v-ceske-republice
+  fetched: 2026-12-10
+  path: fetched/mze_gm_plodiny_cr.pdf
+  size_kb: 2832
+  sha256: d482fa500925297c68172a4d0345c05196834b7a2d2da78e545e6edae1849690

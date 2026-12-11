@@ -1,0 +1,19 @@
+# Volumes fetched for the REAL-J journal pass; they live in refdata/<probe>/dl/ and are re-downloadable.
+- name: Természettudományi Közlöny XV (1883), whole year volume, Magyar Tudományos Akadémia REAL-J
+  url: https://real-j.mtak.hu/6578/1/TermtudKozl_1883.pdf
+  fetched: 2026-11-14
+  size_kb: 84115
+  sha256: aba45da495983ae3c6376f3bc4aee2e3b969aa53f9e1a9236748edd09bf90d6e
+  licence: public domain by age; the repository serves the volumes free, and only dates, places and short quotations are recorded
+- name: Természettudományi Közlöny XVI (1884), whole year volume, Magyar Tudományos Akadémia REAL-J
+  url: https://real-j.mtak.hu/6579/1/TermtudKozl_1884.pdf
+  fetched: 2026-11-14
+  size_kb: 74817
+  sha256: 08007292b7ae7f8a2ee6d7dc295e0a3d16b617a383b0704779e9553994b3ad50
+  licence: public domain by age
+- name: Természettudományi Közlöny XL (1908), whole year volume, Magyar Tudományos Akadémia REAL-J
+  url: https://real-j.mtak.hu/6603/1/TermtudKozl_1908.pdf
+  fetched: 2026-11-14
+  size_kb: 199100
+  sha256: 5ee05dc11b1724c095b0ac73125c0347daa09162206c660986d544e56c524036
+  licence: public domain by age
