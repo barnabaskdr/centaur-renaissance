@@ -1,0 +1,483 @@
+- name: cicada-solvers/iddqd master transcription, corrected fork of rtkd/iddqd (adds the three-dot symbol; rune stream identical to f2267b0 at all 15,933 runes); no licence file
+  url: https://github.com/cicada-solvers/iddqd
+  version: commit 0e3789a (2024-10-12)
+  fetched: 2026-10-29
+  files: 1
+  sha256: b0b2e13c3cd35512ee5955a2d9a56c22d7410e283d35dd9c90abbaa7b99279eb
+- name: SpiderPuck's CicadaSolvers voice and solving-session recaps (pastebin, 104 pastes, 2021-2023)
+  url: https://pastebin.com/u/SpiderPuck
+  fetched: 2026-10-29
+  files: 104
+- name: rtkd/iddqd Liber Primus master transcription (runes, word/clause/page/segment delimiters), keys and partial translation; no licence file
+  url: https://github.com/rtkd/iddqd
+  version: commit f2267b0c2f1e1d2662806b90b9c3a2953b3a7023 (2019-06-17)
+  fetched: 2026-10-28
+  files: 1
+  size_kb: 53
+  sha256: e21743ccd9a07f3845d52a329c61b9fa69e9ca6a44ee3ba0db8f28a0d7065004
+- name: scream314/cicada3301 liber_primus.md, per-page runes and keys; no licence file
+  url: https://github.com/scream314/cicada3301
+  version: commit 10733feb487bb8beb9966d534727ee5897aa54fc (2023-06-02)
+  fetched: 2026-10-28
+  files: 1
+  size_kb: 135
+  sha256: 0f7545d470f2056b45b5de2c8c116ecdea66969fdca6be57ccbd8e591e40ee92
+- name: yo-yo-yo-jbo/cicada_tools experiments.py, the documented attempts on LP2; no licence file
+  url: https://github.com/yo-yo-yo-jbo/cicada_tools
+  version: commit 717625c5c742a706149a4aedd4e5e7d4d92fdd71 (2024-10-16)
+  fetched: 2026-10-28
+  files: 1
+  sha256: a9551ceacf8ab2d318d1e8dc6d1fc582b7368154feea90fdf02c9020775a4513
+- name: r4nd0mD3v3l0p3r/LiberPrimusSolver tasks.examples.txt, logged attempts on the unsolved pages; GPL-3.0
+  url: https://github.com/r4nd0mD3v3l0p3r/LiberPrimusSolver
+  version: commit 2334d21ac16bfb1c9a12d0136b74c7cf03120f2f (2019-10-14)
+  fetched: 2026-10-28
+  files: 1
+  sha256: 256171b543abef774a5eab6ed7c1a406c56393849d2002b0a5606a6289834185
+- name: DEF CON 31 "Cracking Cicada 3301" caption transcript
+  url: https://media.defcon.org/DEF%20CON%2031/DEF%20CON%2031%20video%20and%20slides/DEF%20CON%2031%20video%20and%20slides%20captions/Cracking%20Cicada%203301%20-%20The%20Future%20of%20Collaborative%20Puzzle%20-%20Solving%20-%20Taiiwo%2C%20Artorias%2C%20Puck%2C%20and%20TheClockworkBird.txt
+  fetched: 2026-10-28
+  files: 1
+  size_kb: 31
+  sha256: 53d3c5405ac617303a77904010bcb2f5b5a2f77fb1d7497776094abd9b9e89b5
+- name: Project Gutenberg 1342, Pride and Prejudice, plain text (English rune-statistics reference)
+  url: https://www.gutenberg.org/cache/epub/1342/pg1342.txt
+  fetched: 2026-10-29
+  size_kb: 754
+  sha256: 3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75
+- name: Project Gutenberg 218, Caesar De Bello Gallico I-IV, Latin plain text (Latin rune-statistics reference)
+  url: https://www.gutenberg.org/cache/epub/218/pg218.txt
+  fetched: 2026-10-30
+  size_kb: 166
+  sha256: 84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c
+- name: Project Gutenberg 9701, Beowulf (Harrison and Sharp), Old English plain text with English glossary (Old English rune-statistics reference)
+  url: https://www.gutenberg.org/cache/epub/9701/pg9701.txt
+  fetched: 2026-10-30
+  size_kb: 937
+  sha256: b9118f556f5b2b4303c7b7837fbf8dc93b20ff7cae6f5e6c04ad09f0d120dcf6
+- name: cicada-solvers/iddqd full-resolution Liber Primus page JPEGs (the 2014 release; roadmap #004.1 transcription and #004.3 OutGuess search)
+  url: https://github.com/cicada-solvers/iddqd
+  version: commit 0e3789a (2024-10-12), liber-primus__images--full/
+  fetched: 2026-10-29
+  path: raw/iddqd/liber-primus__images--full/
+  files: 75
+  size_kb: 51188
+  sha256: b6d8a1afa1e2c3c0ff65d294310cfaded1635efd475c7c9e891660bf30d8ba3c  # of the sorted `shasum -a 256 *.jpg` lines
+- name: scream314/cicada3301 archived OutGuess payloads of the 2014 stages and the 2016 image 4gq25.jpg (#004.3 positive controls); no licence file
+  url: https://github.com/scream314/cicada3301
+  version: commit 10733feb487bb8beb9966d534727ee5897aa54fc (2023-06-02), assets/2014/**/*.outguess and assets/2016/4gq25.jpg
+  fetched: 2026-10-28
+  files: 17
+  sha256: d308d1e9e926891e194ee97a8b4b37a287fc830fa7ae898003d100ee1d65950b  # of the sorted 2014 .outguess shasum lines; 4gq25.jpg a8340ad0…
+- name: crorvick/outguess source, built locally for #004.3 (Homebrew's formula is disabled)
+  url: https://github.com/crorvick/outguess
+  version: commit 9901e486c506893f029fce654f21f59a76a4024d (2017-08-13)
+  fetched: 2026-10-29
+  path: work/tools/outguess/
+- name: Project Gutenberg 45315, Blake, The Marriage of Heaven and Hell (with A Song of Liberty), plain text (round #008)
+  url: https://www.gutenberg.org/cache/epub/45315/pg45315.txt
+  fetched: 2026-10-30
+  size_kb: 45
+  sha256: fc9a76619fcb76c58273d7fc9e034108b0d7fffed3780ad5b8226954a12b289a
+- name: Project Gutenberg 1934, Blake, Songs of Innocence and of Experience, plain text (round #008)
+  url: https://www.gutenberg.org/cache/epub/1934/pg1934.txt
+  fetched: 2026-10-30
+  size_kb: 51
+  sha256: a5b76d4de22f42e1bf40f08256a329728f4cb7ad18d6581709aa7a9683c5e455
+- name: Project Gutenberg 574, Poems of William Blake, plain text (round #008)
+  url: https://www.gutenberg.org/cache/epub/574/pg574.txt
+  fetched: 2026-10-30
+  size_kb: 59
+  sha256: 7e40d6eee71365362973c0083a3117bc11d49c1feaf5566163109d54bd573a24
+- name: Project Gutenberg 2944, Emerson, Essays First Series (Self-Reliance), plain text (round #008)
+  url: https://www.gutenberg.org/cache/epub/2944/pg2944.txt
+  fetched: 2026-10-30
+  size_kb: 429
+  sha256: 5d9d28c12da8bd9aaf3043e9a2d08fbd46116efd5a3736490a393599aef6d278
+- name: Project Gutenberg 5160, The Mabinogion (Guest), plain text (round #008)
+  url: https://www.gutenberg.org/cache/epub/5160/pg5160.txt
+  fetched: 2026-10-30
+  size_kb: 603
+  sha256: e177d7c2ff357bc5e3f506c7131d158d8b8f5e05883110bdf495f0d9d7f49886
+- name: Project Gutenberg 10, King James Bible, plain text; round #008 reads Matthew
+  url: https://www.gutenberg.org/cache/epub/10/pg10.txt
+  fetched: 2026-10-30
+  size_kb: 4351
+  sha256: 0204adaed1f25700aa854218cae63c7172228c41088f335e99167a071eed83c0
+- name: Project Gutenberg 38877, Yeats, Poems (includes Ephemera), plain text (round #008)
+  url: https://www.gutenberg.org/cache/epub/38877/pg38877.txt
+  fetched: 2026-10-30
+  size_kb: 240
+  sha256: 75cb8d163f71d953a01c36fcd5e68c88fe04f1c9ad7143aefa1842080cfe5259
+- name: Wikisource, Blake, The Book of Urizen, wikitext via the parse API (round #008; raw/keytexts/urizen.txt)
+  url: https://en.wikisource.org/wiki/The_Book_of_Urizen
+  fetched: 2026-10-30
+  size_kb: 19
+  sha256: d1e42042ba4994311684ef0f93fee5eb42ea468ac11fb4ae04b9a7f8ace4d2a5
+- name: Wikisource, Blake, Auguries of Innocence (Pickering Manuscript), rendered text via the parse API (round #008)
+  url: https://en.wikisource.org/wiki/The_Pickering_Manuscript/Auguries_of_Innocence
+  fetched: 2026-10-30
+  size_kb: 11
+  sha256: aae4557722f980cfb0ca91577a2410d13f05f6de2fb0faed00c141a36c58212e
+- name: Wayback 2014 copy of sacred-texts.com, Crowley, The Book of the Law (live site returns 403 to scripts)
+  url: https://web.archive.org/web/2014id_/https://www.sacred-texts.com/oto/engccxx.htm
+  fetched: 2026-10-30
+  size_kb: 35
+  sha256: 72edfefaa17ca0f73007f324068685af8e89443127e68d6caa58adfbcaa8e1ad
+- name: Wayback 2014 copy of sacred-texts.com, Senzaki and Reps, The Gateless Gate (Mumonkan)
+  url: https://web.archive.org/web/2014id_/https://www.sacred-texts.com/bud/zen/mumonkan.htm
+  fetched: 2026-10-30
+  size_kb: 453
+  sha256: 5dd25a46032e83da8ca908c3811d5198c164fac44dc106ac6791fbfd798d7f00
+- name: cicada-solvers/csrkd cipher_key.txt, Jung's Red Book draft (Liber Primus) as transcribed for a running-key decoder; no licence file
+  url: https://github.com/cicada-solvers/csrkd
+  fetched: 2026-10-30
+  size_kb: 434
+  sha256: 4ab51193d5ceaaaba0129d73dba1b4cf8fd520fdd33238733859ac1390c59dbc
+- name: Hofstadter, Gödel, Escher, Bach (20th-anniversary edition), EPUB from the author's own library (round #008 books; raw/keytexts/geb.epub, copyrighted, local only)
+  url: local copy supplied by the author, not re-downloadable
+  fetched: 2026-10-30
+  size_kb: 5270
+  sha256: 7cdccfb248816708ad54820d09f4d04d27bce8b6243712c68e88e25b31f6d38a
+- name: Plain text of the GEB EPUB, its OPF spine HTML stripped in order (raw/keytexts/geb.txt)
+  url: derived from raw/keytexts/geb.epub
+  fetched: 2026-10-30
+  size_kb: 1886
+  sha256: d8eac4aca0892bac55600c775b44400d743e6d27ff19bd0aeb4d5ae92f985464
+- name: Crowley, Liber Aleph vel CXI, PDF supplied by the author (round #008 books; raw/keytexts/liber_aleph.pdf, local only)
+  url: local copy supplied by the author, not re-downloadable
+  fetched: 2026-10-30
+  size_kb: 1305
+  sha256: 2e4a161b20f2e00c1e8e0d965519bfcefc631e667d670f2e6d587ff099e40e72
+- name: Plain text of the Liber Aleph PDF via pdftotext -enc UTF-8 (raw/keytexts/liber_aleph.txt)
+  url: derived from raw/keytexts/liber_aleph.pdf
+  fetched: 2026-10-30
+  size_kb: 260
+  sha256: 38be4bc8fdcc4d3cfa8e0d864c8d125407d66a69365baa1792fdba9272b2ad70
+- name: Gibson, Agrippa (A Book of the Dead), EPUB supplied by the author (round #008 books; raw/keytexts/agrippa.epub, copyrighted, local only)
+  url: local copy supplied by the author, not re-downloadable
+  fetched: 2026-10-30
+  size_kb: 297
+  sha256: e157e3d67f4e9f57a907bd73420d122a8213c8ef079889384c9eb26c117eafc6
+- name: Plain text of the Agrippa EPUB, spine HTML stripped and the converter's About footer cut (raw/keytexts/agrippa.txt)
+  url: derived from raw/keytexts/agrippa.epub
+  fetched: 2026-10-30
+  size_kb: 12
+  sha256: a2c6c1ce4fefbb7eae911c3c7e4fdd8c1cd15a4be058eef013d075b51a0ae0f1
+- name: Gutenberg 31447, Encyclopaedia Britannica 11th edition, "Chitral" to "Cincinnati" (round #010; raw/gutenberg/pg31447.txt)
+  url: https://www.gutenberg.org/cache/epub/31447/pg31447.txt
+  fetched: 2026-10-30
+  size_kb: 1139
+  sha256: 6cfdb65f6e73fae7eb8985839abbc96ae134e83174c95047275b41b6e3e2709c
+- name: Wikisource, Tennyson, The Lady of Shalott, Poems (1843) vol. 1, parse API (round #010; raw/keytexts/shalott.json)
+  url: https://en.wikisource.org/wiki/Poems_(Tennyson,_1843)/Volume_1/The_Lady_of_Shalott
+  fetched: 2026-10-30
+  size_kb: 30
+  sha256: 7315f1016b74c2fc34dc98eee6a2473bac5d0a1f80e27559cb71bc44733e5c4b
+- name: Wikisource, Blake, Europe a Prophecy, Preludium, parse API (round #010; raw/keytexts/europe_preludium.json)
+  url: https://en.wikisource.org/wiki/Europe_a_Prophecy/Preludium
+  fetched: 2026-10-30
+  size_kb: 14
+  sha256: 62cb57815caebad5b55d39db6e49eee87d2982a992269e65a47548ce8f7062e6
+- name: Wikisource, Blake, Europe a Prophecy, A Prophecy, parse API (round #010; raw/keytexts/europe_prophecy.json)
+  url: https://en.wikisource.org/wiki/Europe_a_Prophecy/A_Prophecy
+  fetched: 2026-10-30
+  size_kb: 39
+  sha256: 06fb744a02cf5e1793cc990e33a138d6f94ae98da0e52ddfcaeca54c80109bce
+- name: Wikisource, Dickins (1915), Runic and Heroic Poems, The Anglo-Saxon Runic Poem, parse API (round #010; raw/keytexts/runepoem.json)
+  url: https://en.wikisource.org/wiki/Runic_and_Heroic_Poems_of_the_Old_Teutonic_Peoples/The_Runic_Poems/The_Anglo-Saxon_Runic_Poem
+  fetched: 2026-10-30
+  size_kb: 88
+  sha256: dd04b7fd3735e5406792ed2ec23ce2d2eef23b19e9c567c9abd33cc90d43fbb6
+- name: BabelStone Runic and Runic Ruled, zip of the current build (#005.7; raw/fonts/BabelStoneRunic.zip)
+  url: https://www.babelstone.co.uk/Fonts/Download/BabelStoneRunic.zip
+  fetched: 2026-10-30
+  size_kb: 51
+  sha256: 16d6be9c728dbda542b5c3bf2dbedc1331e6e7f7b9f64178788b4e2e19ae5aab
+- name: Noto Sans Runic Regular, hinted TTF (#005.7; raw/fonts/NotoSansRunic-Regular.ttf)
+  url: https://raw.githubusercontent.com/notofonts/notofonts.github.io/main/fonts/NotoSansRunic/hinted/ttf/NotoSansRunic-Regular.ttf
+  fetched: 2026-10-30
+  size_kb: 10
+  sha256: c43f941ef6c8a4f8217e7ffb332fce74f760140a7fd5919f86347e5e2a10b5c9
+- name: Quivira OTF (#005.7; raw/fonts/Quivira.otf)
+  url: http://www.quivira-font.com/files/Quivira.otf
+  fetched: 2026-10-30
+  size_kb: 1513
+  sha256: 03c2f593b224efffceac6f7f3090cdc935f0817399fcc607e4c7cc1b097b3b5a
+- name: GNU Unifont 7.0.06 TTF, a 2014 release (#005.7; raw/fonts/unifont-7.0.06.ttf)
+  url: https://unifoundry.com/pub/unifont/unifont-7.0.06/font-builds/unifont-7.0.06.ttf
+  fetched: 2026-10-30
+  size_kb: 12015
+  sha256: a7a49189502d01033cc4028048f10706c665952341f2d5831d4477c8b301b362
+- name: GNU FreeFont TTF 20120503 (#005.8; raw/fonts/freefont/)
+  url: https://ftp.gnu.org/gnu/freefont/freefont-ttf-20120503.zip
+  fetched: 2026-10-30
+  size_kb: 5934
+  sha256: 7c85baf1bf82a1a1845d1322112bc6ca982221b484e3b3925022e25b5cae89af
+- name: CTAN allrunes, Type 1 fonts (#005.8; raw/fonts/allrunes/)
+  url: https://mirrors.ctan.org/fonts/allrunes.zip
+  fetched: 2026-10-30
+  size_kb: 8826
+  sha256: 7a524e77d1bd831d31968283499a7abc926411912f362155123e2854a53d2220
+- name: CTAN archaic, incl. runic Type 1 (#005.8; raw/fonts/archaic/)
+  url: https://mirrors.ctan.org/fonts/archaic.zip
+  fetched: 2026-10-30
+  size_kb: 8308
+  sha256: c990cdb6b38d9639d2c153832e08da8131066dde486f6a0122173b74bfca4a0e
+- name: Primus font, freeware, drawn after the Liber Primus (#005.8 control; raw/fonts/primus/)
+  url: https://www.fontspace.com/get/family/xn0e6
+  fetched: 2026-10-30
+  size_kb: 18
+  sha256: d88d4a78e20e7a55e8c8467da4fb9084634611403953e15723708030ada2bd18
+- name: Dan Smith, Historical Runes (#005.8; raw/fonts/dansmith/)
+  url: https://dl.dafont.com/dl/?f=historical_runes
+  fetched: 2026-10-30
+  size_kb: 112
+  sha256: 5b13167d93a4435a10c86ac088db102514ebb88e8df8e654feb9f8b0db732c0e
+- name: Dan Smith, RunEnglish (#005.8; raw/fonts/dansmith2/)
+  url: https://dl.dafont.com/dl/?f=runenglish
+  fetched: 2026-10-30
+  size_kb: 27
+  sha256: 1713a13421bddc3034101b7248ba6e97a0d54c6ae4b61e3fb7b035c0c9640de5
+- name: "Project Gutenberg 17489, Les misérables Tome I: Fantine, French plain text (round #015.12 rarest-step bound)"
+  url: https://www.gutenberg.org/cache/epub/17489/pg17489.txt
+  fetched: 2026-10-30
+  size_kb: 694
+  sha256: a5de514ba7b9f2e1790e7e259c4e8b7a35ae1d29e4bf9a5f8767039c58b80503
+- name: Project Gutenberg 22367, Die Verwandlung, German plain text (round #015.12 rarest-step bound)
+  url: https://www.gutenberg.org/cache/epub/22367/pg22367.txt
+  fetched: 2026-10-30
+  size_kb: 143
+  sha256: 359d3f5983c812393f4bd7ee49a350ffffc7d476015e58d6b84b6c848dd2b0e9
+- name: Project Gutenberg 2000, Don Quijote, Spanish plain text (round #015.12 rarest-step bound)
+  url: https://www.gutenberg.org/cache/epub/2000/pg2000.txt
+  fetched: 2026-10-30
+  size_kb: 2174
+  sha256: 534f41d59f7142163fa0964076ac6351845c006ea6433778be637fac6d5b04d7
+- name: Project Gutenberg 27883, Napoleon, Dutch plain text (round #015.12 rarest-step bound)
+  url: https://www.gutenberg.org/cache/epub/27883/pg27883.txt
+  fetched: 2026-10-30
+  size_kb: 1205
+  sha256: 9603773e16a5ad10aa5b68170cc2e64d037191149f60d497d156b26fb1ba05d5
+- name: Project Gutenberg 31536, Pan Tadeusz, Polish plain text (round #015.12 rarest-step bound)
+  url: https://www.gutenberg.org/cache/epub/31536/pg31536.txt
+  fetched: 2026-10-30
+  size_kb: 251
+  sha256: dcc37105a025e141bf01b0c08fae0a3c6d4162198e5b580e95a71e7f1057b79d
+- name: Project Gutenberg 3680, Cartrefi Cymru, Welsh plain text (round #015.12 rarest-step bound)
+  url: https://www.gutenberg.org/cache/epub/3680/pg3680.txt
+  fetched: 2026-10-30
+  size_kb: 196
+  sha256: 7decfc66f831580a3fdc5a7fd2d2cfaab3c2cdd6d0d2003eb229aa43bce5c67f
+- name: Project Gutenberg 79830, Prátaí Ṁíċíl Ṫaiḋg, Irish plain text (round #015.12 rarest-step bound)
+  url: https://www.gutenberg.org/cache/epub/79830/pg79830.txt
+  fetched: 2026-10-30
+  size_kb: 44
+  sha256: 26798a6a0297d32cf219d037bbffa26f1261d9a64b86e51a3cad6dcac01f2c5b
+- name: Project Gutenberg 30774, Московия в представлении иностранцев XVI-XVII в., Russian plain text (round #015.12 rarest-step bound)
+  url: https://www.gutenberg.org/cache/epub/30774/pg30774.txt
+  fetched: 2026-10-30
+  size_kb: 100
+  sha256: 46aa60d1dd9d3145748e1040e67c51f212fac3c3e5be6e6096fd0359e99a92a8
+- name: Project Gutenberg 7000, Kalevala, Finnish plain text (round #015.12 rarest-step bound)
+  url: https://www.gutenberg.org/cache/epub/7000/pg7000.txt
+  fetched: 2026-10-30
+  size_kb: 643
+  sha256: 23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631
+- name: Bitcoin genesis block (height 0) header and coinbase, via the Blockstream Esplora API (round #015.16 keys)
+  url: https://blockstream.info/api/block/000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f
+  fetched: 2026-10-30
+  version: "hash, time 1231006505, nonce 2083236893 and the coinbase text are written into wider_record_keys.py; nothing is stored"
+- name: Project Gutenberg catalogue, pg_catalog.csv (round #016.4 selection)
+  url: https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz
+  fetched: 2026-10-30
+  size_kb: 5466
+  sha256: ebf4f6e54a34dddbcd26ca8a5ef593c9cf3e0ab8b331628ea7a49170a196a07e
+- name: round #016.4 sample, up to 10,000 English Gutenberg texts streamed from the pglaf mirror
+  url: https://aleph.pglaf.org/cache/epub/{n}/pg{n}.txt
+  fetched: 2026-10-30
+  version: "order set by u4_gutenberg.selection() on the catalogue above; each text is reduced to word lengths and dropped, so only u4_gutenberg_log.jsonl's per-text best windows are kept"
+- name: Hughes, A Cypherpunk's Manifesto (1993), activism.net copy (round #021.12)
+  url: https://www.activism.net/cypherpunk/manifesto.html
+  fetched: 2026-10-30
+  size_kb: 6
+  sha256: e63fe33f5de9f49b842d02d3d8e42c5f132edb480d6c2173b54084bcf090afe1
+- name: May, The Crypto Anarchist Manifesto (1988), activism.net copy (round #021.12)
+  url: https://www.activism.net/cypherpunk/crypto-anarchy.html
+  fetched: 2026-10-30
+  size_kb: 6
+  sha256: 7512b14fcb84d414fb0b4515d0a3e0bc08e5b1a359abe365a4665cccb2d20cd1
+- name: The Mentor, The Conscience of a Hacker, Phrack 7 file 3 (1986), phrack.org text archive (round #021.12)
+  url: http://phrack.org/archives/issues/7/3.txt
+  fetched: 2026-10-30
+  size_kb: 4
+  sha256: 189b905cfef588ff8ee1f4091744f0cea6c6bb0eeacd4b7a1ad43263a3b4b609
+- name: Peter Pauper Press, Zen Buddhism (1959), PDF supplied by the author; holds the 2013 KOAN (round #075; raw/keytexts/zen_buddhism.pdf, copyrighted, local only)
+  url: local copy supplied by the author, not re-downloadable
+  fetched: 2026-10-31
+  size_kb: 3887
+  sha256: 2dd461be7da031e8c78f875067e93722ce0f891287034b814e4c108028608d80
+- name: Plain text of the Zen Buddhism PDF via pdftotext -enc UTF-8 -layout, an OCR layer with errors (raw/keytexts/zen_buddhism.txt)
+  url: derived from raw/keytexts/zen_buddhism.pdf
+  fetched: 2026-10-31
+  size_kb: 48
+  sha256: 1b21e9c3f0fb3796a7a29c414506c384eb1e08496c0ee636d057509de8428528
+- name: book-of-the-law.com Liber AL with commentary, the edition 3301's 2013 book code is said to use; underlines editorial changes such as & spelled "and" (round #075; raw/keytexts/bookofthelaw.html)
+  url: http://book-of-the-law.com/index.html
+  fetched: 2026-10-31
+  size_kb: 602
+  sha256: 43caa1e88ce61645e0c81a35c8a711fc8b1f847493828924fbc6cb4917a9bdc2
+- name: sacred-texts.com /oto/ and /bud/zen/ shelf pages, Wayback 2014 copies, one file per page fetched by src/liber_primus/keysearch/book_running_keys/sacred_texts_shelves.py (round #076; raw/keytexts/sacred/, 176 files; sha256 is over the sorted files' sha256 hex digests)
+  url: https://web.archive.org/web/2014id_/https://www.sacred-texts.com/oto/index.htm and bud/zen/index.htm
+  fetched: 2026-10-31
+  size_kb: 6449
+  sha256: acd343a6b5b7c2845fc168abf32ccee19facdf058f11ead02c44becde70b362e
+- name: Robert Anton Wilson, The New Inquisition (1986), Internet Archive scan newinquisitionir0000wils, PDF supplied by the author; named only by the fandom wiki as on 3301's 2013 test onion (round #079; raw/keytexts/new_inquisition.pdf, copyrighted, local only)
+  url: local copy supplied by the author, not re-downloadable
+  fetched: 2026-10-31
+  size_kb: 13320
+  sha256: 55fa09aed67adf63d65f21ea2244a1c820a5cd04a2c97abb25a9133532d87d30
+- name: Plain text of The New Inquisition PDF via pdftotext -enc UTF-8 -layout, the scan's OCR layer (raw/keytexts/new_inquisition.txt)
+  url: derived from raw/keytexts/new_inquisition.pdf
+  fetched: 2026-10-31
+  size_kb: 604
+  sha256: 3f31e3cb2769b8792c01400c465a97f20008384e65431fc701c36c1a2853df4a
+- name: Internet Archive Wayback Machine CDX index rows for tor2web gateway captures, 2014-2016 (onion.to, onion.cab, onion.city, onion.link, onion.direct, tor2web.org; domain match, shape-validated onion rows only), plus 50 archived html captures hashed in memory and not stored
+  url: https://web.archive.org/cdx/search/cdx
+  fetched: 2026-11-02
+  files: 6
+  size_kb: 139000
+  stored: dwh/
+- name: Wayback Machine front-page captures of 1,398 onion hosts via tor2web gateways (round #169; #167's 1,347 roots from 2014-05-02 on plus 51 hosts with only earlier captures), raw id_ bytes, 1,393 fetched (five 404s); used only in hash comparisons
+  url: https://web.archive.org/web/<timestamp>id_/<original>
+  fetched: 2026-11-02
+  files: 1393
+  size_kb: 84176
+  sha256: 471acd6b937481dec07636f76c28ba4e1b24bb1f4826e3750d077060686d2a89
+  stored: dwh/pages/
+- name: 3301's OpenPGP public key, RSA-4096, created 2012-01-05, full fingerprint 6D854CD7933322A601C3286D181F01E57A35090F checked after import
+  url: https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x6D854CD7933322A601C3286D181F01E57A35090F
+  fetched: 2026-11-05
+  files: 1
+  size_kb: 149
+  sha256: 50515209d611cf964464590ba2cd3ffbe66a41abf850e63b61aa813ce76fa2f2
+  stored: raw/pgp/
+- name: 'Zodiac Z340 and Z408 and Feynman 1 and 2 ciphertexts, one line each; no licence file'
+  url: https://github.com/freichmann/Ciphers
+  version: commit 3b0d750b101f
+  fetched: 2026-11-07
+  files: 4
+  size_kb: 1
+  sha256: 85a88f93bd59661cf2784d6213d1e005c6e755a8226a9fbd56c2e46fd45e7f75
+  stored: raw/analogues/
+- name: "Chaocipher exhibits 1-4 ciphertext and exhibit 1 plaintext, Mosher's ASCII versions"
+  url: http://www.mountainvistasoft.com/chaocipher/Chaocipher-ASCII-versions.htm
+  fetched: 2026-11-07
+  files: 5
+  size_kb: 30
+  sha256: 86acb7c9130168a446dbea1f0515cf745c762c08231aecf1a8221184a6ecafae
+  stored: raw/analogues/
+- name: 'Copiale cipher transcription, Knight, Megyesi and Schaefer, August 2011'
+  url: https://www.su.se/english/research/research-catalogue/research-projects/d/decipherment-of-historical-manuscripts/the-copiale-cipher
+  fetched: 2026-11-07
+  files: 1
+  size_kb: 237
+  sha256: 10a1d03ae1c85bf06ef1aa7c7ace604bb45e0011263b80b9a4b2333ec0c9f537
+  stored: raw/analogues/
+- name: 'Noita eye messages, ASCII+32 trigram values, community wiki page saved as HTML'
+  url: https://github.com/Lymm37/eye-messages/wiki/Data
+  fetched: 2026-11-07
+  files: 1
+  size_kb: 283
+  sha256: 71edc4e070f6097ba71266958ef097fed68405de17be3d267e1fd1566f327d9d
+  stored: raw/analogues/
+- name: 'Kryptos K4 ciphertext page'
+  url: https://rumkin.com/reference/kryptos/k4/
+  fetched: 2026-11-07
+  files: 1
+  size_kb: 13
+  sha256: 16043332dbd99121d4547259347246e0757daab890345e71f5b9dc2fec33184b
+  stored: raw/analogues/
+- name: 'Feynman ciphers page, source of Feynman 3'
+  url: https://ciphermysteries.com/?p=267
+  fetched: 2026-11-07
+  files: 1
+  size_kb: 81
+  sha256: 31cb9657279190701e0e3e010211aa2142b0e891fd1f7ad15dc2735a863f3eb0
+  stored: raw/analogues/
+- name: "D'Agapeyeff cipher, Wikipedia page"
+  url: https://en.wikipedia.org/wiki/D%27Agapeyeff_cipher
+  fetched: 2026-11-07
+  files: 1
+  size_kb: 70
+  sha256: ec7a8b3077a85a26383c0c0372416d8f977a45f18df37d165d89d3a64b6c0f47
+  stored: raw/analogues/
+- name: 'Voynich manuscript transcription RF1b-e (EVA), Zandbergen'
+  url: https://www.voynich.nu/data/RF1b-e.txt
+  fetched: 2026-11-07
+  files: 1
+  size_kb: 353
+  sha256: e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782
+  stored: raw/analogues/
+- name: 'Beale papers number sequences'
+  url: https://cipherfoundation.org/older-ciphers/beale-papers/beale-papers-transcription/
+  fetched: 2026-11-07
+  files: 1
+  size_kb: 77
+  sha256: 838b91c3e4691118dd483a0b279c4e0f69a1f4cb06c14c60de9405561c2f61cf
+  stored: raw/analogues/
+- name: "Lasry's Friedman Ring Challenge ciphertext, Klausis Krypto Kolumne"
+  url: https://scienceblogs.de/klausis-krypto-kolumne/the-friedman-ring-challenge-by-george-lasry/
+  fetched: 2026-11-07
+  files: 1
+  size_kb: 101
+  sha256: 383869c33f2e8e565ca2709dc74c229ef8c619098284fe5799b05587c7d8c8b7
+  stored: raw/analogues/
+- name: CicadaSolvers site pages (home, sitemap, wiki index, Liber Primus index), read for route 4; navigation only, no methods or near misses
+  url: https://www.cicadasolvers.com/
+  fetched: 2026-10-28
+  files: 4
+  size_kb: 760
+  sha256: c5c112dcd5dbac4659102abeed5a2fff8cc21858462c6da1ce212e24385c2916 (home); others in refdata
+  stored: raw/
+- name: CicadaSolvers wiki pages as text (LP2 sections, Dis Legomenon, Impossible LP Theory, Thoughts on Runes, six empty stubs)
+  url: https://www.cicadasolvers.com/wiki/
+  fetched: 2026-10-28
+  files: 10
+  size_kb: 14
+  sha256: c786e657f5f012f18bc011225cf7b9bbb2a6bc9027e7990122ab572bd9fe81a4 (files concatenated in name order)
+  stored: raw/cs/
+- name: CPAN sources for #562 (Math-Random-MT-1.17, Math-Random-ISAAC-1.004, Math-Prime-Util-0.75), read as references and test vectors, not built
+  url: https://cpan.metacpan.org/authors/id/
+  fetched: 2026-11-10
+  files: 3
+  size_kb: 1218
+  sha256: 069a1d98a619cba1f1ab91fbd6edceb642e84e7d162c4f0e2442139037b5b0da (MT); 2773f02fbf207e9745e76a037df08bf5a8cc987ed23c57040ce7f7b1561f2b7c (ISAAC); 85c17cbeb5927d71f024a2e1f197bff61e1ca6da249053e1683b62c894bb8881 (MPU)
+  stored: raw/cpan/
+- name: Mathematica's ExampleData["Text"] library (50 texts) for #577, exported by Wolfram Engine 15.0.0 on the author's free licence
+  url: https://reference.wolfram.com/language/ref/ExampleData.html
+  fetched: 2026-11-11
+  files: 50
+  size_kb: 7676
+  sha256: ccfaccafa531e68c9628875b8fbfb2c574946899b62083b77d8e92dd05912b6b (files concatenated in name order; per-file sums in out/keysearch/r577_exampledata_fetch_2026-11-11.out)
+  stored: raw/wolfram_exampledata/
+- name: Wolfram Engine 15.0.0's WordData[] and DictionaryLookup[] word lists for #579, exported on the author's free licence
+  url: https://reference.wolfram.com/language/ref/WordData.html
+  fetched: 2026-11-11
+  files: 2
+  size_kb: 2664
+  sha256: 341ea315ac73892e77e571e3fabdae44a21278f09935532448ec64a260deea50 (WordData); bef8cf3845f9c7b545f7018344925146d516f283998956a7214ea314c88affa8 (DictionaryLookup)
+  stored: raw/wolfram_words/
+- name: CMUdict, the Carnegie Mellon pronouncing dictionary (round #598's phonemic transcription; refdata raw/cmudict/)
+  url: https://github.com/cmusphinx/cmudict
+  version: commit 74790861f652b15e4ac49015a90074ad62a27690, cmudict.dict
+  licence: BSD 2-clause (LICENSE fetched beside it)
+  sha256: 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22
+  bytes: 3618488
+  fetched: 2026-11-24
+- name: Natural Earth 1:110m land polygons, GeoJSON (basemap for the poster map in post.md); public domain
+  url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson
+  version: v5.1.2
+  fetched: 2026-12-03
+  size_kb: 135
+  sha256: 9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9

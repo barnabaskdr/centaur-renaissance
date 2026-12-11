@@ -1,0 +1,30 @@
+# Fetched data behind the Upsilon reproduction; skims/fetch.py rebuilds it, `lab.py fetch` checks these hashes.
+- file: dl/data/Cert_2016_golden.json
+  url: https://opendata.cern.ch/record/14220
+  release: Legacy 2016 validated runs (Cert_271036-284044)
+  sha256: e63961f7d175746c3d1ba985d293de0a822d041094c7991c41cffa661d982e28
+  bytes: 11686
+  fetched: 2026-11-20
+- file: dl/data/doublemuon_2016H_files.txt
+  url: https://opendata.cern.ch/record/30555
+  release: DoubleMuon Run2016H UL2016_MiniAODv2_NanoAODv9-v1, 28 files
+  sha256: df44908b97373567a3f47b6703e3cce2e8318b2f4e0326d3f448b486aa56b08d
+  bytes: 4505  # the list; its 28 NanoAOD files total 46040882201 bytes, range-read into data/skim_2016H/, not kept
+  fetched: 2026-11-20
+- file: dl/data/doublemuon_2016G_files.txt
+  url: https://opendata.cern.ch/record/30522
+  release: DoubleMuon Run2016G UL2016_MiniAODv2_NanoAODv9-v2, 29 files
+  sha256: e40682fb86b785bf2c487ab39692fdf9787e81dcb94d11a85c7979179226565a
+  bytes: 4661  # the list; its NanoAOD files are range-read into data/skim_disp2_2016G/, not kept
+  fetched: 2026-12-07
+- file: dl/data/Run2016Hlumi.txt
+  url: https://opendata.cern.ch/record/1059
+  sha256: 5eaf23491a84101b58db5d6d19c9e3f35202b596d9a873d512b71c8fb03f4a08
+  bytes: 8092
+  fetched: 2026-10-19  # totrecorded 8.740119304 /fb, the luminosity used
+- file: dl/data/signal/files.txt
+  url: https://opendata.cern.ch/record/41335
+  release: HTo2LongLivedTo2mu2jets MH-125 MFF-20 CTau-130mm and (record 41337) MH-200 MFF-50 CTau-200mm, RunIISummer20UL16NanoAODv9, 10 files with adler32 in the list
+  sha256: 62e76b04c21ca036b90e1d9691a7e21d26cdb36f36ac9046b294bccf5a316be0
+  bytes: 2586  # the list; its 10 NanoAODSIM files total 349490163 bytes, kept in data/signal/ and skimmed into data/signal_skim/
+  fetched: 2026-12-07

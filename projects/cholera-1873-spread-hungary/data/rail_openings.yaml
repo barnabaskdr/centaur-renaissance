@@ -1,0 +1,46 @@
+# First line with a station at or within 8 km of each on-rail sample town, from Strach (ed.), Geschichte der Eisenbahnen
+# der Oesterreichisch-Ungarischen Monarchie (Wien 1898), archive.org OCR: v1 = Bd. 1 Th. 1, v3 = Bd. 3; `at` is the OCR
+# character offset, "table" v1's opening-date appendix. A section is read off the map where Strach names only its ends.
+# A town absent here has no Strach date and counts against the layer (docs/referee_refit_rule.md, 2026-12-11).
+towns:
+  Pest: {opened: 1846, section: "Pest–Waitzen, 15 July 1846", at: "v1 660132"}
+  Buda: {opened: 1846, section: "Pest–Waitzen, 15 July 1846 (Pest station within 8 km)", at: "v1 660132"}
+  Kassa: {opened: 1860, section: "Miskolcz–Kaschau, 14 August 1860", at: "v1 1442437, table"}
+  Kecskemét: {opened: 1853, section: "Czegléd–Félegyháza, 3 September 1853, routed via Kecskemét (v1 932169)", at: "v1 937646"}
+  Komárom: {opened: 1856, section: "Raab–Uj-Szőny, 11 August 1856; Uj-Szőny faces Komorn (v1 883796)", at: "v1 1228131"}
+  Zombor: {opened: 1869, section: "Szeged–Zombor, 11 September 1869", at: "v3 1425118"}
+  Székesfejérvár: {opened: 1860, section: "Uj-Szőny–Stuhlweissenburg, 1 June 1860", at: "v1 1338613, table"}
+  Eperjes: {opened: 1870, section: "Kaschau–Eperies, 1 September 1870", at: "v3 1559512"}
+  Munkács: {opened: 1872, section: "Bátyu–Munkács, 4 December 1872", at: "v3 1438333"}
+  Szeged: {opened: 1854, section: "Félegyháza–Szegedin, 4 March 1854", at: "v1 937646"}
+  Szakolcza: {opened: 1841, section: "Lundenburg–Hradisch (Nordbahn, via Göding), 1 May 1841", at: "v1 table 1645547"}
+  Gyula: {opened: 1871, section: "Grosswardein–Csaba, 14 September 1871", at: "v3 1424123"}
+  Nagyvárad: {opened: 1858, section: "Püspök-Ladány–Grosswardein, 22 April 1858", at: "v1 1437380"}
+  Arad: {opened: 1858, section: "Szajol–Arad, 25 October 1858", at: "v1 1437477"}
+  Sátoraljaújhely: {opened: 1871, section: "Szerencs–S.-A.-Ujhely, 24 October 1871", at: "v3 1437873"}
+  Endrőd: {opened: 1858, section: "Szajol–Arad (via Mezőtúr and Csaba), 25 October 1858", at: "v1 1437477"}
+  Orosháza: {opened: 1870, section: "Csaba–Hódmezővásárhely, 16 July 1870", at: "v3 1425202"}
+  Hatvan: {opened: 1867, section: "Pest–Hatvan, 2 April 1867", at: "v3 1359244"}
+  Kolozsvár: {opened: 1870, section: "Nagyvárad–Kolozsvár, 7 September 1870", at: "v3 1466925, 1463243"}
+  Szatmárnémeti: {opened: 1871, section: "Nagy-Károly–Szatmár, 25 September 1871", at: "v3 1437873"}
+  Gyalu: {opened: 1870, section: "Nagyvárad–Kolozsvár, 7 September 1870", at: "v3 1466925"}
+  Magyarnádas: {opened: 1870, section: "Nagyvárad–Kolozsvár, 7 September 1870", at: "v3 1466925"}
+  Nagyszalonta: {opened: 1871, section: "Grosswardein–Csaba, 14 September 1871", at: "v3 1424123"}
+  Bánffyhunyad: {opened: 1870, section: "Nagyvárad–Kolozsvár, 7 September 1870", at: "v3 1466925"}
+  Győr: {opened: 1855, section: "Bruck a. d. L.–Raab, 24 December 1855", at: "v1 1228131"}
+  Debrecen: {opened: 1857, section: "Szolnok–Debreczin, 23 November 1857", at: "v1 1434691"}
+  Békéscsaba: {opened: 1858, section: "Szajol–Arad, 25 October 1858", at: "v1 1437477"}
+  Marosvásárhely: {opened: 1871, section: "Kocsárd–Maros-Vásárhely, 20 November 1871", at: "v3 1466925"}
+  Temesvár: {opened: 1857, section: "Szegedin–Temesvár, 15 November 1857", at: "v1 table 1646940"}
+  Pozsony: {opened: 1840, section: "Pressburg–St.-Georgen horse railway, 27 September 1840", at: "v1 table 1653252"}
+  Dömölk: {opened: 1871, section: "Raab–Steinamanger (via Kis-Czell), 1 October 1871", at: "v3 1487294"}
+  Szabadka: {opened: 1869, section: "Szeged–Zombor (via Szabadka), 11 September 1869", at: "v3 1425118"}
+  Máramarossziget: {opened: 1872, section: "Bustyaháza–Máramaros-Sziget, 4 December 1872", at: "v3 1438333"}
+  Pécs: {opened: 1854, section: "Üszög–coal pits past Fünfkirchen, 1 December 1854 (Mohács line 1857)", at: "v1 1129662"}
+  Törökszentmiklós: {opened: 1857, section: "Szolnok–Debreczin, 23 November 1857", at: "v1 1434691"}
+  Esztergom: {opened: 1850, section: "Waizen–Gran, 15 October 1850", at: "v1 934257"}
+  Versecz: {opened: 1858, section: "Temesvár–Jassenova, 20 May 1858", at: "v1 table 1646940"}
+  Sopron: {opened: 1847, section: "Katzelsdorf–Oedenburg, 20 August 1847", at: "v1 table 1647606"}
+  Szentgyörgy: {opened: 1840, section: "Pressburg–St.-Georgen horse railway, 27 September 1840", at: "v1 table 1653252"}
+  Modor: {opened: 1845, section: "Bösing–Schenkwitz horse railway (route via Modern, v1 401890), 19 October 1845", at: "v1 table 1653252"}
+  Bazin: {opened: 1841, section: "St.-Georgen–Bösing horse railway, 30 June 1841", at: "v1 table 1653252"}

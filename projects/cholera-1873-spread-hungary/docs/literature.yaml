@@ -1,0 +1,151 @@
+- probe: cholera-1873-spread-hungary
+  id: 10.31577/histcaso.2024.72.3.4
+  retrieved: 2026-11-03
+  depth: full
+  claim: "Golián (2024), the Hungarian government's anti-epidemic measures in 1872/73: after an outbreak the municipalities had to send weekly counts of infected, dead, treated and recovered, each early case registered separately and confirmed by the county doctor. The settlement-level record therefore exists administratively, in county archives rather than in print."
+  role: competitor
+
+- probe: cholera-1873-spread-hungary
+  id: "Frisnyák Zsuzsa (2018), A kolera térbeli terjedése és a közlekedés (1872-1914), Közlekedés- és technikatörténeti szemle 2018(1), 39-51"
+  retrieved: 2026-11-03
+  depth: full
+  claim: "The one Hungarian study joining cholera spread to transport is administrative history, not diffusion analysis: it reads decrees on carts, shipping and rail. Its only spread maps are her own, drawn from a contemporary map of the 1893 epidemic (Szabó Ervin Library T 590), not from 1872-73 data."
+  role: precedent
+
+- probe: cholera-1873-spread-hungary
+  id: "Grósz Lipót (1874), Az 1872/3 évben uralgott cholerajárvány keletkezése, terjedése és lefolyása, Budapest: M. Kir. Egyetemi Könyvnyomda"
+  retrieved: 2026-11-03
+  depth: metadata
+  claim: "The Interior Ministry's own volume on the epidemic. Golián cites it to p. 31 for national totals and for where the epidemic entered (Maros county, Galician workers); Somogyi 2015 cites pages 46 and 47, so the '46 pages' taken earlier for its length was a page citation and the volume's length is unknown. Not read, and no scan found in four searches."
+  role: limit
+
+- probe: cholera-1873-spread-hungary
+  id: "Keleti Károly (1875), Magyarország népesedési mozgalma 1864-73-ban és a cholera, Budapest"
+  retrieved: 2026-11-03
+  depth: metadata
+  claim: "The statistical office's own volume on the epidemic's demography, cited by Golián. The likelier holder of a systematic series than the medical weeklies, and unread."
+  role: competitor
+- probe: cholera-1873-spread-hungary
+  id: 10.1080/1081602X.2025.2493654
+  retrieved: 2026-12-01
+  depth: full
+  claim: "Cholera deaths by age, denomination, status and locality type in 19 HPDT localities, 1872-73; no onset date per locality; quotes Grósz 1874's phases 28 Oct 1872-14 Mar 1873 and 25 Apr-26 Dec 1873 and 449,714 cases, 190,017 deaths kingdom-wide"
+  role: precedent
+
+- probe: cholera-1873-spread-hungary
+  id: "Az utolsó nagy kolerajárvány demográfiai képe Európában és az Egyesült Államokban (1872–1873), KSH NKI Kutatási jelentések"
+  retrieved: 2026-12-07
+  depth: full
+  claim: "Mádai Lajos 1983, KSH NKI Kutatási jelentései 9, the report probe.md already cites (read 2026-11-03); recommended by the Szabolcs county archive. County arrival dates, no settlement-level dated series; its county table gives Szabolcs 8,672 deaths in 1870 and 23,116 (87.5 per 1,000) in 1873. https://www.demografia.hu/kiadvanyokonline/index.php/kutatasijelentesek/article/view/1955"
+  role: competitor
+- probe: cholera-1873-spread-hungary
+  id: "Szabolcs (weekly, Nyíregyháza), 1873 no. 5, 2 February, 'A kolera megyénkben', EPA 03657"
+  retrieved: 2026-12-07
+  depth: full
+  claim: "County chief physician's report: Szalóka 4 Nov 1872 and Tuzsér, each via Ungvár railway workers; 7 villages by end Nov, 21 by end Dec, 30 (92,160 inhabitants, 418 cases, 224 dead) by end Jan, named by district; spread on the Tisza valley's soils, not the sandy Nyírség. https://epa.oszk.hu/03600/03657/00057/pdf/EPA03657_szabolcs_1873_05.pdf"
+  role: precedent
+- probe: cholera-1873-spread-hungary
+  id: "Szabolcs (weekly, Nyíregyháza), 1873 nos. 27-52, EPA 03657"
+  retrieved: 2026-12-07
+  depth: full
+  claim: "Summer 1873 wave: Pátroha over after 74 deaths by 20 July; Kisvárda district nearly all affected by 29 July; Mándok 126 dead by 31 August; Nyíregyháza about 400 dead, patients 95 to 41 on 6-10 September, none by 19 September; no village onset dated to the day."
+  role: precedent
+- probe: cholera-1873-spread-hungary
+  id: https://real.mtak.hu/199382/1/paszkaimre_egyutthatas_reprezentaciok.pdf
+  retrieved: '2026-12-09'
+  depth: full
+  claim: 'Pászka Imre 2024, Együtthatás – Reprezentációk III (Szeged: Belvedere). Image-only scan; contents, index and sampled pages read as images. Its chapter on 1872/73 (printed pp. 341-388) gives jurisdiction-level outbreak dates from Szapáry''s Nov 1873 report to parliament and tables from Grósz 1874 (counts of infected villages per county, monthly by jurisdiction). It notes that Grósz names no settlement for repeat outbreaks. Its appendix (e.g. p. 482) reprints a town table of outbreak and cease dates, population and cases, apparently the Kimutatás of the gazette. It has no diffusion statistics or rail or river test. It cites Grósz 1874 at pp. 12, 344, 348-349 and 426-427, so the town onset data are in print.'
+  role: competitor
+- probe: cholera-1873-spread-hungary
+  id: 10.1016/j.epidem.2025.100872
+  retrieved: '2026-12-09'
+  depth: abstract
+  claim: 'Perlant et al. 2025 (Epidemics 53, 100872): the 1872-era analogue in method. From digitised municipal records of France''s 1892 cholera, a standard gravity model captures the spread; ports were introduction points and hubs (transmission x10); transmission rose 2.5-fold in mid-August.'
+  role: precedent
+- probe: cholera-1873-spread-hungary
+  id: 10.1515/jbwg-2025-0014
+  retrieved: '2026-12-09'
+  depth: abstract
+  claim: 'Kappner 2025 (Jahrbuch für Wirtschaftsgeschichte 66(2)): a new archival dataset of cholera deaths, outbreak timing and population at risk for 2,685 cities and 852 rural counties of the 1871 German Empire, 1831-1895; outbreaks spread faster across regions over time. A German counterpart dataset, not a diffusion-channel test for Hungary.'
+  role: precedent
+- probe: cholera-1873-spread-hungary
+  id: 10.1080/1081602X.2025.2533440
+  retrieved: '2026-12-09'
+  depth: abstract
+  claim: 'Gallardo-Albarrán and Kappner 2025 (The History of the Family 30(3)): cholera mortality and growth for about 1,000 Prussian cities across the 1831-37, 1848-59 and 1865-74 pandemics; one point of mortality cuts growth by about 0.5%. Consequences, not spread timing; a comparable paper in the venue that also holds Holom and Hărăguș 2025.'
+  role: precedent
+- probe: cholera-1873-spread-hungary
+  id: 10.1186/1476-072X-6-25
+  retrieved: '2026-12-09'
+  depth: abstract
+  claim: 'Kuo and Fukui 2007 (Int J Health Geographics): GIS diffusion of cholera in Fukushima prefecture in 1882 and 1895 from the prefecture''s printed epidemic reports; the change in diffusion pattern reflects an improved transport network. The nearest precedent for dating village infection order from an official report and testing transport.'
+  role: precedent
+- probe: cholera-1873-spread-hungary
+  id: 10.1017/s0067237824000122
+  retrieved: '2026-12-09'
+  depth: abstract
+  claim: 'Fazekas 2024 (Austrian History Yearbook): Hungary''s 1848-49 cholera, arguing that army movements did not drive its course. A Hungarian epidemic-history precedent in an English journal, without a settlement-dated diffusion analysis.'
+  role: precedent
+
+- probe: cholera-1873-spread-hungary
+  id: 10.4000/12tpp
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Bourguignon, Doignon, Eggerickx and Sanderson (2024), the 1866 cholera in rural Namur and Luxembourg provinces from nominal lists of the affected: incidence was highly heterogeneous by municipality, its intensity set mainly by nearness to contagion hot spots and by road, rail or sea links, local spread by mobility and density. The nearest municipality-level precedent; transport enters as a determinant of intensity, not of onset order."
+  role: precedent
+
+- probe: cholera-1873-spread-hungary
+  id: 10.1016/0277-9536(94)90183-x
+  retrieved: 2026-12-10
+  depth: title
+  claim: "Patterson (1994), Cholera diffusion in Russia, 1823–1923, Social Science & Medicine: a long-run diffusion study of cholera across a whole empire; cited for its subject only."
+  role: precedent
+
+- probe: cholera-1873-spread-hungary
+  id: 10.1111/j.1538-4632.1969.tb00605.x
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Pyle (1969), Geographical Analysis 1(1): US cholera spread largely by distance (spatial diffusion) early in the nineteenth century, and hierarchically down the urban system by 1866, when railroads integrated the country. The frame for testing distance from Munkács against distance from Budapest."
+  role: precedent
+
+- probe: cholera-1873-spread-hungary
+  id: 10.1177/00732753221113151
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Schweig (2022), History of Science 62(4): the railroad and the spread of cholera into a provincial Ottoman town (Eskişehir); diseases diffused along transport corridors. A single-town railway precedent."
+  role: precedent
+
+- probe: cholera-1873-spread-hungary
+  id: 10.1016/j.jhg.2016.07.010
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Smallman-Raynor and Cliff (2016), Journal of Historical Geography 54: the 1947 Egyptian cholera from weekly provincial returns, a time-space analysis of its diffusion. A methods precedent and a comparable paper in the venue."
+  role: precedent
+
+- probe: cholera-1873-spread-hungary
+  id: 10.1126/science.1245200
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Brockmann and Helbing (2013), Science 342: network-based effective distance turns contagion patterns into simple waves, and arrival times then identify the origin. A method for an origin scan and a rail effective-distance test."
+  role: method
+
+- probe: cholera-1873-spread-hungary
+  id: 10.1073/pnas.1000886107
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Valleron et al. (2010), PNAS 107: transmissibility and geographic spread of the 1889 influenza across Europe and the US, with the nineteenth-century railway network. A rail-diffusion precedent for a nineteenth-century epidemic."
+  role: precedent
+
+- probe: cholera-1873-spread-hungary
+  id: 10.15196/TS660304
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Kókai et al. (2026), Területi Statisztika 66(3): urbanisation in historical Hungary from the 1870 census, with populations for the settlements of town status. A source for census population of the 99 towns."
+  role: precedent
+
+- probe: cholera-1873-spread-hungary
+  id: https://data.mendeley.com/datasets/h2gzf2pggm
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: "Kaim et al., railway network of Galicia and Austrian Silesia 1847-1914 (shapefile with construction years). Covers the region next to Hungary only; a template for checking the OpenHistoricalMap 1872 rail layer."
+  role: method

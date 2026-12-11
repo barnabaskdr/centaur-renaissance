@@ -1,0 +1,732 @@
+# Szabolcs village cholera onsets read from FamilySearch death registers under docs/register_onset_rule.md.
+# item = FamilySearch koha id; film = DGS number; images = viewer images of every entry used; at = wikidata's lat, lon.
+# wave1 / wave2 = named-cholera burials of residents to 31 Mar 1873 / from 1 Apr to 31 Dec 1873.
+# kind: named | fallback | none (registers read, no onset in the window; onset null).
+- place: Tuzsér
+  wikidata: Q1187117
+  at: [48.3358, 22.1203]
+  register: Reformed
+  item: koha:189366
+  film: 4707996
+  onset: 1872-11-25
+  cause: Kolera
+  kind: named
+  wave1: 1
+  wave2: 12
+  images: [336, 337, 338, 429]
+  note: >-
+    Révész Áron, farmer, 45, buried 26 Nov. A non-resident, a Debrecen master carpenter's wife "working at the railway",
+    died of kholera on 15 Nov (image 336); the physician dates Tuzsér to 6 Nov from a carpenter on the same works. Wave
+    2 runs 26 Jun to 31 Jul 1873 as "cholera" (10, image 338) plus 9 and 13 Aug as "epemirigy", which the item 4 copy
+    glosses as cholera (image 429). No cholera Dec 1872 to May 1873 (images 337-338).
+- place: Mándok
+  wikidata: Q1075540
+  at: [48.3225, 22.1911]
+  register: Reformed; Roman Catholic
+  item: koha:182054; koha:27303
+  film: 4707693; 4665467
+  onset: 1872-12-06
+  cause: cholera
+  kind: named
+  wave1: 2
+  wave2: null
+  images: [343, 344, 345, 346, 347, 348, 349]
+  note: >-
+    Catholic: a man, house 28, died 6 Dec 1872, "cholera"; Julianna, 1 1/2, house 28, died 9 Dec, "cholera" (RC image
+    348). RC Jun-Nov 1872 and Jan-May 1873 Mándok causes name none (RC images 347-350). Reformed: 30 burials Oct 1872 to
+    28 Jun 1873 with no cholera; Kisoláh Juliánna, child, house 152, buried 30 Jun 1873, "epemirigy (cholera)", then
+    daily from 2 Jul (Ref images 343-346). Wave 2 not counted. Jewish register (koha:274844) unread.
+- place: Zsurk
+  wikidata: Q650302
+  at: [48.4111, 22.2167]
+  register: Reformed
+  item: koha:189487
+  film: 4707846
+  onset: 1872-12-08
+  cause: epemirigy
+  kind: named
+  wave1: 6
+  wave2: null
+  images: [366, 367, 368]
+  note: >-
+    Varga Áron's daughter, 13, house 76, buried 9 Dec. Oct-Nov 1872 burials (entries 22-25, image 366) name no cholera.
+    "Epemirigy" is the period Hungarian name for cholera, written unglossed here (Mándok writes "epemirigy (cholera)");
+    the frozen term list omits it. Wave 1 is entries 27, 28, 30, 31 of 1872 and 1, 5 of 1873; a second epemirigy run
+    starts 9 Jul 1873 (image 368). Wave 2 not counted. Catholic entries (Mándok RC, koha:27303, images 347-349) name no
+    cholera to Mar 1873.
+- place: Eperjeske
+  wikidata: Q990032
+  at: [48.3453, 22.2139]
+  register: Reformed
+  item: koha:177628
+  film: 4707917
+  onset: 1872-12-29
+  cause: hirtelen kolera
+  kind: named
+  wave1: 3
+  wave2: null
+  images: [295, 297, 300]
+  note: >-
+    Márton Tivadar, student, 15, son of Márton Imre, died 29 Dec, buried 30 Dec; the residence cell names a second place
+    above Eperjeske and a long remark sits beside the entry, so residence is to be checked before the fit. Oct-Nov 1872
+    causes (image 295) name no cholera. Wave 1 adds Bátyi János, 3, house 33 ("ázsiai kolera", died 28 Jan 1873) and
+    Bátyi Zsuzsánna, 16, house 33 (kolera, 1 Feb). A large kolera run starts 22 Aug 1873 (image 300). Catholic entries
+    (Mándok RC, koha:27303, images 347-349) name no cholera to Mar 1873.
+- place: Gyulaháza
+  wikidata: Q613034
+  at: [48.1396, 22.1098]
+  register: Reformed
+  item: koha:178857
+  film: 4707924
+  onset: 1872-12-29
+  cause: cholera
+  kind: named
+  wave1: 21
+  wave2: null
+  images: [544, 545, 546, 547, 548, 549]
+  note: >-
+    Bárdi István, day labourer, 37, buried 29 Dec. Aug-Dec 1872 causes (images 544-545) name no cholera. Wave 1 is that
+    death, 12 of the first 16 entries of 1873 (2-15 Jan) and 8 more to 4 Feb (image 547); none Feb 6-Jun. Wave 2 opens
+    30 Jun 1873 (entry 44, image 548) and runs heavily through July-August (image 549); not counted.
+- place: Halász
+  wikidata: Q933442
+  at: [48.1333, 21.7583]
+  register: Reformed
+  item: koha:182141
+  film: 4707949
+  onset: 1872-12-09
+  cause: cholera
+  kind: named
+  wave1: 2
+  wave2: null
+  images: [582, 583, 584, 585]
+  note: >-
+    Kiss Mária, 30, and her daughter Kiss Zsófi, 4, died 9 Dec, buried 10 Dec, both "Cholera"; the next entry (Kiss
+    Julianna, infant, 10 Dec) gives another cause. Aug-Nov 1872 causes (images 582-583) and Jan-May 1873 (images
+    584-585) name no cholera.
+- place: Balsa
+  wikidata: Q612415
+  at: [48.1737, 21.5342]
+  register: Reformed
+  item: koha:176273
+  film: 4707652
+  onset: 1872-12-03
+  cause: cholera
+  kind: named
+  wave1: 1
+  wave2: null
+  images: [35, 36, 37]
+  note: >-
+    Man, 57, of Balsa, died 3 Dec, buried 4 Dec, "cholera" (entry 7 of 1872, image 35); 1872 has eight deaths and no
+    other cholera. Jan-Jun 1873 causes (image 36) name none; wave 2 runs 9 Jul - 11 Aug 1873 (image 37), not counted.
+- place: Kenézlő
+  wikidata: Q680020
+  at: [48.1982, 21.5295]
+  register: Reformed; Roman Catholic (Zalkod parish)
+  item: koha:69833; koha:42998
+  film: 4704195; 4665902
+  onset: 1872-11-27
+  cause: '" (ditto of "epemirigy")'
+  kind: named
+  wave1: 4
+  wave2: null
+  images: [231, 232, 499, 500]
+  note: >-
+    Catholic: Hornyák Ferenc, 7 days, died 27 Nov, buried 29 Nov, and Molnár Mária, 1 1/2, died 29 Nov, both ditto under
+    the Vis "epemirigy" entry of 28 Nov (image 499); ditto-only, so the first written Kenézlő cause is the Reformed boy,
+    12, born (Hernád)németi, died 12 Dec, "kolera", then Sipos András, 23, 14 Dec (image 231). Both dates fall in or
+    within 7 days of December. Reformed wave 2: four "kolera" 6-16 Aug 1873 (image 232); Catholic wave 2 unread, so not
+    counted.
+- place: Zalkod
+  wikidata: Q145130
+  at: [48.1852, 21.4593]
+  register: Roman Catholic
+  item: koha:42998
+  film: 4665902
+  onset: 1872-12-21
+  cause: Epemirigy és ...
+  kind: named
+  wave1: 2
+  wave2: null
+  images: [498, 499, 500, 501, 502]
+  note: >-
+    Takács Rozália, 22, of Zalkod, died 21 Dec, buried 22 Dec, "epemirigy" plus an unread second word; Béres Julianna,
+    26, died 23 Dec, "epemirigy". Sep-Nov 1872 Zalkod causes and Jan-Mar 1873 (images 501-502) name none. The parish
+    also covers Kenézlő's and Vis's Catholics. Reformed register not located.
+- place: Vis
+  wikidata: Q113686
+  at: [48.2179, 21.5046]
+  register: Roman Catholic (Zalkod parish)
+  item: koha:42998
+  film: 4665902
+  onset: 1872-11-28
+  cause: Epemirigy
+  kind: named
+  wave1: 5
+  wave2: null
+  images: [498, 499, 500, 501]
+  note: >-
+    Barcsa András, 6, of Vis, died 28 Nov, buried 30 Nov (image 499). Further "epemirigy" 31 Dec 1872 and 15, 21 and 30
+    Jan 1873 (images 500-501). An Oct 24 1872 Vis entry, man 70, reads "Chirul[?]" (image 498), not counted. Reformed
+    register not located.
+- place: Szalóka
+  wikidata: Q714466
+  at: [48.3725, 22.2719]
+  register: Roman Catholic (Mándok parish)
+  item: koha:27303
+  film: 4665467
+  onset: 1872-11-14
+  cause: cholera
+  kind: named
+  wave1: 2
+  wave2: null
+  images: [347, 348, 349]
+  note: >-
+    Schil Antal, 40, and a widow, 36, both of Szalóka, died 14 Nov, buried 15 Nov at Szalóka, "cholera" (image 348); no
+    earlier Szalóka cholera from Jun 1872 (image 347) and none Jan-May 1873. The physician dates Szalóka to 4 Nov from
+    railway workers. Reformed register not located.
+- place: Eszeny
+  wikidata: Q714502
+  at: [48.3928, 22.2731]
+  register: Roman Catholic (Mándok parish)
+  item: koha:27303
+  film: 4665467
+  onset: 1872-12-20
+  cause: cholera
+  kind: named
+  wave1: 1
+  wave2: null
+  images: [349, 350]
+  note: >-
+    Pikor Mária, wife of Danko György, 55, house 169, died 20 Dec, buried 21 Dec at Eszeny, "cholera" (image 349, entry
+    12). Its year is written 1873 but the entry stands among 8-18 Feb 1873 entries, so it is read as a late entry for 20
+    Dec 1872. Next Eszeny cholera 28 May 1873, a man, 34 (image 350). Reformed register not located.
+- place: Záhony
+  wikidata: Q246723
+  at: [48.4069, 22.1744]
+  register: Roman Catholic (Mándok parish)
+  item: koha:27303
+  film: 4665467
+  onset: 1872-11-28
+  cause: cholera
+  kind: named
+  wave1: 2
+  wave2: null
+  images: [348, 350]
+  note: >-
+    Román Imre, house 63, died 28 Nov, buried 29 Nov, "cholera" (image 348); a boy, 13, died 27 Jan 1873, "cholera"
+    (image 350). Not on the physician's list, so outside T1. Reformed register not located.
+- place: Rakamaz
+  wikidata: Q911541
+  at: [48.1175, 21.4778]
+  register: Roman Catholic
+  item: koha:31185
+  film: 7993785
+  onset: 1872-12-13
+  cause: epekór
+  kind: named
+  wave1: null
+  wave2: null
+  images: [270, 271, 272, 273, 274, 275]
+  note: >-
+    Szűcs Anna, 9, house 385, died 13 Dec, buried 14 Dec, "epekór" (image 271, entry 159). The same hand writes
+    "cholera" for two Nagyfalu deaths of 10 and 12 Dec and "epekór" for the rest of the run on images 271-275, so epekór
+    is read as its name for cholera. Entry 157 (Kozma Antal, "Rakamaz Nagyfalu", died 12 Dec, epekór, buried at
+    Nagyfalu) is counted to Nagyfalu. No epekór or cholera from 19 Sep to 11 Dec 1872 (images 270-271); "aszkór"
+    (wasting) is not counted. Wave 1 is many burials, not tallied.
+- place: Nagyfalu
+  wikidata: Q1028269
+  at: [48.092, 21.472]
+  register: Roman Catholic (Rakamaz parish); Reformed
+  item: koha:31185; koha:187431
+  film: 7993785; 4707825
+  onset: 1872-12-10
+  cause: cholera
+  kind: named
+  wave1: null
+  wave2: null
+  images: [270, 271, 272]
+  note: >-
+    Nagy József, 24, died 10 Dec, buried 12 Dec at Nagyfalu, "cholera" (image 271, entry 155); a child died 12 Dec,
+    "cholera"; epekór follows from 12 Dec (images 271-272). No earlier Nagyfalu cholera from 19 Sep 1872. Reformed
+    (koha:187431, film 4707825): one cholera burial, a woman of 21, died 21 Dec 1872 (image 414); none else Jan 1872 to
+    Jun 1873 (images 414-415).
+- place: Gáva
+  wikidata: Q48863900
+  at: [48.1253, 21.5606]
+  register: Roman Catholic; Reformed
+  item: koha:24623; koha:178730
+  film: 4610828; 4707660
+  onset: 1873-06-20
+  cause: epemirigy
+  kind: named
+  wave1: 0
+  wave2: null
+  images: [261, 262, 263, 264, 265, 266, 267, 300, 301, 302, 303]
+  note: >-
+    Roman Catholic: a Gáva man of 38, died 20 Jun 1873, buried 21 Jun, "epemirigy" (image 265, entry 32); epemirigy then
+    runs through July (images 265-267), not tallied. The only earlier epemirigy, 11 Jan 1873 (image 262, entry 5), is a
+    40-year-old mason whose origin and residence the register says are unknown, so not a resident. No other named cause
+    from 1 Oct 1872 (images 261-264). Reformed names no cholera anywhere in the window but writes "járvány" (epidemic)
+    for three residents dying 1 to 3 Jan 1873 and for runs from 7 Jun 1873 (images 301-303); under the rule these are
+    unnamed, so the wave-1 outbreak the Reformed entries show gets no named onset here, and this onset is a wave-2 date.
+    Reformed burials around them: 6 in Dec 1872 (image 300, entries 36-41).
+- place: Ó-Vencsellő
+  wikidata: Q48864708
+  at: [48.1691, 21.5433]
+  register: Reformed
+  item: koha:189443
+  film: 4707842
+  onset: 1873-07-10
+  cause: kolera
+  kind: named
+  wave1: 0
+  wave2: null
+  images: [64, 65]
+  note: >-
+    A resident boy, András, died 10 Jul 1873, buried 11 Jul, "kolera" (image 65, entry 14); kolera again 16 and 22-23
+    Jul (entries 16, 18, 19), not tallied. Oct 1872 to Jun 1873 (images 64-65) names weakness, stroke and enteritis
+    causes but no cholera and no vomiting-diarrhoea run. A small congregation: the film holds all books for 1868-1895.
+- place: Bercel
+  wikidata: Q1187137
+  at: [48.15, 21.65]
+  register: Reformed
+  item: koha:187366
+  film: 4707983
+  onset: 1873-07-06
+  cause: görcs-kolera
+  kind: named
+  wave1: 0
+  wave2: null
+  images: [478, 479, 480, 481, 482, 483, 484]
+  note: >-
+    Korpás Rozália, house 197, aged 43, died 6 Jul 1873, buried 7 Jul, "Görcs-kolera" (image 483, entry 22); a run of
+    "hányszékelés" (vomiting-purging) follows from 11 Jul (entries 24-32, images 483-484), not tallied. No named cause
+    from 1 Oct 1872 to Jun 1873 (images 478-483); 28 May 1873 reads "kelevény" (abscess), not kolera. The Catholic
+    register (koha:31551, film 4665482, images 439-443, one book for Bercel, Buj and Paszab) names no Bercel cholera
+    from Oct 1872 to late Jul 1873.
+- place: Buj
+  wikidata: Q851667
+  at: [48.0964, 21.6475]
+  register: Roman Catholic
+  item: koha:31551
+  film: 4665482
+  onset: 1873-07-21
+  cause: cholera
+  kind: named
+  wave1: 0
+  wave2: null
+  images: [438, 439, 440, 441, 442, 443]
+  note: >-
+    The Bercel parish book, Buj entries (images 438-443). János Barnák, Buj, aged 15, died 21 Jul 1873, buried in Buj 22
+    Jul, "cholera" (image 442, entry 24); cholera then runs through Aug (image 443, entries 28-45), not tallied. Entry
+    23, a Buj man dead of cholera 17 Jul and buried at Királytelek, appears marked a conscripted soldier, so not a death
+    at home. Oct 1872 to Jun 1873 names no cholera and no vomiting-diarrhoea run. The Reformed register (koha:176316,
+    film 4707911) agrees and is later: Oct-Dec 1872 (image 243) reads vérhas, vízkór, kelevény, himlő, no cholera; the
+    1873 book (image 286) names none until Dul Dániel, died 2 Aug 1873, "kholera" (entry 11), with kholera then running
+    to mid-Sep (images 286-287). The village onset is the earlier, Catholic date.
+- place: Tiszaladány
+  wikidata: Q1017574
+  at: [48.0635, 21.4143]
+  register: Reformed
+  item: koha:78780
+  film: 4703407
+  onset: 1872-12-15
+  cause: Epemirigy
+  kind: named
+  wave1: 3
+  wave2: null
+  images: [343, 344, 345, 346]
+  note: >-
+    Three children of Varga András, farmer, died 15 Dec (7), 16 Dec (16) and 20 Dec 1872 (18), all "epemirigy", buried
+    17-21 Dec (image 344, entries 27-29). Jul-Nov 1872 causes (sinlődés, hideglelés, kelevény, öregség) and Jan-May 1873
+    (image 345) name no cholera. Wave 2: epemirigy again from Jun 1873 (image 346), not tallied. The physician lists
+    Tiszaladány among the December villages.
+- place: Csobaj
+  wikidata: Q873840
+  at: [48.049, 21.3358]
+  register: Reformed
+  item: koha:64087
+  film: 4704139
+  onset: 1872-12-17
+  cause: Epemirigy
+  kind: named
+  wave1: 5
+  wave2: null
+  images: [237, 238, 285]
+  note: >-
+    Entry 31 (Tömör András) died 17 Dec 1872, buried 18 Dec, "epemirigy"; entries 33-34 died 18 and 19 Dec, both
+    epemirigy, and 1873 entries 1-2 died 1 Jan, both epemirigy (image 238). May-Nov 1872 causes (sinlődés, vízibetegség,
+    hideglelés, nem tudatik) name no cholera; Oct-Dec 1873 (image 285) none either. wave1 counts only those to 1 Jan
+    1873 read on image 238. The physician lists Csobaj among the December villages.
+- place: Szentmihály
+  wikidata: Q278017
+  at: [47.9511, 21.3689]
+  register: Roman Catholic; Reformed
+  item: koha:32204; koha:187446
+  film: 4620795; 4707830
+  onset: 1873-01-16
+  cause: epemirigy (cholera)
+  kind: named
+  wave1: 1
+  wave2: null
+  images: [283, 284, 285, 286, 287, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227]
+  note: >-
+    Catholic (images 283-287): entry 3 of 1873, Almási Erzsébet, 36, born Alpár (Abaúj), wife of Tomkovics András,
+    craftsman, of Szentmihály, died 16 Jan 1873, buried 17 Jan, "epemirigy (cholera)" (image 284); a single case.
+    Sep-Dec 1872 and Jan-mid Jul 1873 name no other cholera. Entry 24, Pongó György of Mezőkövesd, died 15 Jul at
+    Józsefháza puszta, "epemirigy (cholera)", noted as having come with companions, so a non-resident; residents follow
+    from 31 Jul (entry 30, "5 év lakos"). Reformed (images 216-227): entry 106, Kasó Mihály, 24, died 19 Jul 1873,
+    "choleratyphus", then "cholera" 24-26 Jul; no cholera Aug 1872 - mid Jul 1873, only three plain "hasmenés" deaths
+    7-11 Feb 1873 (image 223). Images list Catholic first, then Reformed. The physician puts Szentmihály in January
+    1873.
+- place: Mogyorós
+  wikidata: Q1186821
+  at: [48.3208, 22.2236]
+  register: Reformed
+  item: koha:187424
+  film: 4707988
+  onset: 1873-06-21
+  cause: kolera
+  kind: named
+  wave1: 0
+  wave2: 18
+  images: [302, 303, 304, 305]
+  note: >-
+    The physician's Mogyoróska, filed by FamilySearch as Mogyorós (Szabolcs), now Tiszamogyorós. Entry 10 of 1873, Csik
+    József, farmer, 29, died 21 Jun 1873, buried 22 Jun, "kolera" (image 303); then "colera"/"kolera" 26 Jun and daily
+    13 Jul to 14 Aug (images 303-304). Sep-Dec 1872 and Jan-early Jun 1873 name no cholera (images 302-303); none after
+    mid Aug (image 305). Wave-2 count is read from the cause column of images 303-304. The village's Catholics are filed
+    under Mándok RC (koha:27303), whose Mándok entry records only Mándok causes. The physician puts Mogyoróska in
+    December 1872.
+- place: Tiszaszentmárton
+  wikidata: Q1072276
+  at: [48.3833, 22.2333]
+  register: Reformed
+  item: koha:187443
+  film: 4707828
+  onset: 1872-12-13
+  cause: epemirigy
+  kind: named
+  wave1: 6
+  wave2: null
+  images: [197, 198, 199, 200]
+  note: >-
+    The physician's Szentmárton (December 1872). Entry 29 of 1872, Demeter József's son, 4, died 13 Dec, buried 15 Dec,
+    "Epemirigy" (image 197); then 14, 19 Dec and 19, 24, 31 Dec (images 197-198). Entry 28 carries a second epemirigy
+    line (Demeter József, 27, buried 15 Dec) whose death date and residence are unclear, so it is left out. Oct-early
+    Dec 1872 and Jan-May 1873 name no epemirigy (images 197-198). Wave 2 is a daily epemirigy run from about 21 Jun 1873
+    (entry 10) through early Aug (entries 10-53, images 198-200); its end and count are not read.
+- place: Báj
+  wikidata: Q1017859
+  at: [48.0645, 21.3133]
+  register: Reformed
+  item: koha:77597
+  film: 4703394
+  onset: 1873-01-07
+  cause: cholera
+  kind: named
+  wave1: 6
+  wave2: 0
+  images: [233, 234]
+  note: >-
+    The physician's Baj (Dada district, December 1872), filed by FamilySearch as Báj (Szabolcs), later Taktabáj. Entry 2
+    of 1873, Szalai (reading uncertain) János, farmer, 27, died 7 Jan, buried 9 Jan, "cholera"; then 10, 14, 28, 31 Jan
+    and 8 Feb (image 233). Jul-Dec 1872 entries 19-29 name no cholera (image 233); Apr 1873 to Mar 1874 entries name
+    none (images 233-234).
+- place: Ajak
+  wikidata: Q554250
+  at: [48.1836, 22.0481]
+  register: Reformed; Roman Catholic; Greek Catholic
+  item: koha:176176; koha:23550; koha:409900
+  film: 4707641; 4658984; 8205818
+  onset: 1872-12-10
+  cause: Kolera
+  kind: named
+  wave1: 2
+  wave2: null
+  images: [159, 160, 161, 434, 435, 436, 437, 438, 439, 440]
+  note: >-
+    Greek Catholic (film 8205818, Gregorian dates, no entry marked old style): entry 71 of 1872, Sinka Erzsébet, orphan,
+    11, Ajak, died 10 Dec, buried 11 Dec, "Kolera" (image 436); entry 19 of 1873, Ajak child, 3, 16 Feb, "kolera" (image
+    438); entry 25, 21 Feb, "kolera", place reads Ajak but buried at Kisvárda, not counted. Sep-Nov 1872 GC causes name
+    none (images 435-436), nor do Mar-Apr 1873 (image 440). The same register names kolera for Kisvárda from 6 Dec 1872
+    and Rozsály from 4 Jan 1873 (images 436-438), used when those places are read. Reformed (images 159-161): first
+    named 7 Jun 1873, Erőss Imre, herdsman, 32, "Kholera", then 20 cholera deaths to 22 Oct. Roman Catholic (film
+    4658984, images 434-440): first named 7 Jun 1873, entry 31, "kolerában halt meg"; its Nov 1872-Mar 1873 entries name
+    none. Wave 2 not totalled across registers. Jewish register unread.
+- place: Anarcs
+  wikidata: Q699189
+  at: [48.1833, 22.1167]
+  register: Reformed; Greek Catholic (Ajak, filial)
+  item: koha:176180; koha:409900
+  film: 4707642; 8205818
+  onset: 1873-06-19
+  cause: cholera
+  kind: named
+  wave1: 0
+  wave2: 20
+  images: [233, 234, 235, 236, 439, 440, 441, 442]
+  note: >-
+    Reformed (film 4707642): Oct-Dec 1872 and Jan-Jun 1873 causes name none (images 233, 235; image 234 re-shoots 235).
+    Entry 21 of 1873, resident, 73, died 19 Jun, "cholera" (image 235), then cholera/kolera in 20 of entries 21-43 to 3
+    Aug (images 235-236; entry 41's cause half legible, counted out). Greek Catholic register of Ajak: its Anarcs
+    entries Oct 1872-1 Jul 1873 name none (images 435-442); it names kolera for Ajak from 24 Jun and Kisrozsály from 27
+    Jun 1873 (image 442). Jewish register (one catalogue item) unread.
+- place: Apagy
+  wikidata: Q302032
+  at: [47.9573, 21.9363]
+  register: Reformed
+  item: koha:176248
+  film: 4707815
+  onset: 1873-08-06
+  cause: cholera
+  kind: named
+  wave1: 0
+  wave2: 33
+  images: [528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538]
+  note: >-
+    Reformed (film 4707815): Oct 1872-17 May 1873 causes name none (images 528-531). Entry 20 of 1873, resident, 40,
+    died 6 Aug, "cholera" (image 531), then cholera in 33 entries to 9 Sep (images 531-537; entries 42 and 64 Napkor
+    non-residents, not cholera); none from 10 Sep to 1 Dec (images 537-538). Civil and Jewish items unread.
+- place: Bácsaranyos
+  wikidata: Q775775
+  at: [48.2, 22.2667]
+  register: Roman Catholic; Greek Catholic; Reformed
+  item: koha:23594; koha:409904; koha:176251
+  film: 4665338; 8116498; 4707643
+  onset: 1872-12-29
+  cause: cholera
+  kind: named
+  wave1: 2
+  wave2: null
+  images: [462, 463, 464, 465, 466, 467, 299, 300, 301, 302, 303, 304, 305, 306, 179, 180, 181]
+  note: >-
+    Now part of Aranyosapáti, recorded as its 1873 part. Roman Catholic register of Kopócsapáti parish (film 4665338):
+    entry 39 of 1872, B. Aranyos, woman, 41, died 29 Dec, "cholera", buried 30 Dec (image 464); its Oct 1872-May 1873
+    entries otherwise name none (images 463-466); a Jul 1872 entry 25 may read kolera, outside the window. Greek
+    Catholic parish register (film 8116498, Gregorian, none marked old style): entry 7 of 1873, widow, 64, B. Aranyos,
+    died 7 Feb, "cholera" (image 301); Jul-Oct 1872 and Nov 1872-May 1873 otherwise none (images 299-301); the summer
+    run starts 22 Jun (entry 29, image 302) and runs to 4 Sep (images 302-306). Reformed (film 4707643): first "Cholera"
+    5 Aug 1873 (images 179-181); "cholerai időben" remarks not counted. The 29 Dec and 7 Feb deaths are isolated winter
+    entries, counted as named under the rule but flagged; the first summer run is 22 Jun 1873. Wave 2 not totalled
+    across registers.
+- place: Kopócsapáti
+  wikidata: Q102123766
+  at: [48.2163, 22.2585]
+  register: Greek Catholic; Roman Catholic; Reformed
+  item: koha:409904; koha:23594; koha:176251
+  film: 8116498; 4665338; 4707643
+  onset: 1873-05-11
+  cause: cholera
+  kind: named
+  wave1: 0
+  wave2: null
+  images: [299, 300, 301, 302, 303, 304, 305, 462, 463, 464, 465, 466, 467, 472, 314, 315, 316]
+  note: >-
+    Now part of Aranyosapáti, recorded as its 1873 part. Greek Catholic parish register (film 8116498): entry 20 of
+    1873, K. Apáti, man, 28, died 11 May, "cholera", doctor attended, buried 13 May (image 301); Jul 1872-early May 1873
+    none (images 299-301); then 3 Jun (entry 25, image 302) and dense cholera Jul-Aug (images 303-305). Roman Catholic
+    (film 4665338): Oct 1872-May 1873 none for K. Apáti (images 463-466) bar entry 21, 22 May, apparently cholera (image
+    466); then from 2 Jun (entry 24, image 467) to Sep (image 472). Reformed (film 4707643): Oct 1872-May 1873 none
+    (image 314); entry 9, 74, died 5 Jun, "Cholera", then cholera to 12 Aug, about 13 entries (images 315-316). The 11
+    May death precedes the June run by three weeks; counted as named under the rule, flagged.
+- place: Nyírbakta
+  wikidata: Q120497456
+  at: [47.9896, 22.0628]
+  register: Reformed; Greek Catholic
+  item: koha:176254; koha:413569
+  film: 4707645; 8205816
+  onset: 1873-08-10
+  cause: Kolera
+  kind: named
+  wave1: 0
+  wave2: null
+  images: [351, 353, 354, 317]
+  note: >-
+    Now part of Baktalórántháza, recorded as its 1873 part. Reformed (film 4707645): Jan-Jul 1873 causes smallpox,
+    decline, weakness (images 350-352); entry 24, Nyír-Bakta, child, died 10 Aug, "Kolera" (image 353); Kolera also 29,
+    30 Aug and 1 Sep (image 354). Greek Catholic vol. 6 (film 8205816): entry 82, Nyírbakta, man, 37, cholera, 22 or 23
+    Aug (image 317), more on 24 and 27 Aug. Wave 2 not totalled across registers.
+- place: Lorántháza
+  register: Reformed; Greek Catholic
+  item: koha:176254; koha:413569
+  film: 4707645; 8205816
+  onset: null
+  cause: null
+  kind: none
+  wave1: 0
+  wave2: 0
+  images: [350, 351, 352, 353, 354, 355, 314, 315, 316, 317]
+  note: >-
+    Now part of Baktalórántháza, recorded as its 1873 part. Reformed deaths Jan-Nov 1873 (images 350-355) name no
+    cholera for Lorántháza (smallpox in spring); Greek Catholic vol. 6 1873 deaths show no Lorántháza entries (images
+    314-317). December 1873 (image 356) not read.
+- place: Balkány
+  wikidata: Q755699
+  at: [47.7694, 21.8569]
+  register: Reformed
+  item: koha:176262
+  film: 4707644
+  onset: 1873-07-07
+  cause: Kolera
+  kind: named
+  wave1: 0
+  wave2: null
+  images: [249, 250, 251, 252, 253, 254, 255, 256]
+  note: >-
+    The only church register catalogued for Balkány. Entry 85 of 1873, Dobi Sándor, 4, died 7 Jul, "Kolera" (image 255);
+    Kolera again 8 and 17 Jul and 26-28 Aug (images 255-256). Oct 1872-Jun 1873 name none (images 249-255); "kelevény"
+    (abscess) entries are not cholera. Wave 2 not totalled.
+- place: Benk
+  wikidata: Q792973
+  at: [48.3, 22.2333]
+  register: Reformed
+  item: koha:176281
+  film: 4707647
+  onset: 1872-12-19
+  cause: Kolera
+  kind: named
+  wave1: 5
+  wave2: null
+  images: [235, 236]
+  note: >-
+    The only church register catalogued for Benk. Entry 15 of 1872, Oross András, child, 8, died 19 Dec, "Kolera";
+    Kolera also 21 and 26 Dec, then 1 and 10 Jan 1873 (image 235). Aug-Oct 1872 none (image 235). A summer run appears
+    from about 20 Jun 1873 (image 236), not totalled.
+- place: Berkesz
+  wikidata: Q793547
+  at: [48.1, 21.9833]
+  register: Reformed
+  item: koha:176293
+  film: 4707817
+  onset: 1873-06-12
+  cause: cholera
+  kind: named
+  wave1: 0
+  wave2: null
+  images: [357, 358, 359]
+  note: >-
+    The only church register catalogued for Berkesz. Entry 17 of 1873, Bann András, smallholder, 54, died 12 Jun,
+    "cholera" (image 359); cholera again 3 and 7 Jul and 2, 15 and 16 Aug (image 359). Oct 1872-May 1873 name none
+    (images 357-358). Wave 2 not totalled.
+- place: Besenyőd
+  wikidata: Q794003
+  at: [47.9667, 22.0167]
+  register: Reformed
+  item: koha:176300
+  film: 4707818
+  onset: 1873-07-29
+  cause: cholera
+  kind: named
+  wave1: 0
+  wave2: null
+  images: [359, 360, 361, 362]
+  note: >-
+    The only Christian register catalogued for Besenyőd (a Jewish item is excluded). Entry 21 of 1873, Tar Albert,
+    farmer, died 29 Jul, "cholera" (image 362); cholera again 31 Jul and 4, 5 and 6 Aug. Oct 1872-mid-Jul 1873 name none
+    (images 359-362). The register also enters Levelek residents, read under Levelek's own place.
+- place: Beszterec
+  register: Reformed
+  item: koha:176308
+  film: 4707650
+  onset: null
+  cause: null
+  kind: none
+  wave1: 0
+  wave2: 0
+  images: [238, 239, 240]
+  note: >-
+    The only church register catalogued for Beszterec. Oct 1872-Dec 1873 hold 15 burials, none naming cholera (11 Jul
+    1873 "kelevény", counted as not cholera) and no 7-day window with 3 deaths; 1873's last entry is 31 Oct and 1874's
+    first 27 Jan (images 238-240).
+- place: Bezdéd
+  wikidata: Q742840
+  at: [48.3667, 22.15]
+  register: Reformed; Roman Catholic
+  item: koha:187370; koha:27303
+  film: 4707744; 4659827
+  onset: 1872-12-24
+  cause: cholera
+  kind: named
+  wave1: 1
+  wave2: null
+  images: [490, 491, 492, 493, 494, 498, 64]
+  note: >-
+    Reformed entry 23 of 1872, Horváth József, Roma, 27, born Zsurk, living in Bezdéd, died 24 Dec, "cholera" (image
+    490). An isolated winter entry, counted as named under the rule but flagged: Jan-Jul 1873 name none (images 491-492)
+    and the summer run opens 31 Jul (a boy whose residence reads Mogyorós) and 1 Aug (a Bezdéd resident), continuing
+    into Sep (images 493-498). The RC film (image 64, entries Nov 1872-Sep 1873) first names cholera ("Kolera") on 6 Aug
+    1873. RC images are on film 4659827, Reformed on 4707744.
+- place: Biri
+  wikidata: Q608479
+  at: [47.8167, 21.85]
+  register: Greek Catholic
+  item: koha:413580
+  film: 8302760
+  onset: 1873-08-13
+  cause: cholera
+  kind: named
+  wave1: 0
+  wave2: 1
+  images: [219, 220, 221, 222, 223, 224]
+  note: >-
+    The only church register catalogued for Biri; it also enters Balkány and Perkedpuszta residents, read by each
+    entry's place. Entry 37 of 1873, Lukács Miklós, 78, born Bököny, living in Biri, died 13 Aug, "cholerás" (image
+    223); Balkány's first is 4 Aug. Oct 1872-5 Mar 1873 name none (images 220-222). Entries 19-32 (5 Mar-17 Jul 1873)
+    are not on the film, so an earlier Biri cholera death in that span cannot be excluded.
+- place: Bököny
+  wikidata: Q290145
+  at: [47.7333, 21.75]
+  register: Greek Catholic
+  item: koha:413601
+  film: 8520367
+  onset: 1873-08-28
+  cause: cholera
+  kind: named
+  wave1: 0
+  wave2: 3
+  images: [165, 166, 167, 168, 169]
+  note: >-
+    The only church register catalogued for Bököny. Entry 77 of 1873, Mihály, son of Hornyák László, 17, Bököny, died 28
+    Aug, "Kolera" (image 168); entry 80, Ulrszuj Mária, 40, died 28 Aug, "Kolera"; entry 91 (mid-Sep, 34) reads "Kolera"
+    less surely. Oct 1872-mid Aug 1873 name none (images 165-168). Entry 72 (22 Aug, "Kolera") is a girl from Sáros
+    county buried at Aba-puszta, a non-resident. Entry 139, entered after 31 Dec, is Vasas József, 18, "Kolera", 4 Aug,
+    buried 5 Aug at Debrecen (image 169): he died away from Bököny, so is not its onset.
+- place: Demecser
+  wikidata: Q903691
+  at: [48.1136, 21.92]
+  register: Reformed; Roman Catholic
+  item: koha:177599; koha:24102
+  film: 4707656; 4665877
+  onset: 1873-07-14
+  cause: Kholera
+  kind: named
+  wave1: 0
+  wave2: null
+  images: [418, 419, 420, 421, 422, 423, 424, 425, 523, 524, 525, 526, 527, 529, 530, 531, 532]
+  note: >-
+    Reformed entry 34 of 1873, Borbála, daughter of Gerő Péter, 9 1/2, Demecser, died 14 Jul, "Kholera", buried 15 Jul
+    (image 421); the next, entries 35-36, died 24-25 Jul, then nearly every burial to mid-Aug is cholera (images
+    421-425). Reformed Oct 1872-Jun 1873 name none (images 418-421); "Helevény", also written in 1872, is not cholera.
+    The Catholic parish also buries Bogdány, Székely and Kék: its first Demecser cholera is entry 44, Mitra Pál's wife,
+    37, died 25 Jul (RC image 529); RC Oct 1872-Jun 1873 name none (RC images 523-529). Wave-2 totals were not counted
+    past mid-Aug.
+- place: Dombrád
+  wikidata: Q908173
+  at: [48.2289, 21.9269]
+  register: Reformed
+  item: koha:177606
+  film: 4707657
+  onset: 1873-06-29
+  cause: cholera
+  kind: named
+  wave1: 0
+  wave2: null
+  images: [565, 566, 567, 568, 569, 570]
+  note: >-
+    Reformed entry 63 of 1873, Gombos József, 28, Dombrád, died 29 Jun, "cholera", buried 30 Jun with the authorities'
+    waiver of the 48-hour wait (image 570); entries 65, 67, 69 and 70 (4-12 Jul) also cholera. No cholera from Jul 1872
+    to entry 62 (20 Jun 1873; images 565-570). The only church register catalogued.
+# Unsampled, no 1872-73 register: Beregsurány (Bereg; koha:176289, film 4707649) has burials end 1858 (image 122),
+# resume 1874 (128); Budaábrány has only a Jewish register catalogued.

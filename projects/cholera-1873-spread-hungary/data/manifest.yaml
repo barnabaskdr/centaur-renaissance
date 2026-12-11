@@ -1,0 +1,168 @@
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 27, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00079/pdf/EPA03657_szabolcs_1873_27.pdf
+  file: dl/szabolcs_1873/27.pdf
+  fetched: 2026-12-07
+  size_kb: 3326
+  sha256: e1d0d8c41da717a3c1017dc8a10ca2fba506d5b5eac40a8ef51871fdd31b44db
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 28, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00080/pdf/EPA03657_szabolcs_1873_28.pdf
+  file: dl/szabolcs_1873/28.pdf
+  fetched: 2026-12-07
+  size_kb: 3440
+  sha256: e163171b95f36c81ec988c094dc414da457cd47ce6a69f15cf89c0d8b74e63c1
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 29, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00081/pdf/EPA03657_szabolcs_1873_29.pdf
+  file: dl/szabolcs_1873/29.pdf
+  fetched: 2026-12-07
+  size_kb: 3221
+  sha256: 4cb5a5acd72833e422e229581897ae4fa872e9aa8a42e3e224c5314a2cc91036
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 31, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00082/pdf/EPA03657_szabolcs_1873_31.pdf
+  file: dl/szabolcs_1873/31.pdf
+  fetched: 2026-12-07
+  size_kb: 3256
+  sha256: ef4b4586fd3b7c8b6596120713a9e0108a4ffce2ead18ce3ff948414e5b54e14
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 32, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00083/pdf/EPA03657_szabolcs_1873_32.pdf
+  file: dl/szabolcs_1873/32.pdf
+  fetched: 2026-12-07
+  size_kb: 3105
+  sha256: fe6ceb6b9ded91082963f89d4ad6280d2e8aa3cc90a3784ed95eab7cfe07aa14
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 33, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00084/pdf/EPA03657_szabolcs_1873_33.pdf
+  file: dl/szabolcs_1873/33.pdf
+  fetched: 2026-12-07
+  size_kb: 3070
+  sha256: 5d5d63369b4c7f356ef84865dad199c736c6bd6002b31d83fb6700f9d2536b16
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 34, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00085/pdf/EPA03657_szabolcs_1873_34.pdf
+  file: dl/szabolcs_1873/34.pdf
+  fetched: 2026-12-07
+  size_kb: 3313
+  sha256: 8277bbd922645e7b43ad13b44a2af1d1a88eee380cb90283727600a6560cfdc1
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 36, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00086/pdf/EPA03657_szabolcs_1873_36.pdf
+  file: dl/szabolcs_1873/36.pdf
+  fetched: 2026-12-07
+  size_kb: 3073
+  sha256: 5b7d6f2fe6f554d04a51fd3fd63649b7cfee2559cd58fd8b2ee21220832168b2
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 37, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00087/pdf/EPA03657_szabolcs_1873_37.pdf
+  file: dl/szabolcs_1873/37.pdf
+  fetched: 2026-12-07
+  size_kb: 3139
+  sha256: 56e15ad370682ef861f2473fa6ae95d985c7ca39442421d39949066942b51d05
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 38, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00088/pdf/EPA03657_szabolcs_1873_38.pdf
+  file: dl/szabolcs_1873/38.pdf
+  fetched: 2026-12-07
+  size_kb: 3130
+  sha256: c47eb7fef875a47b35249e2e48a5ae707dab4397c62052a028aa1e53dec084bc
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 39, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00089/pdf/EPA03657_szabolcs_1873_39.pdf
+  file: dl/szabolcs_1873/39.pdf
+  fetched: 2026-12-07
+  size_kb: 3088
+  sha256: 310f4c9f2e79609d75867b3f9a040db0de8c45f5e85e912fc3d99768eb2276ef
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 40, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00090/pdf/EPA03657_szabolcs_1873_40.pdf
+  file: dl/szabolcs_1873/40.pdf
+  fetched: 2026-12-07
+  size_kb: 3240
+  sha256: bb20d70100d75823b0a1e7f97ac9d6f559caeaeaf4983a97e7d6fe66d45512d0
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 41, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00091/pdf/EPA03657_szabolcs_1873_41.pdf
+  file: dl/szabolcs_1873/41.pdf
+  fetched: 2026-12-07
+  size_kb: 3192
+  sha256: 2e0fa32731a645f1258e620882b43dc5c9cc0eda5f023201698246464da5f5f6
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 42, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00092/pdf/EPA03657_szabolcs_1873_42.pdf
+  file: dl/szabolcs_1873/42.pdf
+  fetched: 2026-12-07
+  size_kb: 3358
+  sha256: 18c429592171a239322bacec3e519fb4123d74ecad52e14c0bd15759d4b000b0
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 43, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00093/pdf/EPA03657_szabolcs_1873_43.pdf
+  file: dl/szabolcs_1873/43.pdf
+  fetched: 2026-12-07
+  size_kb: 3341
+  sha256: 6d9aad1572cd5d842d4e8351fa709d9bfb9fad8b94f3d493cea5b2f07459824c
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 44, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00094/pdf/EPA03657_szabolcs_1873_44.pdf
+  file: dl/szabolcs_1873/44.pdf
+  fetched: 2026-12-07
+  size_kb: 3337
+  sha256: 81ec7ec8c501762e0028bc072a108100399d81dca31683b2ad63f43bdf968a65
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 45, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00095/pdf/EPA03657_szabolcs_1873_45.pdf
+  file: dl/szabolcs_1873/45.pdf
+  fetched: 2026-12-07
+  size_kb: 3409
+  sha256: 16bbbc54a2d06ea7631a6077445bba12208e882d9c128c5f5e0f64730aafc707
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 46, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00096/pdf/EPA03657_szabolcs_1873_46.pdf
+  file: dl/szabolcs_1873/46.pdf
+  fetched: 2026-12-07
+  size_kb: 3103
+  sha256: b41fccb29b335de60e66d57ce5e09408a9686d9414eeca91b4f13fec9c1e7545
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 47, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00097/pdf/EPA03657_szabolcs_1873_47.pdf
+  file: dl/szabolcs_1873/47.pdf
+  fetched: 2026-12-07
+  size_kb: 3244
+  sha256: b00d1514b8980aa95dec52d5e68bbade56bb8c62c5c334b8c4958cad1a214dcb
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 48, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00098/pdf/EPA03657_szabolcs_1873_48.pdf
+  file: dl/szabolcs_1873/48.pdf
+  fetched: 2026-12-07
+  size_kb: 3229
+  sha256: 8bbe4aff773660c5f9107942638230d9589cb28af4db8275c3d2984d6a420e87
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 49, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00099/pdf/EPA03657_szabolcs_1873_49.pdf
+  file: dl/szabolcs_1873/49.pdf
+  fetched: 2026-12-07
+  size_kb: 2969
+  sha256: 53e1bc700284dc1096ae9ca1601adb5726fc089b7e071912768f4d25409457be
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 50, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00100/pdf/EPA03657_szabolcs_1873_50.pdf
+  file: dl/szabolcs_1873/50.pdf
+  fetched: 2026-12-07
+  size_kb: 3208
+  sha256: b4203f5b3e909f121d636e1d93e3e07ee033c7f6fa49702abd228e1953e206fe
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 51, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00101/pdf/EPA03657_szabolcs_1873_51.pdf
+  file: dl/szabolcs_1873/51.pdf
+  fetched: 2026-12-07
+  size_kb: 3122
+  sha256: f30a0cc38e755b2af4230bb6c4c70c37e4f7bad6402fa04d3405801fc86e4846
+- name: Szabolcs (weekly, Nyíregyháza) 1873 no. 52, EPA 03657 scan
+  url: https://epa.oszk.hu/03600/03657/00102/pdf/EPA03657_szabolcs_1873_52.pdf
+  file: dl/szabolcs_1873/52.pdf
+  fetched: 2026-12-07
+  size_kb: 3182
+  sha256: d6dd45777397a0d3890f075a90293b8eb3e50b1ad3e2b803cfbbb2b899869a53
+- name: Natural Earth 1:10m admin_0_boundary_lines_land, v5.1.2, public domain
+  url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_boundary_lines_land.geojson
+  file: dl/basemap/ne_10m_admin_0_boundary_lines_land.geojson
+  fetched: 2026-12-11
+  size_kb: 2231
+  sha256: 74d9c16229c095fde65943a9919e337682f044bcebccb120764f38edf3b70f4a
+- name: Natural Earth 1:10m rivers_lake_centerlines, v5.1.2, public domain
+  url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_rivers_lake_centerlines.geojson
+  file: dl/basemap/ne_10m_rivers_lake_centerlines.geojson
+  fetched: 2026-12-11
+  size_kb: 7136
+  sha256: bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a
+- name: Natural Earth 1:10m lakes, v5.1.2, public domain
+  url: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_lakes.geojson
+  file: dl/basemap/ne_10m_lakes.geojson
+  fetched: 2026-12-11
+  size_kb: 4925
+  sha256: 2d036f53dedec578001c5c30c2959ee7d4eebc1306900fa4367c49929ec8f2d9
+- name: Natural Earth 1:10m shaded relief SR_HR, public domain, cropped by fetch_basemap.py to the map frame
+  url: https://naciscdn.org/naturalearth/10m/raster/SR_HR.zip
+  file: dl/basemap/relief_sr_hr.png
+  fetched: 2026-12-11
+  size_kb: 131
+  sha256: 841681eddf4a5c823a89f2607241dcf6ed898c3c532c05de23ceeaa008528c82

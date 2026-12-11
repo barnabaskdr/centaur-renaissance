@@ -1,0 +1,70 @@
+# Dated summer-1873 cholera reports for Szabolcs places, read from the weekly Szabolcs (nos. 27-52, data/manifest.yaml).
+# A check set beside the frozen sample, never sample rows: none gives a day-dated village onset.
+# read: eye = checked on a 300 dpi crop; ocr = the reader's wording matches the scan's own OCR text;
+# reader = a page-image transcription not rechecked, so its wording and numbers are provisional.
+- place: Pátroha
+  issue: 31
+  page: 3
+  dated: 1873-07-20
+  said: epidemic ending after 74 deaths; no patient left (letter dated Pátroha, 20 July)
+  read: eye
+- place: Pátroha
+  issue: 28
+  page: 3
+  dated: null
+  said: raged for some weeks; patients in Thass (Tass?) named beside Pátroha's
+  read: reader
+- place: Nagykálló
+  issue: 29
+  page: 3
+  dated: 1873-07-15
+  said: the secondary school's closing exams held only briefly on the 15th because of the epidemic
+  read: reader
+- place: Kisvárda district
+  issue: 32
+  page: 2
+  dated: 1873-07-29
+  said: spread so widely in recent days that hardly four or five communes are free of it; now heavy in Ajak (letter dated Berencs, 29 July)
+  read: ocr
+- place: Szabolcs county
+  issue: 32
+  page: 3
+  dated: 1873-07-30
+  said: alispán's order no. 4058 bans fairs because of the ruling epidemic
+  read: reader
+- place: Nyírbakta district
+  issue: 34
+  page: 3
+  dated: 1873-08-06
+  said: district physician Braun Fülöp's letter says the epidemic has entered his district; aid named for Petneháza and Ibrony
+  read: reader
+- place: Nyírbakta
+  issue: 39
+  page: 3
+  dated: 1873-08-21
+  said: the fair due on 21 August banned because of the epidemic, moved to 9 October
+  read: reader
+- place: Mándok
+  issue: 36
+  page: 2
+  dated: 1873-08-31
+  said: epidemic waning after 126 deaths among about 2,509 souls; a few cases left (letter dated Mándok, 31 August)
+  read: eye
+- place: Nyíregyháza
+  issue: 37
+  page: 2
+  dated: 1873-09-10
+  said: patients fell from 95 to 41 between 6 and 10 September; about 400 dead so far
+  read: ocr
+- place: Nyíregyháza
+  issue: 38
+  page: 4
+  dated: 1873-09-19
+  said: no cholera patient reported in the town on the 19th
+  read: reader
+- place: Nagykálló
+  issue: 38
+  page: 3
+  dated: 1873-09-19
+  said: the epidemic has gone (school notice dated 19 September)
+  read: reader

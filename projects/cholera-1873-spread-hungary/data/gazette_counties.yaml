@@ -1,0 +1,75 @@
+# Hand transcription of the county rows of Budapesti Közlöny Melléklapja, 1873-12-28 (7/52), page 412, under
+# docs/county_gazette_rule.md. `printed` is the row's name as set; `county` is the name gazette_towns.yaml uses where
+# it has the unit; `seat` is the 1873 seat geocoded for the test; `onset` reads months 10-12 as 1872; `ceased` is null
+# where the row prints a dash. Fogaras and Nagysink print no onset; the Military Frontier is kept but not fitted.
+- {printed: "Bihar vármegye", county: Bihar, seat: Nagyvárad, onset_printed: "16/6", onset: 1873-06-16, ceased: null}
+- {printed: "Borsod", county: Borsod, seat: Miskolc, onset_printed: "15/11", onset: 1872-11-15, ceased: null}
+- {printed: "Csanád", county: Csanád, seat: Makó, onset_printed: "14/5", onset: 1873-05-14, ceased: null}
+- {printed: "Csongrád", county: Csongrád, seat: Szentes, onset_printed: "2/12", onset: 1872-12-02, ceased: 1873-09-17}
+- {printed: "Doboka", county: Doboka, seat: Szamosújvár, onset_printed: "27/6", onset: 1873-06-27, ceased: 1873-10-23}
+- {printed: "Esztergom", county: Esztergom, seat: Esztergom, onset_printed: "26/11", onset: 1872-11-26, ceased: null}
+- {printed: "Fejér", county: Fejér, seat: Székesfehérvár, onset_printed: "30/10", onset: 1872-10-30, ceased: 1873-10-16}
+- {printed: "Felső-Fehér vármegye", county: Felső-Fehér, seat: Erzsébetváros, onset_printed: "28/8", onset: 1873-08-28, ceased: null}
+- {printed: "Gömör", county: Gömör, seat: Rimaszombat, onset_printed: "18/11", onset: 1872-11-18, ceased: null}
+- {printed: "Győr", county: Győr, seat: Győr, onset_printed: "14/7", onset: 1873-07-14, ceased: null}
+- {printed: "Heves", county: Heves, seat: Eger, onset_printed: "6/11", onset: 1872-11-06, ceased: 1873-10-20}
+- {printed: "Hont", county: Hont, seat: Ipolyság, onset_printed: "13/1", onset: 1873-01-13, ceased: null}
+- {printed: "Hunyad", county: Hunyad, seat: Déva, onset_printed: "29/6", onset: 1873-06-29, ceased: 1873-10-06}
+- {printed: "Kolozs", county: Kolozs, seat: Kolozsvár, onset_printed: "23/6", onset: 1873-06-23, ceased: null}
+- {printed: "Komárom", county: Komárom, seat: Komárom, onset_printed: "14/11", onset: 1872-11-14, ceased: 1873-10-05}
+- {printed: "Közép-Szolnok", county: Közép-Szolnok, seat: Zilah, onset_printed: "23/6", onset: 1873-06-23, ceased: null}
+- {printed: "Küküllő", county: Küküllő, seat: Erzsébetváros, onset_printed: "2/8", onset: 1873-08-02, ceased: null}
+- {printed: "Krassó", county: Krassó, seat: Lugos, onset_printed: "6/6", onset: 1873-06-06, ceased: null}
+- {printed: "Kraszna", county: Kraszna, seat: Szilágysomlyó, onset_printed: "21/6", onset: 1873-06-21, ceased: 1873-09-18}
+- {printed: "Liptó", county: Liptó, seat: Liptószentmiklós, onset_printed: "17/11", onset: 1872-11-17, ceased: null}
+- {printed: "Marmaros", county: Máramaros, seat: Máramarossziget, onset_printed: "14/9", onset: 1873-09-14, ceased: null}
+- {printed: "Moson", county: Moson, seat: Magyaróvár, onset_printed: "19/11", onset: 1872-11-19, ceased: null}
+- {printed: "Nógrád", county: Nógrád, seat: Balassagyarmat, onset_printed: "3/11", onset: 1872-11-03, ceased: null}
+- {printed: "Nyitra", county: Nyitra, seat: Nyitra, onset_printed: "2/11", onset: 1872-11-02, ceased: null}
+- {printed: "Pest", county: Pest-Pilis-Solt-Kiskun, seat: Pest, onset_printed: "22/10", onset: 1872-10-22, ceased: null}
+- {printed: "Pozsony", county: Pozsony, seat: Pozsony, onset_printed: "4/12", onset: 1872-12-04, ceased: null}
+- {printed: "Sáros", county: Sáros, seat: Eperjes, onset_printed: "12/11", onset: 1872-11-12, ceased: 1873-09-28}
+- {printed: "Somogy", county: Somogy, seat: Kaposvár, onset_printed: "25/7", onset: 1873-07-25, ceased: 1873-10-06}
+- {printed: "Sopron", county: Sopron, seat: Sopron, onset_printed: "4/12", onset: 1872-12-04, ceased: null}
+- {printed: "Szabolcs", county: Szabolcs, seat: Nagykálló, onset_printed: "4/11", onset: 1872-11-04, ceased: 1873-10-12}
+- {printed: "Szatmár", county: Szatmár, seat: Nagykároly, onset_printed: "18/11", onset: 1872-11-18, ceased: null}
+- {printed: "Szepes", county: Szepes, seat: Lőcse, onset_printed: "19/11", onset: 1872-11-19, ceased: null}
+- {printed: "Temes", county: Temes, seat: Temesvár, onset_printed: "30/11", onset: 1872-11-30, ceased: null}
+- {printed: "Tolna", county: Tolna, seat: Szekszárd, onset_printed: "3/11", onset: 1872-11-03, ceased: 1873-10-10}
+- {printed: "Torna", county: Torna, seat: Torna, onset_printed: "26/6", onset: 1873-06-26, ceased: 1873-10-09}
+- {printed: "Torda", county: Torda, seat: Torda, onset_printed: "15/12", onset: 1872-12-15, ceased: 1873-10-25}
+- {printed: "Torontál", county: Torontál, seat: Nagybecskerek, onset_printed: "29/5", onset: 1873-05-29, ceased: null}
+- {printed: "Trencsén", county: Trencsén, seat: Trencsén, onset_printed: "26/12", onset: 1872-12-26, ceased: null}
+- {printed: "Turócz", county: Turóc, seat: Turócszentmárton, onset_printed: "8/12", onset: 1872-12-08, ceased: null}
+- {printed: "Ugocsa", county: Ugocsa, seat: Nagyszőlős, onset_printed: "12/11", onset: 1872-11-12, ceased: 1873-10-08}
+- {printed: "Ung", county: Ung, seat: Ungvár, onset_printed: "2/11", onset: 1872-11-02, ceased: null}
+- {printed: "Vas", county: Vas, seat: Szombathely, onset_printed: "7/7", onset: 1873-07-07, ceased: null}
+- {printed: "Veszprém", county: Veszprém, seat: Veszprém, onset_printed: "6/7", onset: 1873-07-06, ceased: null}
+- {printed: "Zala", county: Zala, seat: Zalaegerszeg, onset_printed: "26/9", onset: 1873-09-26, ceased: null}
+- {printed: "Zaránd", county: Zaránd, seat: Körösbánya, onset_printed: "8/7", onset: 1873-07-08, ceased: 1873-09-12}
+- {printed: "Zemplén", county: Zemplén, seat: Sátoraljaújhely, onset_printed: "5/11", onset: 1872-11-05, ceased: null}
+- {printed: "Zólyom", county: Zólyom, seat: Besztercebánya, onset_printed: "26/11", onset: 1872-11-26, ceased: null}
+- {printed: "A XVI. szep. városi kerület", county: XVI szepesi város, seat: Igló, onset_printed: "21/11", onset: 1872-11-21, ceased: null}
+- {printed: "Aranyos szék", county: Aranyosszék, seat: Felvinc, onset_printed: "5/7", onset: 1873-07-05, ceased: 1873-09-18}
+- {printed: "Beszterce vidék", county: Beszterce vidék, seat: Beszterce, onset_printed: "17/7", onset: 1873-07-17, ceased: null}
+- {printed: "Brassó", county: Brassó, seat: Brassó, onset_printed: "28/7", onset: 1873-07-28, ceased: null}
+- {printed: "Csik szék", county: Csíkszék, seat: Csíkszereda, onset_printed: "3/8", onset: 1873-08-03, ceased: null}
+- {printed: "Fogaras vidék", county: Fogarasföld, seat: Fogaras, onset_printed: "", onset: null, ceased: null}
+- {printed: "Hajdu kerület", county: Hajdú, seat: Hajdúböszörmény, onset_printed: "14/7", onset: 1873-07-14, ceased: null}
+- {printed: "Három szék", county: Háromszék, seat: Sepsiszentgyörgy, onset_printed: "5/8", onset: 1873-08-05, ceased: 1873-09-11}
+- {printed: "Jászkun-kerület", county: Jászkun, seat: Jászberény, onset_printed: "27/10", onset: 1872-10-27, ceased: null}
+- {printed: "Karánsebesi kerület", county: Karánsebesi kerület, seat: Karánsebes, onset_printed: "20/6", onset: 1873-06-20, ceased: 1873-09-20}
+- {printed: "Kőhalom szék", county: Kőhalomszék, seat: Kőhalom, onset_printed: "18/8", onset: 1873-08-18, ceased: null}
+- {printed: "Kővár vidék", county: Kővár vidék, seat: Nagysomkút, onset_printed: "5/12", onset: 1872-12-05, ceased: 1873-10-21}
+- {printed: "Marosszék", county: Marosszék, seat: Marosvásárhely, onset_printed: "18/1", onset: 1873-01-18, ceased: null}
+- {printed: "Medgyes", county: Medgyesszék, seat: Medgyes, onset_printed: "3/8", onset: 1873-08-03, ceased: null}
+- {printed: "Nagykikinda kerület", county: Nagykikindai kerület, seat: Nagykikinda, onset_printed: "1/8", onset: 1873-08-01, ceased: null}
+- {printed: "Nagysink szék", county: Nagysinkszék, seat: Nagysink, onset_printed: "", onset: null, ceased: null}
+- {printed: "Naszód vidék", county: Naszód vidék, seat: Naszód, onset_printed: "12/7", onset: 1873-07-12, ceased: null}
+- {printed: "Segesvár szék", county: Segesvárszék, seat: Segesvár, onset_printed: "22/8", onset: 1873-08-22, ceased: null}
+- {printed: "Szászsebes szék", county: Szászsebesszék, seat: Szászsebes, onset_printed: "27/8", onset: 1873-08-27, ceased: 1873-10-06}
+- {printed: "Szászváros", county: Szászvárosszék, seat: Szászváros, onset_printed: "19/7", onset: 1873-07-19, ceased: null}
+- {printed: "Szeben", county: Szebenszék, seat: Nagyszeben, onset_printed: "27/7", onset: 1873-07-27, ceased: null}
+- {printed: "Szerdahely szék", county: Szerdahelyszék, seat: Szerdahely, onset_printed: "23/8", onset: 1873-08-23, ceased: null}
+- {printed: "Udvarhely szék", county: Udvarhelyszék, seat: Székelyudvarhely, onset_printed: "18/8", onset: 1873-08-18, ceased: null}
+- {printed: "Volt magyar határőrvidék", county: Military Frontier, seat: null, onset_printed: "22/11", onset: 1872-11-22, ceased: 1873-07-07}

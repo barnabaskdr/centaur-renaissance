@@ -1,0 +1,474 @@
+- probe: cms-muon-pair-anomaly-search
+  id: '2502.14036'
+  retrieved: 2026-12-10
+  depth: full
+  claim: Non-CMS team rediscovered anti-isolated Upsilon in the 2016H DoubleMuon NanoAOD record (8.7 fb-1) with CATHODE, 1.6σ to 5.7σ at 7.5% FPR and 6.4σ with likelihood reweighting; released a benchmark dataset; published PRL 135, 021902
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: '1902.04222'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: pT-enhanced dimuon resonance search 14-66 GeV on 7 TeV open data; says a 13 TeV version would gain about 10x in sensitivity; PRD 100, 015021
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '2609.06686'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Normalizing-flow unsupervised AD on a CMS Open Data dijet sample, no new-physics claim
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: '2607.13771'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Mono-Z flow search on 2015D open data, 2.32 fb-1
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '2606.17569'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Time-modulated Z' dimuon search on 2016 Run G, 7.54 fb-1; published Phys. Rev. D (doi 10.1103/w7cw-b316), a PRD comparable for an open-data dimuon search
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '2107.11405'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Outsider open-data limits (soft displaced vertices, 8 TeV) stronger than collaboration 8 TeV results
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '2005.01598'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: ALAD anomaly detection rediscovers top in 8 TeV open data
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '1704.05842'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Thaler group jet-substructure studies with CMS Open Data (title from API listing)
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '1908.08542'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Exploring the space of jets with CMS Open Data (title from API listing)
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '2412.03747'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: CMS full-Run-2 model-agnostic dijet resonance search with anomalous substructure, 1.8-6 TeV, five AD methods
+  role: limit
+- probe: cms-muon-pair-anomaly-search
+  id: '2509.13635'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: CMS X to H plus anomalous jet search, 138 fb-1
+  role: limit
+- probe: cms-muon-pair-anomaly-search
+  id: '2609.31739'
+  retrieved: 2026-12-10
+  depth: full
+  claim: 'CMS proceedings: weak supervision on event-level observables is being pursued within CMS in a prompt dimuon-plus-X final state on the scouting stream (full text, read 2026-12-08); AXOL1TL and CICADA ran in L1 in 2024; the main scoop risk, though not on displaced pairs'
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: '2502.09770'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: ATLAS weakly supervised dijet resonance AD search, 139 fb-1
+  role: limit
+- probe: cms-muon-pair-anomaly-search
+  id: '2307.01612'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: ATLAS autoencoder AD in lepton-triggered two-body masses (jet, b-jet, lepton, photon), 140 fb-1
+  role: limit
+- probe: cms-muon-pair-anomaly-search
+  id: '2508.19778'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: ATLAS unsupervised AD in four-or-more-lepton final states, 140 fb-1
+  role: limit
+- probe: cms-muon-pair-anomaly-search
+  id: '2505.01634'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: ATLAS semi-visible jets with an AD region, 140 fb-1
+  role: limit
+- probe: cms-muon-pair-anomaly-search
+  id: '2512.13787'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Weakly supervised AD p-values are miscalibrated when training and testing on the same data; k-folding balances calibration and sensitivity
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: '2604.20965'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: Kitchen-sink observable sets (EFPs plus subjettiness) are the most broadly sensitive for CWoLa hunting
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: '2509.08535'
+  retrieved: 2026-10-19
+  depth: abstract
+  claim: LLM agent teams match state-of-the-art AD on the LHC Olympics simulated benchmark
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: '2504.13249'
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: Di-object plus X weakly supervised anomaly detection with event-level phase-space variables, shown on di-tau and di-mu plus X simulation
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: '2512.20395'
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: CMS describes its five dijet anomaly-detection methods and a label-free boosted-top rediscovery in 13 TeV data
+  role: limit
+- probe: cms-muon-pair-anomaly-search
+  id: '2605.31103'
+  retrieved: 2026-10-20
+  depth: abstract
+  claim: Review of model-agnostic search strategies, their pitfalls, validation and interpretation
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: '2601.17126'
+  retrieved: 2026-11-17
+  depth: full
+  claim: EveNet reruns the anti-isolated Upsilon benchmark on 2016 DoubleMuon with a pretrained model (7.6 sigma against 6.4); no mass scan, no extra object
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: '2601.21361'
+  retrieved: 2026-11-17
+  depth: abstract
+  claim: ATLAS inclusive prompt-dimuon resonance search at 35-75 GeV on 140 fb-1, Gaussian-process background, no anomaly detection
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '2109.00546'
+  retrieved: 2026-11-24
+  depth: abstract
+  claim: CATHODE, the outer-density-estimation weak-supervision method the scan implements
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: '1007.1727'
+  retrieved: 2026-11-24
+  depth: abstract
+  claim: Cowan, Cranmer, Gross and Vitells's asymptotic significance formula used for each window
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: '2112.13769'
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: CMS scouting-stream search for long-lived particles decaying to muon pairs (JHEP 04 (2022) 062), a displaced dimuon precedent
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '2205.08582'
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: CMS displaced dimuon search, 2016 and 2018 data at 97.6 fb-1 (JHEP 05 (2023) 228); limits are branching fractions for named models, so not comparable without that model's efficiency
+  role: limit
+- probe: cms-muon-pair-anomaly-search
+  id: '1910.06926'
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: LHCb search for A' to muon pairs, prompt and displaced (PRL 124 041801)
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '1710.02867'
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: LHCb dark-photon search in 13 TeV collisions (PRL 120 061801)
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '1705.07057'
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: Masked autoregressive flow, the density estimator the scan trains
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: '1502.03509'
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: MADE, the masked autoencoder inside each flow layer (PMLR 37, 881)
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: '2309.13111'
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: Tree-based weakly supervised anomaly detection (PRD 109 034033), the classifier variant the scan uses
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1088/1742-6596/1525/1/012038
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: The NanoAOD event format the data come in
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: '2104.01927'
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: CMS 2015-2016 luminosity measurement (EPJC 81 800), the normalisation of visible cross-sections
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.7483/OPENDATA.CMS.UZD7.Z50M
+  retrieved: 2026-11-30
+  depth: full
+  claim: The 2016H DoubleMuon NanoAOD record scanned (CERN Open Data record 30555)
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevD.108.035036
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Weakly supervised dark-jet displaced-vertex search, simulation only"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevLett.121.241803
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "CWoLa hunting: sliding signal region with sidebands"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1007/JHEP10(2017)174
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Classification without labels on mixed samples"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevD.101.075042
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "ANODE density-estimation anomaly detection"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1088/1361-6633/ac36b9
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "LHC Olympics 2020 anomaly-detection challenge"
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevLett.125.131801
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "ATLAS weakly supervised dijet resonance search on data"
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevD.107.114012
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "LaCATHODE: classifier cuts can sculpt the mass spectrum"
+  role: limit
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1140/epjc/s10052-010-1470-8
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Look-elsewhere trial factors"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1088/1361-6471/ab4574
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "LLP review"
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1007/JHEP05(2024)047
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "CMS Run-3 displaced dimuon search"
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevD.99.012001
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "ATLAS displaced dimuon vertex search"
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1088/1748-0221/13/06/P06015
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "CMS muon reconstruction and identification"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1088/1748-0221/12/01/P01020
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "CMS trigger system"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1088/1748-0221/3/08/S08004
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "CMS detector"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.7483/OPENDATA.CMS.ZQS3.LGLP
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Run2016G DoubleMuon NanoAOD record"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 1912.01703
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "PyTorch"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 2603.23593
+  retrieved: 2026-11-30
+  depth: abstract
+  claim: "Foundation-model anomaly in 2016 CMS open dijets"
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1007/JHEP03(2026)189
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: CMS Collaboration, *Search for low-mass hidden-valley dark showers with non-prompt muon pairs in proton-proton collisions at √s = 13 TeV*, J. High Energy Phys. 03, 189 (2026),"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1007/JHEP11(2026)004
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: CMS Collaboration, *Search for long-lived particles decaying into muons in proton-proton collisions at √s = 13.6 TeV using data scouting*, J. High Energy Phys. 11, 004 (2026),"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.3204/PUBDB-2026-03554
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: CMS Collaboration, *Search for long-lived heavy neutral leptons in signatures with one prompt muon and a secondary vertex formed by two non-prompt muons in proton-proton collisions"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1007/JHEP04(2022)062
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: CMS Collaboration, *Search for long-lived particles decaying into muon pairs in proton-proton collisions at √s = 13 TeV collected with a dedicated high-rate data stream*, J. High E"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1007/JHEP05(2023)228
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: CMS Collaboration, *Search for long-lived particles decaying to a pair of muons in proton-proton collisions at √s = 13 TeV*, J. High Energy Phys. 05, 228 (2023),"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevLett.124.041801
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: LHCb Collaboration, *Search for A′→μ⁺μ⁻ decays*, Phys. Rev. Lett. 124, 041801 (2020),"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevLett.120.061801
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: LHCb Collaboration, *Search for dark photons produced in 13 TeV pp collisions*, Phys. Rev. Lett. 120, 061801 (2018),"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevD.106.055006
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: A. Hallin, J. Isaacson, G. Kasieczka, C. Krause, B. Nachman, T. Quadfasel, M. Schlaffer, D. Shih and M. Sommerhalder, *Classifying anomalies through outer density estimation*, Phys"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1088/1361-6633/add762
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: CMS Collaboration, *Model-agnostic search for dijet resonances with anomalous jet substructure in proton–proton collisions at √s = 13 TeV*, Rep. Prog. Phys. 88, 067802 (2025),"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/2yq5-vj59
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: ATLAS Collaboration, *Weakly supervised anomaly detection for resonant new physics in the dijet final state using proton-proton collision data at √s = 13 TeV with the ATLAS detecto"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/rk29-518p
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: L. Brennan, T. A. Vami, O. Amram et al., *Weakly supervised anomaly detection with event-level variables*, Phys. Rev. D 112, 055040 (2025),"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/vvv3-5kkl
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: R. Gambhir, R. Mastandrea, B. P. Nachman and J. Thaler, *Isolating unisolated Upsilons with anomaly detection in CMS open data*, Phys. Rev. Lett. 135, 021902 (2025),"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevD.100.015021
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: C. Cesarotti, Y. Soreq, M. J. Strassler, J. Thaler and W. Xue, *Searching in CMS open data for dimuon resonances with substantial transverse momentum*, Phys. Rev. D 100, 015021 (20"
+  role: competitor
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1140/epjc/s10052-021-09538-2
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: CMS Collaboration, *Precision luminosity measurement in proton-proton collisions at √s = 13 TeV in 2015 and 2016 at CMS*, Eur. Phys. J. C 81, 800 (2021),"
+  role: data
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevD.109.034033
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: T. Finke, M. Hein, G. Kasieczka, M. Krämer, A. Mück, P. Prangchaikul, T. Quadfasel, D. Shih and M. Sommerhalder, *Tree-based algorithms for weakly supervised anomaly detection*, Ph"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1140/epjc/s10052-011-1554-0
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: G. Cowan, K. Cranmer, E. Gross and O. Vitells, *Asymptotic formulae for likelihood-based tests of new physics*, Eur. Phys. J. C 71, 1554 (2011),"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1038/s42256-026-01322-9
+  retrieved: 2026-11-30
+  depth: title
+  claim: "Cited in the draft: T.-H. Hsu et al., *Foundation model for particle collision data analysis*, Nat. Mach. Intell. 8, 1682 (2026),"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: '2504.12161'
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: Search for h125 to two light pseudoscalars in the 2μ2c final state on 2016 CMS open data, with limits; published JHEP 09 (2025) 096; the bar a named-model open-data limit meets
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '2404.04138'
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: Sparks in the dark, a density-tree signal-region method; published SciPost Phys. 18, 080 (2025)
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '2609.38189'
+  retrieved: 2026-12-07
+  depth: abstract
+  claim: Continuous event weighting framework for resonance searches using auxiliary event information; a methods paper, no displaced dimuon scan
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: 10.7483/OPENDATA.CMS.XS24.EK28
+  retrieved: 2026-12-08
+  depth: full
+  claim: CMS open 2016 simulation record 41335, H to two long-lived scalars X (2μ2j) at m(H) 125 GeV, m(X) 20 GeV, cτ 130 mm; the first injected benchmark
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.7483/OPENDATA.CMS.GZ2B.R8BR
+  retrieved: 2026-12-08
+  depth: full
+  claim: CMS open 2016 simulation record 41337, H to XX (2μ2j) at m(H) 200 GeV, m(X) 50 GeV, cτ 200 mm; the second injected benchmark
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1103/PhysRevD.91.052012
+  retrieved: 2026-12-08
+  depth: abstract
+  claim: CMS 8 TeV displaced-lepton search for H to long-lived XX; upper limits of 2-50 fb on σB at m(H) 125 GeV
+  role: limit
+- probe: cms-muon-pair-anomaly-search
+  id: 10.17182/hepdata.129518
+  retrieved: 2026-12-08
+  depth: full
+  claim: HEPData record for CMS 2205.08582 v2, Figures 14 and 15; observed σ(Φ→XX)B(X→μμ) limits 0.41-0.87 fb (mΦ 125, mX 20) and 0.15-0.27 fb (mΦ 200, mX 50) at cτ 10-31.6 cm
+  role: limit
+- probe: cms-muon-pair-anomaly-search
+  id: 10.21468/SciPostPhysCore.7.4.073
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: Lieberman, Dahbi, Crivellin et al. (arXiv 2404.07822) compute the extra look-elsewhere effect semi-supervised NN classifiers add in narrow-resonance searches, frequentist; a comparable SciPost Physics Core paper
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: '2611.22723'
+  retrieved: 2026-12-09
+  depth: abstract
+  claim: Cui, Wang, Bauer and Yi had an AI coding agent (OpenAI Codex), supervised by physicists, run dimuon selection, fits and systematics for prompt J/psi cross sections from CMS open data; precedent for disclosed AI-driven CMS open-data analysis
+  role: precedent

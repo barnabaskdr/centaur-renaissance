@@ -1,0 +1,194 @@
+# The onset places Wikidata leaves with several candidates or none, resolved by hand against the row's county.
+- place: Gyula
+  county: Békés
+  qid: Q214938
+  why: Gyula in Békés; the rejected candidate is Diula in Zakarpattia
+- place: Szarvas
+  county: Békés
+  qid: Q843014
+  why: Szarvas in Békés; the rejected candidate is Sarvaš by Osijek
+- place: Debrecen
+  county: Hajdú
+  qid: Q79880
+  why: Debrecen in Hungary; the rejected candidate is Debrc in Serbia
+- place: Nagyszalonta
+  county: Bihar
+  qid: Q754730
+  why: Salonta in Bihor; the rejected candidate is Újszalonta in Hungary
+- place: Gyalu
+  county: Kolozs
+  qid: Q2924205
+  why: Gilău village in Cluj; the rejected candidate is its commune
+- place: Kolos
+  county: Kolozs
+  qid: Q267692
+  why: Cojocna village in Cluj; the rejected candidate is its commune
+- place: Marosillye
+  county: Hunyad
+  qid: Q5062445
+  why: Ilia village in Hunedoara; the rejected candidate is its commune
+- place: Bánffyhunyad
+  county: Kolozs
+  qid: Q750220
+  why: Huedin town in Cluj; the rejected candidate is its constituent locality
+- place: Dés
+  county: Belső-Szolnok
+  qid: Q273801
+  why: Dej town in Cluj; the rejected candidate is its constituent locality
+- place: Máramarossziget
+  county: Máramaros
+  qid: Q334874
+  why: Sighetu Marmației city in Maramureș; the rejected candidate is its constituent locality
+- place: Kolozsvár
+  county: Kolozs
+  qid: Q100188
+  why: Cluj-Napoca city; the rejected candidate is its constituent locality
+- place: Herczegszőllős
+  county: Baranya
+  qid: Q733966
+  why: Kneževi Vinogradi, Hungarian Hercegszöllős with ö, in Osijek-Baranja, historical Baranya
+- place: Zovány
+  county: Közép-Szolnok
+  qid: Q731483
+  why: Zăuan, Hungarian Szilágyzovány, in Sălaj, the successor of Közép-Szolnok
+- place: Örményes
+  county: Kolozs
+  qid: Q1093127
+  why: Mezőörményes, Urmeniș today, the Örményes of Kolozs county's own return beside Mócs and Kolozs
+- place: Izsép
+  county: Baranya
+  qid: Q3434036
+  why: Topolje in the Baranja triangle, Hungarian Izsép, 12 km from Hercegszőlős, which the same circular names
+
+- place: Buda
+  county: Pest-Pilis-Solt-Kiskun
+  qid: Q193478
+  why: the gazette's own town row, the right bank before the 1873 union, not Budapest (Q1781)
+- place: Pest
+  county: Pest-Pilis-Solt-Kiskun
+  qid: Q210205
+  why: the gazette's own town row, the left bank before the 1873 union, not Budapest (Q1781)
+- place: Komárom
+  county: Komárom
+  qid: Q210796
+  why: Komárno, the 1873 town on the left bank; the right-bank Komárom (Q625154) grew from Újszőny after 1896
+- place: Zombor
+  county: Bács-Bodrog
+  qid: Q204475
+  why: Sombor in Bács-Bodrog; Q219814 is a Nógrád homonym
+- place: Eperjes
+  county: Sáros
+  qid: Q26119
+  why: Prešov, the county seat; Q511419 is an Eperjes in Békés
+- place: Nagyvárad
+  county: Bihar
+  qid: Q93358
+  why: Oradea; the duplicate Q16898113 is its municipality item at the same point
+- place: Gyulafehérvár
+  county: Alsó-Fehér
+  qid: Q174665
+  why: Alba Iulia; the duplicate Q16897566 is its municipality item at the same point
+- place: Szatmárnémeti
+  county: Szatmár
+  qid: Q185332
+  why: Satu Mare; the duplicate Q16898495 is its municipality item 1 km away
+- place: Szamosujvár
+  county: Belső-Szolnok
+  qid: Q496557
+  why: Gherla; the duplicate Q16898195 is its municipality item at the same point
+- place: Vajdahunyad
+  county: Hunyad
+  qid: Q215719
+  why: Hunedoara; the duplicate Q16898315 is its municipality item 2 km away
+- place: Marosvásárhely
+  county: Marosszék
+  qid: Q186349
+  why: Târgu Mureș; the duplicate Q16898414 is its municipality item at the same point
+- place: Baja
+  county: Bács-Bodrog
+  qid: Q203344
+  why: Baja in Bács-Bodrog; Q124172956 is its district item at the same point
+- place: Oláhfalu
+  county: Udvarhelyszék
+  qid: Q16898304
+  why: Szentegyháza, the former Oláhfalu; the item carries two coordinates 1.5 km apart
+- place: Székelyudvarhely
+  county: Udvarhelyszék
+  qid: Q623099
+  why: Odorheiu Secuiesc; the duplicate Q16898296 is its municipality item at the same point
+- place: Szamosújvár
+  county: Doboka
+  qid: Q496557
+  why: Gherla town; the other candidate is its municipality at the same point
+- place: Erzsébetváros
+  county: Felső-Fehér
+  qid: Q521108
+  why: Dumbrăveni in Transylvania; the rejected candidates are Budapest's district VII and Timișoara's quarter
+- place: Erzsébetváros
+  county: Küküllő
+  qid: Q521108
+  why: Dumbrăveni in Transylvania; the rejected candidates are Budapest's district VII and Timișoara's quarter
+- place: Szilágysomlyó
+  county: Kraszna
+  qid: Q3846983
+  why: Șimleu Silvaniei; both candidates sit at the same point
+- place: Torda
+  county: Torda
+  qid: Q209809
+  why: Turda town; the other candidate is its municipality at the same point
+- place: Szombathely
+  county: Vas
+  qid: Q42007
+  why: Szombathely in Vas; the rejected candidate lies in Slavonia
+- place: Körösbánya
+  county: Zaránd
+  qid: Q543387
+  why: Brad town; the other candidate is its municipality at the same point
+- place: Brassó
+  county: Brassó
+  qid: Q82174
+  why: Brașov city; the rejected candidate lies near Arad
+- place: Csíkszereda
+  county: Csíkszék
+  qid: Q193420
+  why: Miercurea Ciuc town; the other candidate is its municipality at the same point
+- place: Fogaras
+  county: Fogarasföld
+  qid: Q685869
+  why: Făgăraș town; the other candidate is its municipality at the same point
+- place: Sepsiszentgyörgy
+  county: Háromszék
+  qid: Q202362
+  why: Sfântu Gheorghe town; the other candidate is its municipality at the same point
+- place: Nagysink
+  county: Nagysinkszék
+  qid: Q1094268
+  why: Cincu village; the other candidate is its commune at the same point
+- place: Segesvár
+  county: Segesvárszék
+  qid: Q193001
+  why: Sighișoara town; the other candidate is its municipality at the same point
+- place: Nagyszeben
+  county: Szebenszék
+  qid: Q83324
+  why: Sibiu city; the other candidate is its municipality at the same point
+- place: Szerdahely
+  county: Szerdahelyszék
+  qid: Q197687
+  why: Miercurea Sibiului; the rejected candidates lie in Upper Hungary and Zala
+- place: Bereczk
+  county: Háromszék
+  qid: Q2924828
+  why: Bereczk (Brețcu) village in Háromszék, now Covasna; the commune item is the wider municipality
+- place: Csikszereda
+  county: Csíkszék
+  qid: Q193420
+  why: Csíkszereda (Miercurea Ciuc), seat of Csík; the gazette's spelling has no Wikidata label
+- place: Vizakna
+  county: Alsó-Fehér
+  qid: Q186719
+  why: Vízakna (Ocna Sibiului), the salt town; the other candidate is its railway station
+- place: Kézdivásárhely
+  county: Háromszék
+  qid: Q338066
+  why: the town item; the other candidate is the locality inside the same municipality

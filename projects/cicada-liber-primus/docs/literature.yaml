@@ -1,0 +1,140 @@
+# Works a probe or bet relies on: id (arXiv or DOI), retrieved, depth, the claim relied on, role.
+# role: competitor rows feed src/scoop_watch.py's weekly OpenAlex citation pull.
+- probe: cicada-liber-primus
+  id: 10.1163/2451859x-12340103
+  retrieved: 2026-10-28
+  depth: abstract
+  claim: Academic work on Cicada 3301 treats it as religious and cultural expression, not cryptanalysis
+  role: limit
+- probe: cicada-liber-primus
+  id: 10.5281/zenodo.19020695
+  retrieved: 2026-10-28
+  depth: abstract
+  claim: A 2026 Zenodo preprint reads the Liber Primus 5x5 number matrix for Fibonacci-style symmetry; no rune-page cryptanalysis
+  role: competitor
+- probe: cicada-liber-primus
+  id: arXiv:2403.17350
+  retrieved: 2026-11-07
+  depth: full
+  claim: Z340 fell through a period-19 repeated-bigram peak, sectional decimation and cribs; its no-repeat window was not the handle
+  role: method
+- probe: cicada-liber-primus
+  id: arXiv:1909.06300
+  retrieved: 2026-11-07
+  depth: full
+  claim: Solitaire's keystream repeats at about 1/22.5 against 1/26, an excess of lag-1 doublets from shared state
+  role: method
+- probe: cicada-liber-primus
+  id: arXiv:cs/0504006
+  retrieved: 2026-11-07
+  depth: full
+  claim: Order and book-stack tests reject RANDU on 50,000-bit files at 56 and 42 of 100, where RAR and ARJ reject none
+  role: method
+- probe: cicada-liber-primus
+  id: 10.18653/v1/2021.findings-acl.362
+  retrieved: 2026-11-07
+  depth: full
+  claim: An image-aware language model finds more compositional Proto-Elamite signs than text or images alone; no shape-transition test
+  role: method
+- probe: cicada-liber-primus
+  id: arXiv:1110.0776
+  retrieved: 2026-11-07
+  depth: full
+  claim: Permutation-entropy forbidden patterns need an order on symbols and are filled quickly by noise
+  role: limit
+- probe: cicada-liber-primus
+  id: github:jens-wedin/liber-primus
+  retrieved: 2026-12-04
+  depth: full
+  claim: README reports the unsolved pages' doublet rate 0.66% against 3.45% and reads it as a soft key-skip no-repeat rule
+  role: precedent
+- probe: cicada-liber-primus
+  id: github:Dukotah/cicada3301
+  retrieved: 2026-12-04
+  depth: full
+  claim: README models the doublet deficit as an anti-repeat redraw filter; round18 L4-forcing explains line-initial runes by a greedy line breaker against glyph widths
+  role: precedent
+- probe: cicada-liber-primus
+  id: github:RiskAverseTech/cicada-ioc
+  retrieved: 2026-12-04
+  depth: full
+  claim: Credits the repeat deficit to the community (2014) and the soft re-draw model to two independent 2026 finds; §63–§65 show the lines were filled greedily in a proportional font
+  role: precedent
+- probe: cicada-liber-primus
+  id: github:Leo-Y-Zhang/LiberPrimusAnalysis
+  retrieved: 2026-12-04
+  depth: abstract
+  claim: Counts 86 doublets against about 447 expected and finds only a chain cipher among tested families matches
+  role: precedent
+- probe: cicada-liber-primus
+  id: github:scream314/cicada3301
+  retrieved: 2026-12-04
+  depth: full
+  claim: liber_primus.md notes each solved line sums to a prime in Gematria Primus, including THE PRIMES ARE SACRED = 853
+  role: precedent
+- probe: cicada-liber-primus
+  id: github:cicada-solvers/iddqd
+  retrieved: 2026-12-04
+  depth: abstract
+  claim: Community archive of the Liber Primus page images and rune transcription the post uses
+  role: method
+- probe: cicada-liber-primus
+  id: 10.3384/ecp183153
+  retrieved: 2026-12-05
+  depth: abstract
+  claim: Monte Carlo permutation testing of an unsolved cipher's (Kryptos K4) statistical properties points at its cipher family
+  role: method
+- probe: cicada-liber-primus
+  id: 10.1080/01611194.2020.1716410
+  retrieved: 2026-12-05
+  depth: abstract
+  claim: The DECRYPT project builds automatic methods for identifying and decrypting historical ciphers
+  role: method
+- probe: cicada-liber-primus
+  id: 10.3384/ecp195701
+  retrieved: 2026-12-05
+  depth: abstract
+  claim: Hill-climbing decipherment of historical ciphers scores candidates with language models built from period texts
+  role: method
+- probe: cicada-liber-primus
+  id: 10.1080/01611190600789117
+  retrieved: 2026-12-05
+  depth: abstract
+  claim: A Viterbi search with 6-gram statistics recovers most plaintext of a running-key cipher
+  role: method
+- probe: cicada-liber-primus
+  id: 10.1002/spe.4380111102
+  retrieved: 2026-12-05
+  depth: abstract
+  claim: Total-fit line breaking chooses a paragraph's breaks together to balance line lengths
+  role: method
+- probe: cicada-liber-primus
+  id: github:murphyaidanbusiness-ux/liberprimus
+  retrieved: 2026-12-07
+  depth: full
+  claim: Its README counts 86 adjacent identical runes where about 447 are expected and concludes evolving-alphabet walks with skip-on-repeat
+  role: competitor
+- probe: cicada-liber-primus
+  id: github:FlareZ123/liber-primus
+  retrieved: 2026-12-07
+  depth: full
+  claim: A workspace for agents attempting the Liber Primus, with no published bound on the doublet rate
+  role: competitor
+- probe: cicada-liber-primus
+  id: https://pastebin.com/CxYrRfzx
+  retrieved: 2026-12-07
+  depth: full
+  claim: SpiderPuck's ideas list says a ciphertext rune is dependent on the one before it
+  role: precedent
+- probe: cicada-liber-primus
+  id: https://pastebin.com/Yjv3xXGq
+  retrieved: 2026-12-07
+  depth: full
+  claim: The November 15, 2021 solving-session recap says autokey must have been the last encryption step for low doublets
+  role: precedent
+- probe: cicada-liber-primus
+  id: https://pastebin.com/ndrbx8aF
+  retrieved: 2026-12-08
+  depth: full
+  claim: An anonymous, AI-attributed attack log dated 12 Nov 2026 counts 86 doublets against about 446 and argues that no plaintext-independent additive key falls below a 1.77% doublet floor
+  role: competitor
