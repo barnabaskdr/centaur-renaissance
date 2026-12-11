@@ -124,3 +124,9 @@
   depth: full
   claim: Hull automated statistical holography test finds 12 of 18 near-disk cycle-24 X flares seismically active; per-flare table only as an image
   role: competitor
+- probe: sunquakes-per-flare
+  id: 10.26180/34909716
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: Monash thesis (Martinez Cifuentes, 2026) finds compact-source interference makes sunquake wave fields directional and magnetic showerglass suppresses and phase-shifts seismic signals, so weak quakes are hard to detect; recovers the Bastille Day flare and one weak SDO plus Solar Orbiter event, with no event list
+  role: precedent

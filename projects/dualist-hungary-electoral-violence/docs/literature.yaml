@@ -250,3 +250,9 @@
   depth: abstract
   claim: 'ELTE lists Arcanum Digitális Tudománytár, newspapers included, for its users on the university IP range; Hungarian universities hold institutional access'
   role: method
+- probe: dualist-hungary-electoral-violence
+  id: 10.63317/3dhy55mxo9zb
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: 'Zhao, Siro and Hollink (LREC 2026): LLM annotators of historical Dutch text reach near-human agreement on explicit cases but diverge where contextual or historical reasoning is needed, so human oversight stays central; bears on the single-model-coder caveat'
+  role: precedent
