@@ -36,7 +36,8 @@ order is shuffled.
 circle</b>. Wide dark blobs are bogs, clear-cuts or water, not rings.</li>
 <li><b>Right image:</b> raw canopy height. White is open ground; grey, then orange, then pink are taller trees. A ring is
 a thin white or grey circle.</li>
-<li><b>To mark a ring</b>, click its centre (default size), or press on the centre and drag to its edge. Click a ring
+<li><b>To mark a ring</b>, click its centre, move to its edge and click again (click twice in place for the default size; Esc
+cancels), or drag from centre to edge. Click a ring
 again to remove it. Hold <b>Space</b> or press <b>H</b> to see under your circles.</li>
 <li><b>No ring</b> or <b>Unsure</b> settles a whole view; <b>Looks right ✓</b> records the view as done with the rings
 you drew (or none). ↓ or → goes to the next view.</li>
@@ -115,7 +116,7 @@ unless you click it to remove it.</li>
 <li><span class="sw" style="border:2px dashed #facc15"></span> <b>Yellow dashed circle:</b> a possible ring Claude was
 unsure about. It does not count unless you click it to accept it, which turns it into a counted ring.</li>
 <li><span class="sw" style="border:2px solid #f97316"></span> <b>Orange circle:</b> a ring you added or accepted
-(click a ring's centre to add one at the default size; for a bigger or smaller ring, press on the centre and drag to its edge).</li>
+(click a ring's centre, move to its edge and click again; click twice in place for the default size).</li>
 <li><span class="sw dot"></span> <b>Pink dot</b> (centre of the view): where the 1999 map (Figure 4; Figure 5 for
 Ontario o-views) puts a ring; on an Ontario view it sits on a Figure 5 dot only for the centre view of its 3×3 block.
 It is only a rough position, often 0.5–1 km off, and is not a call by anyone.</li>
@@ -152,13 +153,21 @@ V.forEach(v=>{const d=document.createElement('div');d.className='f';d.id=v.dot;
  d.innerHTML=`<b>${v.dot}</b> <span class="m">${v.lat.toFixed(4)}, ${v.lon.toFixed(4)}</span> · <span class="st"></span>${img}
   <button data-v="none">No ring</button><button data-v="unsure">Unsure</button><button data-v="ok">Looks right ✓</button><button data-v="reset">Back to Claude's</button>`;
  L.appendChild(d);
- d.querySelectorAll('.w img').forEach(im=>{im.draggable=false;im.onmousedown=e=>{e.preventDefault();
+ let sizing=false;d.querySelectorAll('.w img').forEach(im=>{im.draggable=false;im.onmousedown=e=>{e.preventDefault();if(sizing)return;
   const b=im.getBoundingClientRect(),px=q=>Math.round(q*N/b.width),x=px(e.clientX-b.left),y=px(e.clientY-b.top);
   const g=document.createElement('div');g.className='k you';g.style.left=x*100/N+'%';g.style.top=y*100/N+'%';
   im.parentNode.appendChild(g);let r=30;const size=()=>{g.style.width=g.style.height=2*r*100/N+'%'};size();
-  const mv=m=>{const dd=px(Math.hypot(m.clientX-e.clientX,m.clientY-e.clientY));r=dd<6?30:dd;size()};
-  const up=()=>{document.removeEventListener('mousemove',mv);document.removeEventListener('mouseup',up);g.remove();
-   const c=cur(v);set(v,{verdict:'ring',rings:[...c.rings,[x,y,r]]})};
+  let moved=false;const mv=m=>{const dd=px(Math.hypot(m.clientX-e.clientX,m.clientY-e.clientY));if(dd>=6)moved=true;
+   r=dd<6?30:dd;size()};
+  const off=()=>{document.removeEventListener('mousemove',mv);document.removeEventListener('mousedown',fin,true);
+   document.removeEventListener('keydown',esc);g.remove();sizing=false};
+  const fin=f=>{f.preventDefault();f.stopPropagation();off();const c=cur(v);set(v,{verdict:'ring',rings:[...c.rings,[x,y,r]]});
+   eat(f.type==='x')};
+  const eat=now=>{const k=c=>c.stopPropagation(),drop=()=>setTimeout(()=>document.removeEventListener('click',k,true));
+   document.addEventListener('click',k,true);if(now)drop();else document.addEventListener('mouseup',drop,{capture:true,once:true})};
+  const esc=k=>{if(k.key==='Escape')off()};
+  const up=()=>{document.removeEventListener('mouseup',up);if(moved){fin(new Event('x'));return}
+   sizing=true;document.addEventListener('mousedown',fin,true);document.addEventListener('keydown',esc)};
   document.addEventListener('mousemove',mv);document.addEventListener('mouseup',up)}});
  if(dn[v.dot]||s[v.dot])d.classList.add('done');
  d.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.v==='ok'){mark(v.dot);return}
