@@ -157,16 +157,16 @@ V.forEach(v=>{const d=document.createElement('div');d.className='f';d.id=v.dot;
   const b=im.getBoundingClientRect(),px=q=>Math.round(q*N/b.width),x=px(e.clientX-b.left),y=px(e.clientY-b.top);
   const g=document.createElement('div');g.className='k you';g.style.left=x*100/N+'%';g.style.top=y*100/N+'%';
   im.parentNode.appendChild(g);let r=30;const size=()=>{g.style.width=g.style.height=2*r*100/N+'%'};size();
-  // A release followed within 250 ms by a press or a held-button move is one gesture: trackpads emit such pairs mid-drag.
+  // A drag's size freezes on release; a press or held move within 200 ms resumes it, as trackpads glitch mid-drag.
   let moved=false,armed=false,t=0;sizing=true;const eat=c=>c.stopPropagation();document.addEventListener('click',eat,true);
-  const mv=m=>{const dd=px(Math.hypot(m.clientX-e.clientX,m.clientY-e.clientY));if(dd>=6)moved=true;r=dd<6?30:dd;size();
+  const mv=m=>{if(t&&moved&&!(m.buttons&1))return;const dd=px(Math.hypot(m.clientX-e.clientX,m.clientY-e.clientY));if(dd>=6)moved=true;r=dd<6?30:dd;size();
    if(t&&(m.buttons&1)){clearTimeout(t);t=0}};
   const off=held=>{clearTimeout(t);for(const[k,f,c]of L4)document.removeEventListener(k,f,c);g.remove();sizing=false;
    const drop=()=>setTimeout(()=>document.removeEventListener('click',eat,true));
    if(held)document.addEventListener('mouseup',drop,{capture:true,once:true});else drop()};
   const add=held=>{off(held);const c=cur(v);set(v,{verdict:'ring',rings:[...c.rings,[x,y,r]]})};
   const pr=f=>{f.preventDefault();f.stopPropagation();if(t){clearTimeout(t);t=0}else if(armed)add(true)};
-  const up=()=>{if(armed)return;clearTimeout(t);t=setTimeout(()=>{t=0;if(moved)add(false);else armed=true},250)};
+  const up=()=>{if(armed)return;clearTimeout(t);t=setTimeout(()=>{t=0;if(moved)add(false);else armed=true},200)};
   const esc=k=>{if(k.key==='Escape')off(false)};
   const L4=[['mousemove',mv,false],['mousedown',pr,true],['mouseup',up,false],['keydown',esc,false]];
   for(const[k,f,c]of L4)document.addEventListener(k,f,c)}});
