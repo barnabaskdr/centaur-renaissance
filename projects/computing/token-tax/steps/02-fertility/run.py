@@ -26,7 +26,7 @@ def preflight() -> None:
             print(
                 f"✅ {model.key} @ {revision[:12]} round-trip failures: {harness(key=model.key, tokeniser=tokeniser)}"
             )
-        except Exception as err:  # noqa: BLE001 - preflight reports every tokeniser, so any load error is printed
+        except Exception as err:  # preflight reports every tokeniser, so any load error is printed
             failed = True
             print(f"❌ {model.key}: {type(err).__name__}: {str(err).splitlines()[0][:200]}")
     sys.exit(1 if failed else 0)

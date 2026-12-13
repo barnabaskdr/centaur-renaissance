@@ -21,7 +21,8 @@ CALLOUT = re.compile(r"^> \[!(?:note|question)\]", re.MULTILINE)
 
 def main() -> int:
     public = sys.argv[1:] == ["--public"]
-    files = [Path(p) for p in subprocess.run(["git", "ls-files"], capture_output=True, text=True).stdout.split()]
+    listed = subprocess.run(["git", "ls-files", "-z"], capture_output=True, text=True).stdout
+    files = [Path(p) for p in listed.split("\0") if p]
     problems: list[str] = []
     per_project: dict[str, int] = {}
     for path in files:

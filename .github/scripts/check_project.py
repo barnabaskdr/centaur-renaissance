@@ -8,6 +8,7 @@ import importlib.util
 import json
 import subprocess
 import sys
+import tomllib
 from pathlib import Path, PurePosixPath
 
 PROJECTS = PurePosixPath("projects")
@@ -17,7 +18,7 @@ PROJECT_FILES = frozenset(
     {"README.md", "CLAUDE.md", "PROTOCOL.md", "pyproject.toml", "uv.lock", "params.yaml"}
 )
 # uv reads no .python-version above a project, so each pyproject pins the one Python itself.
-REQUIRES_PYTHON = 'requires-python = "==3.14.*"'
+REQUIRES_PYTHON = "==3.14.*"
 PROJECT_DIRS = frozenset({"docs", "data", "src", "steps", "tests"})
 HEADINGS = ("## Method", "## Layout", "## Reproduce", "## Data and licence", "## AI use", "## Citation")
 # records.py fills the Record section between these markers from records.json.
@@ -77,8 +78,8 @@ def layout_problems(files: list[PurePosixPath]) -> list[str]:
             problems.append(f"{project}/: no README.md")
         if any(f.suffix == ".py" for f in own) and "pyproject.toml" not in names:
             problems.append(f"{project}/: code but no pyproject.toml")
-        if "pyproject.toml" in names and REQUIRES_PYTHON not in open(project / "pyproject.toml").read():
-            problems.append(f"{project}/pyproject.toml: needs `{REQUIRES_PYTHON}`")
+        if "pyproject.toml" in names and requires_python(project / "pyproject.toml") != REQUIRES_PYTHON:
+            problems.append(f"{project}/pyproject.toml: needs requires-python = \"{REQUIRES_PYTHON}\"")
         for f in own:
             top = f.parts[0]
             if len(f.parts) == 1 and top not in PROJECT_FILES:
@@ -89,6 +90,11 @@ def layout_problems(files: list[PurePosixPath]) -> list[str]:
                 problems.append(f"{project / f}: code sits in a package, src/<package>/[<stage>/]<module>.py")
         problems += readme_problems(project=project, readme=project / "README.md", names=names)
     return problems
+
+
+def requires_python(pyproject: PurePosixPath) -> str | None:
+    """Return the pyproject's requires-python."""
+    return tomllib.loads(open(pyproject, encoding="utf-8").read()).get("project", {}).get("requires-python")
 
 
 def readme_problems(*, project: PurePosixPath, readme: PurePosixPath, names: set[str]) -> list[str]:
