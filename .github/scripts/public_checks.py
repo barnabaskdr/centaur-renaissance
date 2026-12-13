@@ -33,7 +33,9 @@ def main() -> int:
             problems.append(f"{path}: {size // 1024} KB, over 5 MB")
         if path.suffix.lower() in HEAVY and "fig" not in path.parts:
             problems.append(f"{path}: {path.suffix} belongs in the Zenodo deposit")
-        text = path.read_text(errors="replace") if size <= MAX_FILE else ""
+        data = path.read_bytes() if size <= MAX_FILE else b""
+        # a NUL byte marks a binary figure, whose compressed bytes match the text patterns by chance
+        text = "" if b"\0" in data else data.decode(errors="replace")
         for n, line in enumerate(text.splitlines(), start=1):
             if HOME.search(line):
                 problems.append(f"{path}:{n}: a home-directory path")

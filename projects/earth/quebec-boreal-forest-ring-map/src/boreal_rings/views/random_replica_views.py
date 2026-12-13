@@ -19,7 +19,7 @@ BOX = (48.0, 52.0, -79.52, -75.0)  # lat, lat, lon, lon: Quebec's lidar south of
 AWAY_M, APART_M = 10_000.0, 2_500.0  # from every earlier shown place; between replica views (one 2.5 km view each)
 SEED = 20261208
 PREFIX = "urep"  # lidar_canopy_views.py renders names starting [dntufs]; no earlier view starts with urep
-OUT = "data/new-views-replica.json"
+OUT: str = "data/new-views-replica.json"  # district_views.py repoints it
 # ring_marking_pages.py's cluster and control tiles; importing it would load the sweep's trained-model threshold
 CLUSTER_SITES, CLUSTER_M = ("s000", "s001", "s004", "s005", "s023"), 10_000
 N_CONTROLS, CONTROL_SEED, CONTROL_FAR_M = 50, 20261130, 30_000
