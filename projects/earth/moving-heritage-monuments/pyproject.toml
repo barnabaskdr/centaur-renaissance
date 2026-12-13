@@ -17,8 +17,10 @@ dependencies = [
     "pillow==13.0.0",
     "polars==2.2.0",
     "pyarrow==26.0.1",
+    "pyproj==3.8.0",
     "pyyaml==6.0.4",
     "scipy==1.18.1",
+    "shapely==2.2.0",
     "probe-common[figures]",
 ]
 

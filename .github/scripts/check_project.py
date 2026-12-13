@@ -14,8 +14,10 @@ PROJECTS = PurePosixPath("projects")
 TOP_DIRS = frozenset({".github", "projects"})
 ROOT_FILES = frozenset({"README.md", "CLAUDE.md", "CITATION.cff", "LICENSE", ".gitignore", "records.json"})
 PROJECT_FILES = frozenset(
-    {"README.md", "CLAUDE.md", "PROTOCOL.md", "pyproject.toml", "uv.lock", ".python-version", "params.yaml"}
+    {"README.md", "CLAUDE.md", "PROTOCOL.md", "pyproject.toml", "uv.lock", "params.yaml"}
 )
+# uv reads no .python-version above a project, so each pyproject pins the one Python itself.
+REQUIRES_PYTHON = 'requires-python = "==3.14.*"'
 PROJECT_DIRS = frozenset({"docs", "data", "src", "steps", "tests"})
 HEADINGS = ("## Method", "## Layout", "## Reproduce", "## Data and licence", "## AI use", "## Citation")
 # records.py fills the Record section between these markers from records.json.
@@ -75,6 +77,8 @@ def layout_problems(files: list[PurePosixPath]) -> list[str]:
             problems.append(f"{project}/: no README.md")
         if any(f.suffix == ".py" for f in own) and "pyproject.toml" not in names:
             problems.append(f"{project}/: code but no pyproject.toml")
+        if "pyproject.toml" in names and REQUIRES_PYTHON not in open(project / "pyproject.toml").read():
+            problems.append(f"{project}/pyproject.toml: needs `{REQUIRES_PYTHON}`")
         for f in own:
             top = f.parts[0]
             if len(f.parts) == 1 and top not in PROJECT_FILES:

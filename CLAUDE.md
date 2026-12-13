@@ -18,7 +18,7 @@ Public repository of published research projects, one self-contained folder per 
 
 `.github/scripts/check_project.py` defines the shape, and CI, the pre-commit hook and the export tool all run it. Its naming and style rules live in `.github/scripts/code_rules.py`, a byte-identical copy of the upstream module, so never edit it here:
 
-- A project holds only `README.md`, `CLAUDE.md` (its delta from this file), `PROTOCOL.md` (preregistered projects, with `## Registration` and `## Deviations`), `pyproject.toml`, `uv.lock`, `.python-version`, `params.yaml`, and the folders `src/`, `steps/`, `data/`, `docs/` and `tests/`.
+- A project holds only `README.md`, `CLAUDE.md` (its delta from this file), `PROTOCOL.md` (preregistered projects, with `## Registration` and `## Deviations`), `pyproject.toml`, `uv.lock`, `params.yaml`, and the folders `src/`, `steps/`, `data/`, `docs/` and `tests/`.
 - The README opens with the question, then has `## Method`, `## Layout`, `## Reproduce`, `## Data and licence`, `## AI use` and `## Citation`.
 - Code is a package, `src/<package>/<stage>/<module>.py`, run as `uv run python -m <package>.<stage>.<module>` and imported by package path. At most 12 modules share a folder. A module name is snake_case words saying what it does, with no digits but a year and no vague words (`utils`, `page`, `patch`). A rule's code, such as T10, goes in the docstring, not the name.
 - Parameters after the first are keyword-only, unless the function is passed as a value. Modules have a docstring of at most 4 lines, public functions a one-line imperative one, private functions none.

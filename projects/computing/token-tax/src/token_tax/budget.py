@@ -38,7 +38,7 @@ class Ledger:
     reserved_usd: float = 0.0
 
     @classmethod
-    def open(cls, path: Path, *, cap_usd: float) -> "Ledger":
+    def open(cls, path: Path, *, cap_usd: float) -> Ledger:
         """Load the ledger from disk, or start an empty one."""
         if not path.exists():
             return cls(path=path, cap_usd=cap_usd)

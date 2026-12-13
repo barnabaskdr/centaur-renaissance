@@ -187,7 +187,7 @@ def summary(*, ratios: pl.DataFrame, per_model: pl.DataFrame, chars: pl.DataFram
         legal.setdefault(
             vendor[model],
             {
-                "median": round(rows["ratio_all_shared"].median(), 2),
+                "median": round(rows.select(pl.median("ratio_all_shared")).item(), 2),
                 "most": [rows["lang"][0], round(rows["ratio_all_shared"][0], 2)],
                 "least": [rows["lang"][-1], round(rows["ratio_all_shared"][-1], 2)],
                 "hungarian": [
