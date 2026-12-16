@@ -472,3 +472,27 @@
   depth: abstract
   claim: Cui, Wang, Bauer and Yi had an AI coding agent (OpenAI Codex), supervised by physicists, run dimuon selection, fits and systematics for prompt J/psi cross sections from CMS open data; precedent for disclosed AI-driven CMS open-data analysis
   role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: https://indico.cern.ch/event/659612/contributions/2862494/
+  retrieved: 2026-12-16
+  depth: full
+  claim: "HLT_TrkMu15_DoubleTrkMu5NoFiltersNoVtx is a non-isolated triple-muon trigger: three tracker muons, one above 15 GeV and two above 5 GeV"
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1016/j.physletb.2019.07.013
+  retrieved: 2026-12-16
+  depth: full
+  claim: "The 2016 CMS search for muon pairs from light bosons used a new software trigger algorithm with three muons instead of two; the path is not named"
+  role: precedent
+- probe: cms-muon-pair-anomaly-search
+  id: 10.1140/epjc/s10052-022-10027-3
+  retrieved: 2026-12-16
+  depth: full
+  claim: CMS 13 TeV displaced-lepton search (arXiv 2110.04809) whose 2016 dimuon trigger needs two muons above 23 GeV, each with transverse impact parameter above 0.01 cm, with no primary-vertex constraint
+  role: method
+- probe: cms-muon-pair-anomaly-search
+  id: 10.5281/zenodo.25104864
+  retrieved: 2026-12-16
+  depth: full
+  claim: This probe's own code, rules and logs, all versions; the DOI resolves to the latest one
+  role: method

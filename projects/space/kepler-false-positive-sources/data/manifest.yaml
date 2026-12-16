@@ -109,3 +109,9 @@
   sha256: d7b3aa270c0fdc6dd767aed7db97ba507eef54dbc0bef7bbc48e3039f045d552
   size: 25
   fetched: 2026-12-07
+- url: https://archive.stsci.edu/kepler/kic10/search.php?action=Search&outputformat=CSV&max_records=50&kic_kepler_id=3858724,4996559,5535889,5565290,5650431,7101827,7117535,10005022,10125357,10817596,12265155
+  file: kic/kic_named_sources.csv
+  version: KIC 10
+  sha256: 9d6914d522da15953958a8db735fc9d5f584028c7ffbe7e0bc9065abfd4522a2
+  size: 1182
+  fetched: 2026-12-16

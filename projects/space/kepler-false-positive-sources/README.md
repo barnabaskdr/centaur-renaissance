@@ -1,6 +1,6 @@
 # kepler-false-positive-sources
 
-Kepler flagged many of its planet candidates as false positives because the dip in the star's light was displaced from the target, which points to a nearby eclipsing binary. The catalogue of these false positives rarely says which nearby star is to blame. This folder names it for 288 of them, by folding the light curves of the stars Kepler Bonus lists within 30 arcseconds at each candidate's ephemeris, and tests the result against 299 confirmed planets and against the named stars in the certified false-positive table.
+Kepler flagged many of its planet candidates as false positives because the dip in the star's light was displaced from the target, which points to a nearby eclipsing binary. The catalogue of these false positives rarely says which nearby star is to blame. This folder names it for 288 of them, 46 of which earlier work had already identified, by folding the light curves of the stars Kepler Bonus lists within 30 arcseconds at each candidate's ephemeris, and tests the result against 299 confirmed planets and against the named stars in the certified false-positive table.
 
 ## Method
 
@@ -30,6 +30,10 @@ src/culprit_census/
 data/manifest.yaml    every source's URL, version, sha256 and fetch date
 docs/literature.yaml  the works relied on
 ```
+
+## Changes since 1.0.0
+
+The culprit counts are unchanged. Version 2.0.0 adds `named_source_checks`, which rechecks the comparisons with stars named in earlier work, and states that 46 of the 288 were identified earlier.
 
 ## AI use
 
@@ -63,4 +67,4 @@ The latest code release is 1.0.0, [10.5281/zenodo.24881174](https://doi.org/10.5
 
 ## Citation
 
-Kádár, B. (2026). *Code, rules and logs for: Neighbouring stars behind 288 Kepler false positives* (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24881174
+Kádár, B. (2026). *Code, rules and logs for: Candidate neighbouring sources for 288 Kepler false positives* (2.0.0). Zenodo. https://doi.org/10.5281/zenodo.25263660

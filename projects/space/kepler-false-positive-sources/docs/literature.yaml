@@ -304,3 +304,45 @@
   depth: full
   claim: 'Bryson et al. 2017: the Kepler Certified False Positive Table document (KSCI-19093-003), defining the dispositions and free-text comments the draft scores against'
   role: method
+- probe: kepler-false-positive-sources
+  id: arXiv:2506.03248
+  retrieved: 2026-12-09
+  depth: abstract
+  claim: 'Claytor and Tayar 2025: Kepler Bonus background light curves used at scale, rotation periods for 32,159 sources (9,811 new), stressing that Kepler''s 4 arcsec pixels put many light curves at risk of contamination; no eclipse-source census'
+  role: precedent
+- probe: kepler-false-positive-sources
+  id: arXiv:2108.11028
+  retrieved: 2026-12-09
+  depth: abstract
+  claim: 'Wang et al. 2021: simulated second-band follow-up (z, Ks, TESS) of Kepler false positives; 95% of background eclipsing binaries would show a detectable colour-dependent depth at Kepler-like precision; a model study, no per-KOI source identification'
+  role: precedent
+- probe: kepler-false-positive-sources
+  id: arXiv:2611.32298
+  retrieved: 2026-12-09
+  depth: abstract
+  claim: 'Eyholzer et al. 2026: RIVERS.radon reassigns the false-positive KOI-2768.03 to the planet Kepler-404b near a 5:4 resonance, showing certified false-positive dispositions can still be overturned'
+  role: precedent
+- probe: kepler-false-positive-sources
+  id: doi:10.3847/1538-3881/ab0110
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: 'Kostov et al. 2019: adapts the Kepler vetting tools to K2 and benchmarks them on a uniformly vetted catalogue of 772 K2 candidates'
+  role: method
+- probe: kepler-false-positive-sources
+  id: doi:10.1088/1538-3873/aab694
+  retrieved: 2026-12-10
+  depth: abstract
+  claim: 'Twicken et al. 2018: Kepler Data Validation architecture and diagnostic tests, including the difference-image centroid offsets used to flag false positives'
+  role: method
+- probe: kepler-false-positive-sources
+  id: doi:10.3847/1538-4365/ac10c0
+  retrieved: 2026-12-16
+  depth: abstract
+  claim: 'Bienias et al. 2021: 547 previously unknown short-period eclipsing binaries in the background pixels of primary Kepler targets, cross-matched to candidate Gaia sources'
+  role: precedent
+- probe: kepler-false-positive-sources
+  id: 10.5281/zenodo.24881173
+  retrieved: 2026-12-16
+  depth: full
+  claim: This probe's own code, catalogue and logs, all versions; the DOI resolves to the latest one
+  role: method

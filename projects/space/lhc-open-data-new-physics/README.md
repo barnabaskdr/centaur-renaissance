@@ -29,6 +29,10 @@ data/manifest.yaml    every source's URL, sha256 and fetch date
 docs/literature.yaml  the works relied on
 ```
 
+## Changes since 1.0.0
+
+One of the two triggers, `HLT_TrkMu15_DoubleTrkMu5NoFiltersNoVtx`, needs three muons, not two as the skim scripts' docstrings say, and it alone let in about half of the displaced pairs. The counts and the null stand, but the search reaches less far for signals with only two soft muons. The scans have not been rerun without that trigger. Version 2.0.0 adds the `trigger` checks behind this and `limit.cms_comparison`, which puts the limits 35 to 265 times weaker than CMS's own.
+
 ## AI use
 
 Claude Code, Anthropic's coding agent, on its Claude Opus 5.5 model, wrote and ran the pipeline under my direction, drafted each frozen rule for my approval before it ran, and drafted the note. I checked every fact and number against the run logs and every citation against its source, and I am responsible for every claim.
@@ -39,7 +43,7 @@ The data are CMS Open Data (CC0): the Run2016H DoubleMuon NanoAODv9 record (http
 
 ## Reproduce
 
-Put the [Zenodo deposit](https://doi.org/10.5281/zenodo.25104865)'s `data/deposit/skim_disp2_2016H/` folder into `dl/data/`, then, from this folder, with [uv](https://docs.astral.sh/uv/):
+Put the [Zenodo deposit](https://doi.org/10.5281/zenodo.25104864)'s `data/deposit/skim_disp2_2016H/` folder into `dl/data/`, then, from this folder, with [uv](https://docs.astral.sh/uv/):
 
 ```sh
 uv sync --frozen
@@ -61,4 +65,4 @@ The latest code release is 1.0.0, [10.5281/zenodo.25104865](https://doi.org/10.5
 
 ## Citation
 
-Kádár, B. (2026). *Code, rules and logs for: A machine-learning hunt for displaced muon-pair resonances in CMS open data* (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25104865
+Kádár, B. (2026). *Code, rules and logs for: A machine-learning hunt for displaced muon-pair resonances in CMS open data* (2.0.0). Zenodo. https://doi.org/10.5281/zenodo.25263648

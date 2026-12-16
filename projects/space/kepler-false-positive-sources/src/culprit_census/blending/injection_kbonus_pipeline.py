@@ -9,6 +9,7 @@ import json
 import math
 import random
 import shutil
+import socket
 import sys
 import time
 from pathlib import Path
@@ -224,12 +225,17 @@ def _fetch_star(r: dict) -> None:
 def fetch() -> None:
     """Download host TPFs and batches of the unfitted stars in run order, to BUDGET_S or FETCH_GB; rerun resumes."""
     start = time.time()
+    socket.setdefaulttimeout(300)  # lightkurve's MAST queries set none; one hung an SSL read for over an hour
     for r in _order():
         used = sum(f.stat().st_size for f in CACHE.rglob("*.fits.gz")) / 1e9 if CACHE.exists() else 0.0
         if time.time() - start > ip.BUDGET_S or used > ib.FETCH_GB:
             print(f"stopped at {r['kepoi_name']}; {used:.1f} GB cached", flush=True)
             return
-        _fetch_star(r)
+        try:
+            _fetch_star(r)
+        except TimeoutError as err:
+            print(f"stopped at {r['kepoi_name']}: {err}", flush=True)
+            return
         print(r["kepoi_name"], "fetched", flush=True)
 
 

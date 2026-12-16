@@ -28,3 +28,51 @@
   sha256: 62e76b04c21ca036b90e1d9691a7e21d26cdb36f36ac9046b294bccf5a316be0
   bytes: 2586  # the list; its 10 NanoAODSIM files total 349490163 bytes, kept in data/signal/ and skimmed into data/signal_skim/
   fetched: 2026-12-07
+- file: dl/data/hlt_menus_2016H/cdaq_physics_Run2016_25ns15e33_v4.1.3_HLT_V1.py
+  url: https://opendata.cern.ch/record/29072
+  release: CMS 2016H trigger menu
+  sha256: 3645d656953cfe85087a811d8c8b2dcf2ee973759c9741a8f6859daa87c3b93a
+  bytes: 3358207
+  fetched: 2026-12-16
+- file: dl/data/hlt_menus_2016H/cdaq_physics_Run2016_25ns15e33_v4.1.4_HLT_V1.py
+  url: https://opendata.cern.ch/record/29074
+  release: CMS 2016H trigger menu
+  sha256: b4fe8f984db6a42fcaf21f6a25413b9349638fd292081a662b1dd1ada35dcb24
+  bytes: 3365224
+  fetched: 2026-12-16
+- file: dl/data/hlt_menus_2016H/cdaq_physics_Run2016_25ns15e33_v4.1.6_HLT_V1.py
+  url: https://opendata.cern.ch/record/29075
+  release: CMS 2016H trigger menu
+  sha256: 751b9b34ef04b858022c29c9a30fc3e16f883ec7203c6616f74a23ff9a9189e5
+  bytes: 3375821
+  fetched: 2026-12-16
+- file: dl/data/hlt_menus_2016H/cdaq_physics_Run2016_25ns15e33_v4.1.7_HLT_V1.py
+  url: https://opendata.cern.ch/record/29076
+  release: CMS 2016H trigger menu
+  sha256: b75228c1fcf8415bc30a2c180dff439b1944d69f5618a9ed515826817beb2f0d
+  bytes: 3377776
+  fetched: 2026-12-16
+- file: dl/data/hlt_menus_2016H/cdaq_physics_Run2016_25ns15e33_v4.2.1_HLT_V1.py
+  url: https://opendata.cern.ch/record/29077
+  release: CMS 2016H trigger menu
+  sha256: d3c3929ecff91e2a3841f1b90d457da296cedc68dfe7305a130ed9877467151e
+  bytes: 3393463
+  fetched: 2026-12-16
+- file: dl/data/hlt_menus_2016H/cdaq_physics_Run2016_25ns15e33_v4.2.2_HLT_V1.py
+  url: https://opendata.cern.ch/record/29078
+  release: CMS 2016H trigger menu
+  sha256: b0d6c564dbd575269b57c67c2b8b4a6f52f056a88fc627ee399a6b63c58c71f0
+  bytes: 3393815
+  fetched: 2026-12-16
+- file: dl/data/hlt_menus_2016H/cdaq_physics_Run2016_25ns15e33_v4.2.3_HLT_V1.py
+  url: https://opendata.cern.ch/record/29079
+  release: CMS 2016H trigger menu
+  sha256: 4f1cddf7d06d6c133be8108810770125581519a327f89d558f38898193e11c0e
+  bytes: 3399308
+  fetched: 2026-12-16
+- file: dl/data/hlt_menus_2016H/record29080.py
+  url: https://opendata.cern.ch/record/29080
+  release: CMS 2016H trigger menu
+  sha256: 260e69da09c794b601c76a69dbd4c6451f3f36545b0c2d84aa9d71dba604990c
+  bytes: 3399252
+  fetched: 2026-12-16
