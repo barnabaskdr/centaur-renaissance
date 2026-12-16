@@ -14,9 +14,9 @@ Research projects I do with LLM agents. The agents do most of the searching, cod
 |---|---|---|
 | [neowise-collision-afterglow-search](projects/space/neowise-collision-afterglow-search/) | Whether planetary collisions show as lasting infrared brightenings of Sun-like stars in NEOWISE | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24780128-1682d4)](https://doi.org/10.5281/zenodo.24780128) |
 | [ancient-star-catalogues-vs-gaia](projects/space/ancient-star-catalogues-vs-gaia/) | Whether any bright star was seen brighter in the old naked-eye catalogues than its modern magnitude predicts | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24881125-1682d4)](https://doi.org/10.5281/zenodo.24881125) |
-| [kepler-false-positive-sources](projects/space/kepler-false-positive-sources/) | Which nearby star causes each Kepler false positive flagged for a displaced dip | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24881174-1682d4)](https://doi.org/10.5281/zenodo.24881174) |
+| [kepler-false-positive-sources](projects/space/kepler-false-positive-sources/) | Which nearby star causes each Kepler false positive flagged for a displaced dip | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25263660-1682d4)](https://doi.org/10.5281/zenodo.25263660) |
 | [sunquakes-per-flare](projects/space/sunquakes-per-flare/) | Whether automated detectors can find the sunquakes some solar flares launch | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25020454-1682d4)](https://doi.org/10.5281/zenodo.25020454) |
-| [lhc-open-data-new-physics](projects/space/lhc-open-data-new-physics/) | Whether CMS open data hide a displaced muon-pair resonance that a model-agnostic machine-learning search can find | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25104865-1682d4)](https://doi.org/10.5281/zenodo.25104865) |
+| [lhc-open-data-new-physics](projects/space/lhc-open-data-new-physics/) | Whether CMS open data hide a displaced muon-pair resonance that a model-agnostic machine-learning search can find | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25263648-1682d4)](https://doi.org/10.5281/zenodo.25263648) |
 
 ### 🌍 Earth & climate
 
@@ -34,12 +34,12 @@ Research projects I do with LLM agents. The agents do most of the searching, cod
 
 | Project | Question | Record |
 |---|---|---|
-| [hungary-fireballs-meteorite-falls](projects/history/hungary-fireballs-meteorite-falls/) | Which fireballs the Hungarian press reported, 1870–1939, and whether witnesses' bearings place their end points |  |
 | [auroras-in-old-newspapers](projects/history/auroras-in-old-newspapers/) | How many aurora sites the Hungarian press adds to the catalogue for the largest storms of 1873–1918 | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24732760-1682d4)](https://doi.org/10.5281/zenodo.24732760) |
 | [dualist-hungary-electoral-violence](projects/history/dualist-hungary-electoral-violence/) | Where electoral violence was reported at Hungary's 1896 and 1905 elections, district by district, and what it tracked | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25020417-1682d4)](https://doi.org/10.5281/zenodo.25020417) |
 | [freshwater-radiocarbon-offsets](projects/history/freshwater-radiocarbon-offsets/) | Whether bone nitrogen isotopes can flag medieval European radiocarbon dates skewed old by a fish diet | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25020426-1682d4)](https://doi.org/10.5281/zenodo.25020426) |
 | [tunguska-krakatoa](projects/history/tunguska-krakatoa/) | How many Hungarian sightings of Krakatoa's red skies of 1883–84 the press records | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24279398-1682d4)](https://doi.org/10.5281/zenodo.24279398) |
 | [cholera-1873-spread-hungary](projects/history/cholera-1873-spread-hungary/) | How cholera reached Hungary's towns in 1872–73, dated from the press and the county gazettes | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25105071-1682d4)](https://doi.org/10.5281/zenodo.25105071) |
+| [hungary-fireballs-meteorite-falls](projects/history/hungary-fireballs-meteorite-falls/) | Which fireballs the Hungarian press reported, 1870–1939, and whether witnesses' bearings place their end points | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25244785-1682d4)](https://doi.org/10.5281/zenodo.25244785) |
 
 ### 🏛️ Society
 

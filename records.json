@@ -13,11 +13,6 @@
       "outputs": []
     },
     {
-      "folder": "history/hungary-fireballs-meteorite-falls",
-      "question": "Which fireballs the Hungarian press reported, 1870–1939, and whether witnesses' bearings place their end points",
-      "outputs": []
-    },
-    {
       "folder": "society/hungary-gm-crops-net-benefit",
       "question": "What GM-free premium Hungarian maize growers would need for the ban on Bt maize to pay",
       "outputs": []
@@ -173,6 +168,12 @@
           "version": "1.0.0",
           "date": "2026-12-06",
           "url": "https://doi.org/10.5281/zenodo.24881174"
+        },
+        {
+          "kind": "code",
+          "version": "2.0.0",
+          "date": "2026-12-16",
+          "url": "https://doi.org/10.5281/zenodo.25263660"
         }
       ]
     },
@@ -281,6 +282,24 @@
           "version": "1.0.0",
           "date": "2026-12-11",
           "url": "https://doi.org/10.5281/zenodo.25104865"
+        },
+        {
+          "kind": "code",
+          "version": "2.0.0",
+          "date": "2026-12-16",
+          "url": "https://doi.org/10.5281/zenodo.25263648"
+        }
+      ]
+    },
+    {
+      "folder": "history/hungary-fireballs-meteorite-falls",
+      "question": "Which fireballs the Hungarian press reported, 1870–1939, and whether witnesses' bearings place their end points",
+      "outputs": [
+        {
+          "kind": "code",
+          "version": "1.0.0",
+          "date": "2026-12-15",
+          "url": "https://doi.org/10.5281/zenodo.25244785"
         }
       ]
     }

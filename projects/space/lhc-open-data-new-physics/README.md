@@ -59,8 +59,9 @@ The deposit's `logs/` and `check-2026-11-30/` hold every run's output; put them 
 | Output | Version | Public since | Link |
 |---|---|---|---|
 | Code release | 1.0.0 | 2026-12-11 | [10.5281/zenodo.25104865](https://doi.org/10.5281/zenodo.25104865) |
+| Code release | 2.0.0 | 2026-12-16 | [10.5281/zenodo.25263648](https://doi.org/10.5281/zenodo.25263648) |
 
-The latest code release is 1.0.0, [10.5281/zenodo.25104865](https://doi.org/10.5281/zenodo.25104865). A release is frozen and is what the paper and post cite; this folder carries later work on the same question, so a number here may differ from it until the next release.
+The latest code release is 2.0.0, [10.5281/zenodo.25263648](https://doi.org/10.5281/zenodo.25263648). A release is frozen and is what the paper and post cite; this folder carries later work on the same question, so a number here may differ from it until the next release.
 <!-- /records -->
 
 ## Citation
