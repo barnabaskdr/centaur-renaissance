@@ -240,3 +240,13 @@ Every change after registration is added here with its date and reason.
   length ratios against the inputs'. Both came after the first results were read. Gemini 4 Argon has no all-unit
   ratio: Google withdrew it from the count endpoint before the recount, so its legal-segment figures stay on the per-
   language shared units.
+- **2026-12-10 to 2026-12-11, three open-model arms.** After the main results were read, three exploratory arms
+  tested whether reasoning in English avoids the premium: Qwen3-4B thinking on 30 further NTREX articles in every
+  language, the same model asked in English to answer in each language, and gpt-oss-20b as a second model family.
+  Each arm's rule was time-stamped before its outputs were generated. They are reported as exploratory.
+- **2026-12-13, interval rule set by simulation.** Percentile intervals over ten documents ran narrow, so a
+  simulation refitting each model's document and run variation set the interval level at which a gap is read. Its
+  rule was time-stamped after the results were read, and every gap read under it is reported as such.
+- **2026-12-17, reporting corrections.** The preprint of 2026-12-03 gave the recount check the wrong sign and
+  scored seven of the eight registered predictions. Version 2 corrects the sign and scores all eight. No
+  measurement changed.
