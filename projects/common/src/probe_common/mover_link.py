@@ -1,4 +1,4 @@
-"""A linker over any survey's detection list (u, mjd, epoch, night, snr per row), from planet-nine's frozen refetch
+"""A linker over any survey's detections (u, mjd, epoch, night, snr per row), from a mover search's frozen refetch
 linker: each pair of epochs on different nights links at bound speeds, then the band's excess, a third on the pair's
 parallax segment seeds a track, and tracks grow epoch by epoch to a band's Prior.min_nights, in resumable parts. An
 adapter writes the list and, for a ground site, passes its EarthLocation; link_band packs one band's tracklets."""
@@ -21,7 +21,7 @@ from scipy.spatial import ConvexHull, KDTree
 GM = 0.01720209895**2  # the Sun's, au^3 per day^2
 KMS = 86400 / 1.495978707e8  # au per day in one km/s
 ARCSEC = 206264.8
-GAP = 60.0  # days between seasons, as planet-nine's season_stack
+GAP = 60.0  # days between seasons, as the slow-mover search's season_stack
 QUERY = 20_000  # KD-tree queries at a time, so their Python neighbour lists stay small
 CHUNK = 200_000  # pairs gated at a time
 SEG = 16  # third-epoch segment pieces, in tol, each one ball query before the exact capsule cut
@@ -48,7 +48,7 @@ class Prior:
 
     @property
     def p_fit(self) -> tuple[float, float]:
-        """Return the 1/au range a fit may reach, with planet-nine's 10% slack for edge movers."""
+        """Return the 1/au range a fit may reach, with the slow-mover search's 10% slack for edge movers."""
         return 1 / (self.d_range[1] * 1.1), 1 / (self.d_range[0] * 0.9)
 
 
