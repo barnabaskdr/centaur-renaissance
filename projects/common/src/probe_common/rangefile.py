@@ -9,7 +9,7 @@ import httpx
 from probe_common.net import client
 
 RETRIES = 5
-RETRY_STATUS = frozenset({429, 500, 502, 503, 504})
+RETRY_STATUS = frozenset({408, 429, 500, 502, 503, 504})
 
 
 class RangeFile(io.RawIOBase):
