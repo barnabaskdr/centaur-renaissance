@@ -550,11 +550,12 @@ def link_season(
     with ProcessPoolExecutor(workers, initializer=_worker, initargs=(det, idx, earth, prior)) as pool:
         jobs = {pool.submit(_pair_job, i, j, k, n): key for _, i, j, k, n, key in todo}
         for job in as_completed(jobs):
+            key = jobs.pop(job)  # a kept future holds its rows: 24 GB over one season of a full cell
             rows, skip, msg = job.result()
             print(msg, flush=True)
-            with (resume / f"{jobs[job]}.part").open("wb") as fh:  # renamed whole, so a kill leaves no half file
+            with (resume / f"{key}.part").open("wb") as fh:  # renamed whole, so a kill leaves no half file
                 np.savez(fh, rows=rows, split=json.dumps(skip))
-            (resume / f"{jobs[job]}.part").replace(resume / f"{jobs[job]}.npz")
+            (resume / f"{key}.part").replace(resume / f"{key}.npz")
     found, split = 0, []
     for f in sorted(resume.glob("*.npz")):
         with np.load(f) as z:
