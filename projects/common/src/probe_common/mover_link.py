@@ -8,10 +8,12 @@ import json
 import shutil
 import time
 import zipfile
+from collections.abc import Iterable, Iterator
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from dataclasses import dataclass, replace
 from itertools import combinations
 from pathlib import Path
+from typing import BinaryIO
 
 import numpy as np
 from astropy.coordinates import EarthLocation, get_body_barycentric
@@ -28,6 +30,7 @@ SEG = 16  # third-epoch segment pieces, in tol, each one ball query before the e
 SHIFT = (60.0, 300.0)  # arcsec range of the sky-shift null's per-epoch offset, far past any linking tolerance
 BLOCK = 500_000  # triplets checked and extended at a time inside a worker
 WORKERS = 3  # processes per season link; KD-tree queries run single-threaded inside them
+DEFLATE = 4  # zip level of every saved array; link rows shrink to about 0.13 of their size
 PART = 25_000_000  # seed product per resumable job; a 150M part of a 46-night epoch pair ran 6,789 s single-thread
 
 
@@ -554,7 +557,7 @@ def link_season(
             rows, skip, msg = job.result()
             print(msg, flush=True)
             with (resume / f"{key}.part").open("wb") as fh:  # renamed whole, so a kill leaves no half file
-                np.savez(fh, rows=rows, split=json.dumps(skip))
+                _save(fh, {"rows": rows, "split": np.array(json.dumps(skip))}.items())
             (resume / f"{key}.part").replace(resume / f"{key}.npz")
     found, split = 0, []
     for f in sorted(resume.glob("*.npz")):
@@ -567,15 +570,23 @@ def link_season(
 
 def _pack(path: Path, *, cols: dict, pairs: dict[int, Path]) -> None:
     tmp = path.with_suffix(".part")
-    with zipfile.ZipFile(tmp, "w") as zf:  # an npz np.load reads lazily, written an array at a time
-        for k, v in cols.items():
+    _save(tmp, itertools.chain(cols.items(), _linked(pairs)))
+    tmp.replace(path)
+
+
+def _linked(pairs: dict[int, Path]) -> Iterator[tuple[str, np.ndarray]]:
+    for s, folder in pairs.items():
+        for f in sorted(folder.glob("*.npz")):
+            with np.load(f) as z:
+                yield f"rows-s{s}-{f.stem}", z["rows"]
+
+
+# np.savez_compressed holds every array at once and is fixed at level 6; np.load reads this the same.
+def _save(to: Path | BinaryIO, arrays: Iterable[tuple[str, np.ndarray]]) -> None:
+    with zipfile.ZipFile(to, "w", zipfile.ZIP_DEFLATED, compresslevel=DEFLATE) as zf:
+        for k, v in arrays:
             with zf.open(f"{k}.npy", "w", force_zip64=True) as fh:
                 np.save(fh, v)
-        for s, folder in pairs.items():
-            for f in sorted(folder.glob("*.npz")):
-                with np.load(f) as z, zf.open(f"rows-s{s}-{f.stem}.npy", "w", force_zip64=True) as fh:
-                    np.save(fh, z["rows"])
-    tmp.replace(path)
 
 
 def link_band(
